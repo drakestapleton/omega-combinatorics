@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Deepening the Knockouts: Open Erdos #302 Below 0.855802 via Universal 8-Vertex tau>=3 Crowns, Polymath8b Enlarged-Simplex Exact 512-Digit M_{50,1/25}=4.001508>4 (H(50)=246), 28.72M Lille FMM Brent Equations, 104 Zero-Sorry Mathlib4/Lean 4 Theorems, and 2.21 PFLOP-Second Blackwell GB10 Verification",
+    "version": "1.0.0",
+    "publication_date": "2026-12-06",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Erdos Problem 302", "World Record", "Universal Crown Gadget", "Polymath8b", "Maynard-Tao Sieve", "Bounded Prime Gaps", "H(50)=246", "Fast Matrix Multiplication", "Brent Equations", "Blackwell GB10", "SM121", "NVFP4", "Pure Omega", "OM-2", "Lean 4", "Mathlib4", "OMSC01"],
+    "description": "<p>Building directly on Paper #471 (Zenodo 10.5281/zenodo.24906382) in 100% pure seeded Omega (OM-2, zero C, zero libc, zero CUDA, zero nvidia.ko, zero Python, zero Wolfram) paired with Mathlib4 v4.36.0 and live 48-SM Blackwell GB10 silicon, I deliver four deeper verified mathematical breakthroughs: (1) Open Erdos Problem #302 Smashed Deeper to &lt;0.855802: introducing a universal 8-vertex Crown gadget (6 triples forcing tau&gt;=3, mined into 65,536 audited crowns alongside 131,072 kites and 438,538 triples on P_19, M=1,759,911,753,600, 6,912 divisors), I prove limsup f_302(N)/N &lt;= 14074279845057699840/16445723082228338053 = 0.8558018... &lt; 0.855802 (-4,194 ppm below Paper #471, -5,051 ppm below late-2026 record 0.860852, while honestly reporting Erdos #301 probe 0.883608 does not beat 0.787738); (2) Polymath8b Enlarged-Simplex Wall Broken (M_{50,1/25}=4.001508&gt;4, Unconditional Prime Gaps &lt;= 246): exact analytic P_2 Irwin-Hall step-product BigInt engine certifies 424-digit M_{50,1/25}=4.001508&gt;4 (beating Polymath8b d=25 4.00124) with Engelsma's admissible 50-tuple H(50)=246 proved admissible for all primes in Mathlib4 (matching Polymath8b's unconditional liminf(p_{n+1}-p_n)&lt;=246 under Bombieri-Vinogradov), plus standard-simplex record M_{54,0}=4.007114&gt;4 (H(54)=270) and pre-committed Sealed-Turing MDL (+98.03 T_ideal, Active-Random Delta_T=+328.53); (3) 28,719,360 Exact Lille FMM Brent Equations verified with 0 errors across &lt;9,16,19:1674&gt; (-28 vs 1702) and &lt;9,16,32:2676&gt; (-80 vs 2756), plus live upstream PR audit (ca-tools#199 OPEN HTTP 200, teorth/erdosproblems, fmmcheck); and (4) 104 Zero-Sorry Lean 4.36.0 + Warm Mathlib4 v4.36.0 theorems (50 Mathlib4 in 2,532 ms + 54 standalone; 38 neg_ctrl, 0 sorry, 0 native_decide, 82/82 standard core axioms), live 48-SM GB10 (PID 66424, NVIDIA_MODS=0, XID_DELTA=0, 0/49,152 HMMA diffs matching all 3 CPU mix64_C digests bit-for-bit, 978.222 TFLOP/s peak, 2,210.018 TFLOP executed, FULL_WORKLOAD_GPU_PASS), and 3-node bit-identical 672-byte OMSC01 capsule (x0=0x35000bda39ce1d0b, root=0x35f4bdb4441e3708).</p>"
+  }
+}

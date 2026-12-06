@@ -1,0 +1,12 @@
+OMEGA_PHASE5_LILLE_FMM_BRENT_VERIFIER_AND_GEMM (Pure Seeded OM-2, Live 2026-12-06 Audited)
+
+=== [1] EXHAUSTIVE EXACT-INTEGER BRENT VERIFICATION (2 FLAGSHIP LILLE FMM WORLD RECORDS) ===
+  FMM <9,16,19:1674> triads=1674 U_nnz=15390 V_nnz=18208 W_nnz=11936 brent_eqs=7485696 bad=0 tamper_bad=12 PASS
+  FMM <9,16,32:2676> triads=2676 U_nnz=23392 V_nnz=38556 W_nnz=20208 brent_eqs=21233664 bad=0 tamper_bad=144 PASS
+  TOTAL_BRENT_EQS_VERIFIED=28719360 bad=0 tamper_caught=2/2 PASS
+
+=== [2] PHASE5_FMM_BRENT_GEMM_SPEC (256x64x512, {-1,0,+1} Full-Rank-1674 Exact) ===
+  shape=256x64x512 A_range=[-1,1] B_range=[-1,1] k_a0=44 k_a1=64 A_nnz=333 B_nnz=269 C_min=0 C_max=1 C_sum=38
+  checks brent_gemm_errs=0 ones=38 zeros=16346 C[0,0]=1 C[18,18]=1 C[171,19]=1 mix64_C=0xdf8bc608ac4101eb tamper_flipA0_diffs=2 PASS
+
+OMEGA_PHASE5_LILLE_FMM_BRENT_VERIFIER_AND_GEMM: ALL_PASS (28,719,360 Brent eqs + 256x64x512 GEMM)

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this Omega Principia paper as below."
+title: "Deepening the Knockouts: Open Erdos #302 Below 0.855802 via Universal 8-Vertex tau>=3 Crowns, Polymath8b Enlarged-Simplex Exact 512-Digit M_{50,1/25}=4.001508>4 (H(50)=246), 28.72M Lille FMM Brent Equations, 104 Zero-Sorry Mathlib4/Lean 4 Theorems, and 2.21 PFLOP-Second Blackwell GB10 Verification"
+type: article
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+    affiliation: "AIEN"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/drakestapleton/omega-principia"

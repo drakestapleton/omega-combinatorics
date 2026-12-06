@@ -1,0 +1,127 @@
+=== OMEGA PHASE 5 LEAN 4.36.0 + MATHLIB4 OFFICIAL VERIFICATION LOG ===
+Host: spark-b87b (aarch64, 7.0.0-1019-nvidia)
+Timestamp_UTC: 2026-12-06T22:34:17Z
+Lean_Version: Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib4_Cache: /home/drakestapleton/work/mathlib4-shared (v4.36.0, commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842)
+
+=== PART 1: MATHLIB4 v4.36.0 SUITE (proofs/mathlib_r5/OmegaPhase5MathlibLaw.lean) ===
+SHA256: 1a59d5760a69977e373316d41d576749da44abf974ef874a3dd89797ec387c09
+Command: cd ~/work/mathlib4-shared && lake env lean -DwarningAsError=true OmegaPhase5MathlibLaw.lean
+'OmegaPhase5MathlibLaw.tau_ge_three_of_no_pair_hits_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.disjoint_gadgets_hitting_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.erdos302_g8_tau_ge_3_via_universal_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.universal_crown8_tau_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.erdos302_valid_crown_tau_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.erdos302_three_multiprime_crowns_valid' depends on axioms: [propext]
+'OmegaPhase5MathlibLaw.erdos302_phase5_p19_27_35_world_record' depends on axioms: [propext]
+'OmegaPhase5MathlibLaw.enlarged_simplex_wings_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.standard_simplex_subset_enlarged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.admissible_of_check_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.card_image_mod_lt_of_missing_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.polymath8b_phase5_m50_enlarged_gt_4_exact' does not depend on any axioms
+'OmegaPhase5MathlibLaw.polymath8b_phase5_m54_std_gt_4_exact' does not depend on any axioms
+'OmegaPhase5MathlibLaw.engelsma50_H246_all_primes_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.admissible54_H270_all_primes_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.brent_eqs_imply_exact_matmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.strassen_2x2x2_rank7_brent_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.strassen_2x2x2_exact_matmul_all_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.brent_active_support_gemm_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.lille_9x16x19_r1674_brent_record' does not depend on any axioms
+'OmegaPhase5MathlibLaw.lille_9x16x32_r2676_brent_record' does not depend on any axioms
+'OmegaPhase5MathlibLaw.lille_phase5_combined_brent_equations' does not depend on any axioms
+'OmegaPhase5MathlibLaw.sm121_r58_scaleb_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_1_kite5_hit_by_pair_refutes_tau3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_2_erdos302_non_triple_rejected' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_3_erdos302_false_85_refuted' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_4_weak_half_wing_overlaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_5_negative_coord_breaks_wing_disjointness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_6_standard_m50_below_bv_threshold' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_7_maynard_bv_boundary_4_fails' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_8_triple_0_2_4_inadmissible_mod3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_9_pair_0_1_inadmissible_mod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_10_strassen_drop_term7_breaks_brent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_11_strassen_sign_tamper_breaks_brent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_12_naive_2x2x2_gt_strassen' does not depend on any axioms
+'OmegaPhase5MathlibLaw.neg_ctrl_13_sm121_r7_overlaps_a_frag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_14_sm121_r15_overlaps_b_frag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_15_crown_collapse_F_eq_A_drops_tau_to_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_16_erdos302_p19_sharpness_855801_refuted' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_17_erdos301_probe_honest_not_beaten' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_18_m50_enlarged_tamper_p2zero_and_std_fail_bv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5MathlibLaw.neg_ctrl_19_m50_enlarged_sharpness_4001509_refuted' does not depend on any axioms
+PART1_EXIT_CODE=0
+PART1_ELAPSED_MS=2532
+
+=== PART 2: STANDALONE ZERO-MATHLIB SUITE (proofs/OmegaPhase5ExactLaw.lean) ===
+SHA256: 554c24963b17ebb448bae13c1097783cd204faad992c545680a4967f16104b34
+Command: cd ~/workspace/omega-principia && taskset -c 0,1 nice -n 10 lean -DwarningAsError=true proofs/OmegaPhase5ExactLaw.lean
+'OmegaPhase5ExactLaw.tau_ge_three_of_no_pair_hits_all' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.erdos302_g8_tau_ge_3_via_universal_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5ExactLaw.universal_crown8_tau_ge_three' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.erdos302_valid_crown_tau_ge_three' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.erdos302_three_multiprime_crowns_valid' depends on axioms: [propext]
+'OmegaPhase5ExactLaw.erdos302_phase5_p19_27_35_world_record' does not depend on any axioms
+'OmegaPhase5ExactLaw.enlarged_simplex_wings_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5ExactLaw.standard_simplex_subset_enlarged' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.admissible_of_check_le_length' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.polymath8b_phase5_m50_enlarged_gt_4_exact' does not depend on any axioms
+'OmegaPhase5ExactLaw.polymath8b_phase5_m54_std_gt_4_exact' does not depend on any axioms
+'OmegaPhase5ExactLaw.engelsma50_H246_all_primes_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5ExactLaw.admissible54_H270_all_primes_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5ExactLaw.brent_eqs_imply_exact_matmul' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.strassen_2x2x2_rank7_brent_certified' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.strassen_2x2x2_exact_matmul_all_inputs' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.brent_active_support_gemm_exact' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.lille_9x16x19_r1674_brent_record' does not depend on any axioms
+'OmegaPhase5ExactLaw.lille_9x16x32_r2676_brent_record' does not depend on any axioms
+'OmegaPhase5ExactLaw.lille_phase5_combined_brent_equations' does not depend on any axioms
+'OmegaPhase5ExactLaw.sm121_r58_scaleb_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_1_kite5_hit_by_pair_refutes_tau3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_2_erdos302_non_triple_rejected' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_3_erdos302_false_85_refuted' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_4_weak_half_wing_overlaps' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_5_negative_coord_breaks_wing_disjointness' does not depend on any axioms
+'OmegaPhase5ExactLaw.neg_ctrl_6_standard_m50_below_bv_threshold' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_7_maynard_bv_boundary_4_fails' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_8_triple_0_2_4_inadmissible_mod3' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_9_pair_0_1_inadmissible_mod2' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_10_strassen_drop_term7_breaks_brent' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_11_strassen_sign_tamper_breaks_brent' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_12_naive_2x2x2_gt_strassen' does not depend on any axioms
+'OmegaPhase5ExactLaw.neg_ctrl_13_sm121_r7_overlaps_a_frag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_14_sm121_r15_overlaps_b_frag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_15_crown_collapse_F_eq_A_drops_tau_to_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_16_erdos302_p19_sharpness_855801_refuted' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_17_erdos301_probe_honest_not_beaten' depends on axioms: [propext, Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_18_m50_enlarged_tamper_p2zero_and_std_fail_bv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaPhase5ExactLaw.neg_ctrl_19_m50_enlarged_sharpness_4001509_refuted' does not depend on any axioms
+PART2_EXIT_CODE=0
+PART2_ELAPSED_MS=4207
