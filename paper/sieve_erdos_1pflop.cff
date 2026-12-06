@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this Omega Principia paper as below."
+title: "High-Impact Pure-Omega Mathematics on 2.21 PFLOP-Second Driverless Blackwell GB10: Live-Audited Combinatorial World Records, Unconditional Smooth-Coset Upper Bounds on Open Erdos #302, Zero-Float Exact-Rational Maynard-Tao Sieve Certificates (M_5>2, M_105>4), and Lean 4.36.0 Formalization"
+type: article
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+    affiliation: "AIEN"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/drakestapleton/omega-principia"

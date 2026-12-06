@@ -1,0 +1,29 @@
+OMEGA_PHASE1_TOP_WORLD_RECORDS_VERIFIER (Pure Seeded OM-2, Live 2026-12-06 Audited)
+
+=== [1] BROUWER CWC LIVE-UNBEATEN RECORDS ===
+  CWC A(30,10,15) M=1523 w_err=0 pairs=1159003 min_d=10 d_viol=0 tamper_w_err=1 PASS
+  CWC A(28,12,11) M=71 w_err=0 pairs=2485 min_d=12 d_viol=0 tamper_w_err=1 PASS
+  CWC A(29,12,12) M=129 w_err=0 pairs=8256 min_d=12 d_viol=0 tamper_w_err=1 PASS
+  CWC A(32,12,13) M=441 w_err=0 pairs=97020 min_d=12 d_viol=0 tamper_w_err=1 PASS
+  CWC A(27,12,11) M=58 w_err=0 pairs=1653 min_d=12 d_viol=0 tamper_w_err=1 PASS
+
+=== [2] LILLE FMM LIVE-UNBEATEN RECORD (<9,16,19:1674> Z_T, -28 vs live 1702) ===
+  FMM <9,16,19:1674> triads=1674 brent_eqs=7485696 bad=0 tamper_bad=24 PASS
+
+=== [3] CODETABLES.DE QECC LIVE-UNBEATEN RECORDS (+1 distance) ===
+  QECC [[189,131,10]]_2 rows=29 rank=29 k_cert=131 herm_errs=0 tamper_herm_errs=29 PASS
+  QECC [[252,192,10]]_2 rows=30 rank=30 k_cert=192 herm_errs=0 tamper_herm_errs=30 PASS
+  QECC [[189,137,9]]_2 rows=26 rank=26 k_cert=137 herm_errs=0 tamper_herm_errs=26 PASS
+
+=== [4] CA-TOOLS COVERING ARRAY LIVE-UNBEATEN RECORD (-55 vs live 1727) ===
+  CA(1672; 3, 13, 10) rows=1672 triples=286 covered=286000 missing=0 tamper_drop0_missing=133 PASS
+
+=== [5] LABS BENCHMARK LIVE-UNBEATEN RECORD (N=235, -96 vs prior 3101) ===
+  LABS N=235 E=3005 F_x10000=91889 skew_errs=0 tamper_flip0_E=3505 PASS
+
+=== [6] PHASE1_WORLD_RECORD_GEMM_SPEC (256x64x512, {-1,0,+1} BF16/NVFP4-Exact) ===
+  shape=256x64x512 A_range=[-1,1] B_range=[-1,1] A_nnz=28511 B_nnz=7376 C_min=-17 C_max=235 C_sum=16909
+  checks C[0,0]=235 labs_E_from_col0=3005 cwc71_gram_viol=0 C[0,32]=11 C[0,33]=5 mix64_C=0xaa83732159761caf tamper_A00_diffs=32 PASS
+  A_28_12_11_M71_hex=0xc2e18a8 0x0989ce4 0x5a40c63 0x5852319 0x00d0fb2 0xb3c9401 0x4e03654 0x856b218 0xc894668 0x2c6d821 0x24a2e2c 0xd1489d0 0xcb0d032 0x30493ac 0x50352a3 0x18dd142 0x0146ae9 0x08aa273 0x006547e 0x211de0a 0xe8c8a06 0x31a4586 0x03fc224 0x3d91230 0x281e534 0xd60a528 0xbb0620c 0x9497809 0xc0223ce 0x0e243b8 0x8a09b49 0x26186e1 0x2b612c2 0x66460a6 0x558a285 0x4b141c5 0x5d45488 0x962d0c4 0x6ef0500 0x82c6d44 0x5730a48 0x6192c51 0x4c1192e 0x0b33429 0x1d62164 0xc05b065 0x49ae908 0x6485bc0 0x78a104d 0x98c40b5 0x9222e91 0xa59814c 0x706e640 0x0e8c40f 0xc5e4043 0x638032b 0xb031d60 0x4161f05 0x328c878 0x075a903 0xc5304b4 0x912882f 0x7a1b880 0x93920e2 0x270189d 0x0c36cc2 0xb40c313 0x54a9c12 0x807c589 0x82b1117 0xa88349a
+
+OMEGA_PHASE1_TOP_WORLD_RECORDS_VERIFIER: ALL_PASS (5/5 families + 5/5 tamper controls)

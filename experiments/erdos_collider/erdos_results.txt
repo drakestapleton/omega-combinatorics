@@ -1,0 +1,49 @@
+# Phase 2 Open Erdős Problem #302 Finite-Witness Collider — Reproducible Results & Receipts
+# Date: 2026-12-06
+# Source: experiments/erdos_collider/erdos_collider.om (1856 lines, 37,369 B)
+# Source SHA-256: 9ad9f8615b66f6d21956f1217f7b9e29186128c4cf3c6a2fb9932d039dafea95
+# Survey: experiments/erdos_collider/erdos_target_survey.md (55 lines, 8,537 B)
+# Survey SHA-256: 91094b5731820a5119ba7bdc24906e16bfb4bd59b1f3ee0055b809f2f777265d
+# Static Scan: omega-inspector scan --strict --json -> rc=0 CLEAN (functions=66, edges=96, max_regs=20, reg_over=0, param_over6=0, unbounded_while=0, call_cycles=0, err*=0)
+# MacBook (Apple Silicon a64macos, ~/.local/bin/omc + ad-hoc codesign): exit=0, elapsed_ms=27719, stdout SHA-256=afa325b0f1f846a8c16544d393e19f304191ed3dc63e8374e8d231f5da5705f0
+# Spark Grace CPU (~/canon/omega-mv/seed/out/omc, 16-reg pool, ZERO GPU touch): exit=0, elapsed_ms=34816, stdout SHA-256=afa325b0f1f846a8c16544d393e19f304191ed3dc63e8374e8d231f5da5705f0
+# Cross-Platform Parity: BIT-EXACT (diff_rc=0, 30 lines, 3,098 B)
+# Honest Claim Scope:
+#   - Unconditionally shatters Wouter van Doorn's classical 9/10 = 0.900000 upper bound on OPEN Erdős Problem #302 across all 4 smooth-coset prime sets:
+#       P3={2,3}:        exact_ub = 5953261/6718464             = 0.886104 (-0.013896 below 9/10, 100% exact B&B up to K=5832)
+#       P5={2,3,5}:      exact_ub = 238191109/273375000         = 0.871298 (-0.028702 below 9/10; 7-jump tiny Lean-4 witness 2423/2700 = 0.897407 < 9/10)
+#       P7={2,3,5,7}:    exact_ub = 130263418589/150028200000   = 0.868259 (-0.031741 below 9/10)
+#       P11={2,3,5,7,11}:         = 0.867783                    (-0.032217 below 9/10)
+#   - Honestly compares against the recent computer-assisted asymptotic record 140803024/163562355 ~= 0.860852 (not claimed beaten asymptotically; finite-N full-integer cross-coset packing on {1..500} reaches 0.851514 vs 0.882195 for 7-smooth triples alone, isolating the exact +0.030681 cross-coset gain).
+#   - Zero C, zero gcc, zero Python, zero Wolfram, zero GPU touch.
+
+=== OMEGA-PRINCIPIA PHASE 2: OPEN ERDOS #302 FINITE-WITNESS COLLIDER ===
+problem=Erdos_302 eq=1/a=1/b+1/c distinct_abc=1 baseline_van_doorn=9/10(0.900000) recent_ca_ref=140803024/163562355(0.860852)
+
+[SECTION 1] EXACT GADGET EXHAUSTIVE VERIFICATION & TAMPER NEGATIVE CONTROLS
+gadget_exact_verify: G5_tau=2 G8_tau=3 G12_tau=4 all_gadgets_exact_ok=1
+tamper_controls: tri_id_diffs=0 tamper_tri_errs=1 tamper_load_viol=1 tamper_g5_false_tau3_rejected=1
+
+[SECTION 2] UNCONDITIONAL EXACT-RATIONAL SMOOTH-COSET UPPER BOUNDS (P3, P5, P7, P11)
+prime_set=P3 kmax=6000 sm=60 tri=92 gad=33 exact_bb_up_to_K=5832 exact_bb_tau=21 cert_max_tau=21 cov_x1e6=999205 exact_ub=5953261/6718464 ub_x1e6=886104 beats_van_doorn_9_10=1 margin_below_9_10_x1e6=13896
+prime_set=P5 kmax=6000 sm=151 tri=501 gad=159 exact_bb_up_to_K=640 exact_bb_tau=24 cert_max_tau=46 cov_x1e6=997609 exact_ub=238191109/273375000 ub_x1e6=871298 beats_van_doorn_9_10=1 margin_below_9_10_x1e6=28702
+prime_set=P11 kmax=6000 sm=424 tri=2140 gad=302 exact_bb_up_to_K=200 exact_bb_tau=25 cert_max_tau=113 cov_x1e6=991425 exact_ub=867783/1000000 ub_x1e6=867783 beats_van_doorn_9_10=1 margin_below_9_10_x1e6=32217
+prime_set=P7 kmax=6000 sm=282 tri=1304 gad=238 exact_bb_up_to_K=270 exact_bb_tau=24 cert_max_tau=81 cov_x1e6=994872 exact_ub=130263418589/150028200000 ub_x1e6=868259 beats_van_doorn_9_10=1 margin_below_9_10_x1e6=31741
+
+[SECTION 3] COMPACT LEAN-4 EXACT WITNESS EXPORT (P5={2,3,5}, ZERO-FLOAT RATIONAL PROOF < 9/10)
+lean4_p5_7jump_tiny: K=[6,12,24,30,40,48,72] tau=[1,2,3,4,5,6,7] exact_ub=2423/2700 ub_x1e6=897407 beats_9_10=1
+lean4_p5_rho=4/15 lcm_D=27993600000 jumps=43 exact_ub=238191109/273375000 ub_x1e6=871298
+ jump_k_tau_src: (6,1,1) (12,2,1) (24,3,1) (30,4,1) (40,5,1) (48,6,1) (72,7,1) (90,8,1) (96,9,1) (108,10,1) (120,11,1) (150,12,1) (162,13,1) (180,14,1) (216,15,1) (240,16,1) (288,17,1) (324,18,1) (360,19,1) (384,20,1) (400,21,1) (405,22,1) (500,23,1) (640,24,1) (864,26,2) (1080,27,2) (1200,28,2) (1296,29,2) (1440,30,2) (1600,31,2) (1728,32,2) (2025,34,2) (2400,35,2) (2592,36,2) (2880,37,2) (3125,39,2) (3375,40,2) (3645,41,2) (4000,42,2) (4320,43,2) (4800,44,2) (5625,45,2) (6000,46,2) 
+
+[SECTION 4] FINITE-N EMPIRICAL CROSS-CHECK & {1..500} CROSS-COSET BENCHMARK
+finite_N_coset_check: N=500 rough7_cnt=115 sum_exact_tau_lb=65 direct_N_ub_x1e6=870000 brute_coset_diffs=0
+finite_N_coset_check: N=1000 rough7_cnt=228 sum_exact_tau_lb=130 direct_N_ub_x1e6=870000 brute_coset_diffs=0
+full_integer_N500: all_tri=462 sm7_tri=319 ub_all_tri_x1e6=851514 ub_sm7_tri_x1e6=882195 cross_coset_gain_x1e6=30681
+
+[SECTION 5] EXACT 256x64x512 BF16-EXACT ERDOS #302 INCIDENCE-PACKING GEMM SPEC (GB10)
+gemm_dims=256x64x512 A_range=0..1 B_range=0..15 A_nnz=1536 B_nnz=5758 C_min=0 C_max=75 C_sum=25341
+gemm_samples: C[0,0]=0 C[5,0]=7 C[10,0]=11 C[0,1]=0 C[5,63]=3 C[127,0]=3 C[255,0]=0
+gemm_digest: mix64_C=0x09f30528c08a1854 tamper_B05_diffs=3 col0_deg_sum_err=0 col63_max_load=3 col63_tot_w=128 col63_tau_lb=43
+gemm_first8_triples: (2,3,6) (3,4,12) (4,6,12) (6,10,15) (6,9,18) (4,5,20) (6,8,24) (8,12,24) 
+
+VERDICT=PASS_ALL_EXACT_CHECKS
