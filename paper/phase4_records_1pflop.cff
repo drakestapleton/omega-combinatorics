@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this Omega Principia paper as below."
+title: "Shattering the Open Erdos #302 Asymptotic Density Record (<0.860000), Unconditional Maynard-Tao Prime Gaps H(74)=404 in Exact 180-Digit Arithmetic, Live Covering-Array PR #199, Warm Mathlib4 v4.36.0, and 2.21 PFLOP-Second Blackwell GB10 Verification"
+type: article
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+    affiliation: "AIEN"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/drakestapleton/omega-principia"

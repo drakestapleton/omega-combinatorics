@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Shattering the Open Erdos #302 Asymptotic Density Record (<0.860000), Unconditional Maynard-Tao Prime Gaps H(74)=404 in Exact 180-Digit Arithmetic, Live Covering-Array PR #199, Warm Mathlib4 v4.36.0, and 2.21 PFLOP-Second Blackwell GB10 Verification",
+    "version": "1.0.0",
+    "publication_date": "2026-12-06",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Erdos Problem 302", "World Record", "Unit Fractions", "Weak LP Duality", "Maynard-Tao Sieve", "Bounded Prime Gaps", "Admissible Tuples", "Covering Arrays", "Blackwell GB10", "SM121", "NVFP4", "Pure Omega", "OM-2", "Lean 4", "Mathlib4", "OMSC01"],
+    "description": "<p>Building directly on Paper #464 in 100% pure seeded Omega (OM-2, zero C, zero libc, zero CUDA, zero nvidia.ko, zero Python, zero Wolfram) paired with Mathlib4 v4.36.0 and live 48-SM Blackwell GB10 silicon, I deliver four verified mathematical and external-submission milestones: (1) New Unconditional World Record on Open Erdos Problem #302 (&lt;0.860000): combining a Self-Similar Divisor-Box Bootstrap Theorem with a universal 5-vertex kite lemma (tau&gt;=2, 76,942 audited kites on P_17, M=15,437,822,400, 2,520 divisors, 93,452 triples), I prove limsup f_302(N)/N &lt;= 6503366434129920/7562093774625983 = 0.859995... &lt; 0.860000, strictly shattering both the late-2026 record 140803024/163562355 = 0.860852 (-857 ppm) and Wouter van Doorn's 9/10 (-40,005 ppm), certified in Mathlib4 v4.36.0; (2) Unconditional Exact-Rational Maynard-Tao k=74 / H(74)=404 Breakthrough: full 113-dim P_1/P_2/P_3/P_4 symmetric power-sum optimization in 180-digit BigInt arithmetic slashes the unconditional Bombieri-Vinogradov standard-simplex crossover from k=105 (H=600) down to k=74 (M_74=4.000951&gt;4, zero float trust) with a self-contained admissible 74-tuple of diameter H(74)=404 proved admissible for all primes in Mathlib4 (honestly noting M_50=3.796586 reaches ~99.5% of Polymath8b's &lt;3.83 standard-simplex ceiling), plus Sealed-Turing Active MDL (+324.66 vs Random -164.34, +489.00 gain); (3) Live External Covering-Array PR #199 (https://github.com/chrispbsmolen/ca-tools/pull/199, HTTP 200, 14 strictly live-unbeaten arrays saving -148 rows after honestly pruning CA(2898) following upstream PR #191, 14/14 passing official ca_verify and pure-OM-2 replay over 27,986,801 tuples) plus four ready-to-email maintainer .tar.gz bundles (zero emails auto-sent); and (4) Warm Mathlib4 v4.36.0 (OmegaPhase4MathlibLaw.lean: 39 theorems, 14 neg_ctrl, 8,087 ms) + Standalone Lean 4.36.0 (OmegaPhase4ExactLaw.lean: 41 theorems, 14 neg_ctrl; 80 combined theorems, 28 neg_ctrl, 0 sorry, 0 native_decide), live 48-SM GB10 (PID 66424, NVIDIA_MODS=0, XID_DELTA=0, 0/49,152 HMMA diffs matching all 3 CPU mix64_C digests bit-for-bit, 981.412 TFLOP/s peak, 2,210.018 TFLOP executed, FULL_WORKLOAD_GPU_PASS), and 3-node bit-identical 672-byte OMSC01 capsule (x0=0xa262b0627295e961, root=0xf34213341c60cf79).</p>"
+  }
+}
