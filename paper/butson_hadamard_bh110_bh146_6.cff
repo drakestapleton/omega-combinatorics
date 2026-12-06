@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use BH(110, 6), BH(146, 6), or QuantumWorldRecordsW3.lean, please cite this preprint."
+type: software
+title: "Open BH(110, 6) and Independent Certification of BH(146, 6) Over Z[zeta_6]"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

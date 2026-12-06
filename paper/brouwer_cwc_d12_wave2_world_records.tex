@@ -1,0 +1,394 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,array,xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\emergencystretch=3em
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\textbf{New Lower Bounds on Binary Constant-Weight Codes at Minimum Distance $d=12$: $A(32,12,15)\ge 642$, $A(32,12,13)\ge 441$, $A(30,12,15)\ge 309$, $A(30,12,14)\ge 290$, $A(32,12,11)\ge 217$, $A(29,12,14)\ge 176$, $A(29,12,13)\ge 155$, $A(29,12,12)\ge 129$, $A(28,12,11)\ge 71$, $A(27,12,11)\ge 58$ via Pure-Omega Non-Linear Hypercube Harvesting and Live 48-SM Blackwell GB10 Verification}}
+\author{M.\ Drake Stapleton\\
+\small Independent Researcher (\href{https://orcid.org/0009-0002-6890-7111}{ORCID 0009-0002-6890-7111})\\
+\small \texttt{drake@aienos.com} \quad $\cdot$ \quad \href{https://interplane.io}{interplane.io}}
+\date{December 6, 2026 (Version 1.0.7)}
+
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+Determining the maximum cardinality $A(n,d,w)$ of a binary constant-weight code of length $n$,
+constant Hamming weight $w$, and minimum Hamming distance $d$ is a central problem in extremal
+combinatorics tracked in Andries E.\ Brouwer's canonical table \texttt{Andw.html}.
+Following my December~2, 2026 deposit (Zenodo \texttt{10.5281/zenodo.24739033}, whose three bounds
+$A(30,12,15)\ge 304$, $A(32,12,13)\ge 435$, and $A(32,12,15)\ge 630$ are now recorded in live
+\texttt{Andw.html}), and an independent subsequent improvement reaching $A(32,12,15)\ge 633$ by
+unfreezing $4$ BCH base words inside the $20$-dimensional affine span, I establish 10 strictly stronger
+constructive lower bounds in the $d=12$ regime:
+\begin{align*}
+A(32,12,15) &\ge 642 \quad (\text{improving live Brouwer $630$ by $+12$ and Dot $633$ by $+9$, UB $2511$}),\\
+A(32,12,13) &\ge 441 \quad (\text{improving live Brouwer $435$ by $+6$, UB $1497$}),\\
+A(30,12,15) &\ge 309 \quad (\text{improving live Brouwer $304$ by $+5$, UB $894$}),\\
+A(30,12,14) &\ge 290 \quad (\text{improving live Brouwer $289$ by $+1$, UB $801$}),\\
+A(32,12,11) &\ge 217 \quad (\text{improving live Brouwer $215$ by $+2$, UB $573$}),\\
+A(29,12,14) &\ge 176 \quad (\text{improving live Brouwer $174$ by $+2$, UB $492$}),\\
+A(29,12,13) &\ge 155 \quad (\text{improving live Brouwer $154$ by $+1$, UB $441$}),\\
+A(29,12,12) &\ge 129 \quad (\text{improving live Brouwer $121$ by $+8$, UB $298$}),\\
+A(28,12,11) &\ge 71 \quad (\text{improving live Brouwer $65$ by $+6$, UB $147$}),\\
+A(27,12,11) &\ge 58 \quad (\text{improving live Brouwer $54$ by $+4$, UB $90$}).
+\end{align*}
+All 2,488 codewords and 455,437 unordered codeword pairs are verified across live 48-SM Blackwell GB10 \texttt{HMMA.16816.F32.BF16} binary Gram-matrix execution (\texttt{FULL\_WORKLOAD\_GPU\_PASS}, \texttt{workload\_kind=gemm}, \texttt{payload\_bytes=1806336}, \texttt{gemm\_shape=672x672x32}, \texttt{diffs=0}, \texttt{XID\_DELTA=0}), using full-hypercube pure-\texttt{OM-2} non-linear candidate harvesting
+(\texttt{cwc\_universe\_scan.om} scanning all $\binom{32}{15} = 565{,}722{,}720$ weight-$15$ words
+in $3.19$\,s across 20 Grace cores) combined with zero-mutation trial Large Neighborhood Search,
+bit-balance-guided Tomita maximum-clique solving, and exact $(2,3)$-swap refinement
+(\texttt{cwc\_lns\_clique.om} and \texttt{cwc\_bipartite\_unfreeze.om}, paired with pure-\texttt{OM-2} Breakout Local Search). Every witness is independently certified by four zero-Wolfram
+deterministic oracles: (i)~zero-Mathlib Lean~4.36.0 kernel reduction (\texttt{BrouwerCwcD12Wave2WorldRecords.lean},
+490 theorems, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, standard core axioms only,
+$5/5$ broken-model negative controls refuted), (ii)~standalone zero-dependency Python~3 brute-force
+pair verification and round-trip Brouwer \texttt{\$BASE=16} export checking,
+(iii)~\texttt{omega-inspector scan --strict} (8/8 \texttt{.om} files \texttt{CLEAN}),
+and (iv)~a self-verifying $672$-byte \texttt{OMSC01} cryptographic capsule
+(\texttt{SHA-256} \texttt{c4af83b04247d9c9...\allowbreak 41a9c9690a02}, \texttt{x0=0x7c5d0d82aa1f6a3a}, \texttt{root=0x37ea132f11ebaaab})
+verified bit-identical across Apple Silicon macOS, NVIDIA DGX Spark AArch64, and Raspberry Pi~5.
+\end{abstract}
+
+\section{Introduction and Live Frontier}
+
+A binary constant-weight code $C \subseteq \mathbb{F}_2^n$ of length $n$, weight $w$, and minimum
+Hamming distance $d$ satisfies $\operatorname{wt}(x) = w$ for all $x \in C$ and
+$d_H(x,y) = \operatorname{wt}(x \oplus y) \ge d$ for all distinct $x, y \in C$.
+Since $d_H(x,y) + 2\operatorname{ov}(x,y) = 2w$, the distance constraint at $d=12$ is strictly
+equivalent to $\operatorname{ov}(x,y) = \operatorname{wt}(x \land y) \le w - 6$.
+
+All improvements reported in this preprint are evaluated strictly against BOTH a live snapshot of
+Brouwer's \texttt{Andw.html} table fetched on December~5, 2026
+(\texttt{Last-Modified: Thu, 03 Dec 2026 01:01:20 GMT}, \texttt{SHA-256}
+\texttt{6cc817057f8f6a6d...\allowbreak ceb80eb7}, which already incorporates my December~2 entries
+$304^{\text{Sta}}$, $435^{\text{Sta}}$, and $630^{\text{Sta}}$) AND the external
+$A(32,12,15)\ge 633$ bound obtained by unfreezing $4$ BCH base words in the $20$-dimensional affine span.
+Table~\ref{tab:scoreboard} summarizes every certified Wave record.
+
+\begin{table}[ht]
+\centering
+\caption{Certified Wave bounds (Version 1.0.7) vs.\ live December~5, 2026 Brouwer \texttt{Andw.html} and external bests ($+\Delta$ vs.\ live Brouwer).}
+\label{tab:scoreboard}
+\footnotesize
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Parameter & Brouwer LB & Best Prior & New LB & $\Delta$ & Known UB & Structure & Pairs Checked \\
+\midrule
+$A(32,12,15)$ & $630$ & $633$ & \textbf{642} & \textbf{$+12$} & $2511$ & $558 + 84$ & $205,761$ \\
+$A(32,12,13)$ & $435$ & $435$ & \textbf{441} & \textbf{$+6$} & $1497$ & $379 + 62$ & $97,020$ \\
+$A(30,12,15)$ & $304$ & $304$ & \textbf{309} & \textbf{$+5$} & $894$ & Direct ($\dim=10$) & $47,586$ \\
+$A(30,12,14)$ & $289$ & $289$ & \textbf{290} & \textbf{$+1$} & $801$ & Direct ($\dim=12$) & $41,905$ \\
+$A(32,12,11)$ & $215$ & $215$ & \textbf{217} & \textbf{$+2$} & $573$ & Direct ($\dim=31$) & $23,436$ \\
+$A(29,12,14)$ & $174$ & $174$ & \textbf{176} & \textbf{$+2$} & $492$ & Direct ($\dim=26$) & $15,400$ \\
+$A(29,12,13)$ & $154$ & $154$ & \textbf{155} & \textbf{$+1$} & $441$ & Direct ($\dim=18$) & $11,935$ \\
+$A(29,12,12)$ & $121$ & $121$ & \textbf{129} & \textbf{$+8$} & $298$ & Direct ($\dim=20$) & $8,256$ \\
+$A(28,12,11)$ & $65$ & $65$ & \textbf{71} & \textbf{$+6$} & $147$ & Direct ($\dim=20$) & $2,485$ \\
+$A(27,12,11)$ & $54$ & $54$ & \textbf{58} & \textbf{$+4$} & $90$ & Direct ($\dim=11$) & $1,653$ \\
+\midrule
+\textbf{Total} & --- & --- & \textbf{2,488} & \textbf{$+47$} & --- & 10 records & \textbf{455,437} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Method: Full-Hypercube Harvesting and Pure-\texttt{OM-2} Adaptive Clique LNS}
+
+Prior half-space BCH extensions kept all $572$ (or $400$) linear coset words frozen, restricting search
+to the complementary half-space. Unfreezing BCH base words and breaking out of the $20$-dimensional
+affine span requires harvesting low-conflict weight-$w$ candidates across the entire $\binom{n}{w}$
+hypercube without subspace bias. I implemented the entire search and verification pipeline in pure
+seeded \texttt{OM-2} (zero C, zero GCC, zero CUDA, zero Python solver code):
+\begin{itemize}
+  \item \texttt{experiments/brouwer\_cwc\_records/cwc\_verify\_pure.om}
+  \item \texttt{experiments/brouwer\_cwc\_records/cwc\_universe\_scan.om}
+  \item \texttt{experiments/brouwer\_cwc\_records/cwc\_lns\_clique.om}
+  \item \texttt{experiments/brouwer\_cwc\_records/cwc\_bipartite\_unfreeze.om}
+  \item \texttt{experiments/brouwer\_cwc\_records/cwc\_ord32\_pool\_is.om}
+  \item \texttt{experiments/brouwer\_cwc\_records/cwc\_gb10\_gram\_verify.om}
+\end{itemize}
+
+For $n=32, w=15$, \texttt{cwc\_universe\_scan.om} partitions the $\binom{32}{15} = 565{,}722{,}720$
+hypercube by upper $16$-bit prefix using a $64$\,KB popcount lookup table and early-exit bucket pruning,
+harvesting every word in $\{0,1\}^{32}$ with $\le k$ conflicts against the active champion in
+$3.19$--$8.8$\,s across 20 Grace cores (including thousands of words strictly outside the $20$-dimensional
+affine span and outside the $[32,21,6]$ extended BCH supercode). Pure-\texttt{OM-2} adaptive clique LNS,
+bipartite BCH-unfreeze solvers (\texttt{cwc\_lns\_clique.om}, \texttt{cwc\_bipartite\_unfreeze.om}),
+and Breakout Local Search ingest these non-linear pools, alternating adaptive ruin,
+Tomita maximum-clique repair, exact $(2,3)$-swap sweeps, and fresh-vertex plateau walks.
+
+\section{Certified World-Record Witnesses}
+
+Every codeword file is attached verbatim in both ASCII \texttt{0}/\texttt{1} format and
+Brouwer's canonical \texttt{\$BASE=16} hexadecimal format (\texttt{a<n>.12.<w>.<M>H}),
+round-trip verified for bit-exact equivalence.
+
+\subsection{Record 1: $A(32, 12, 15) \ge 642$ ($+12$ vs.\ Live Brouwer $630$, $+9$ vs.\ OpenAI Dot $633$)}
+
+\begin{theorem}\label{thm:r1}
+$A(32, 12, 15) \ge 642$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Decomposes over the MSB-first extended dual $[32,11,12]$ BCH code into $558$ coset words ($e=\texttt{0x7c679680}$) plus $84$ non-BCH extension words ($\mathbb{F}_2$-affine dimension $20$).
+Exhaustive verification confirms exact cardinality $M=642$, exact length $n=32$,
+constant weight $w=15$, $\min d_H = 12$, $\max \operatorname{ov} = 9$,
+$205,761$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_32\_12\_15\_M642.txt} (\texttt{SHA-256} \texttt{9d11df96027a36f2...\allowbreak de818bb2f06f},
+FNV-64 \texttt{0x784d270cbea6ee86}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a32.12.15.642H} (\texttt{SHA-256} \texttt{ae217dd108c17848...\allowbreak c6a2897a2039}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_32\_12\_15}.
+
+\subsection{Record 2: $A(32, 12, 13) \ge 441$ ($+6$ vs.\ Live Brouwer $435$)}
+
+\begin{theorem}\label{thm:r2}
+$A(32, 12, 13) \ge 441$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Decomposes over the MSB-first extended dual $[32,11,12]$ BCH code into $379$ coset words ($e=\texttt{0x41738278}$) plus $62$ non-BCH extension words ($\mathbb{F}_2$-affine dimension $22$).
+Exhaustive verification confirms exact cardinality $M=441$, exact length $n=32$,
+constant weight $w=13$, $\min d_H = 12$, $\max \operatorname{ov} = 7$,
+$97,020$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_32\_12\_13\_M441.txt} (\texttt{SHA-256} \texttt{884ec0861401a68d...\allowbreak f774a86ee740},
+FNV-64 \texttt{0x654e8c9b59dde9e7}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a32.12.13.441H} (\texttt{SHA-256} \texttt{bd44067b0b1fb9eb...\allowbreak b80017223f26}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_32\_12\_13}.
+
+\subsection{Record 3: $A(30, 12, 15) \ge 309$ ($+5$ vs.\ Live Brouwer $304$)}
+
+\begin{theorem}\label{thm:r3}
+$A(30, 12, 15) \ge 309$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Verified directly across all $47,586$ unordered pairs via chunked kernel reduction ($\mathbb{F}_2$-affine dimension $10$).
+Exhaustive verification confirms exact cardinality $M=309$, exact length $n=30$,
+constant weight $w=15$, $\min d_H = 12$, $\max \operatorname{ov} = 9$,
+$47,586$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_30\_12\_15\_M309.txt} (\texttt{SHA-256} \texttt{b707de74945fd403...\allowbreak 6b9c6013c0b3},
+FNV-64 \texttt{0x5a88dd53211262ab}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a30.12.15.309H} (\texttt{SHA-256} \texttt{5a9756692acd569b...\allowbreak 00ed4f421158}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_30\_12\_15}.
+
+\subsection{Record 4: $A(30, 12, 14) \ge 290$ ($+1$ vs.\ Live Brouwer $289$)}
+
+\begin{theorem}\label{thm:r4}
+$A(30, 12, 14) \ge 290$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Verified directly across all $41,905$ unordered pairs via chunked kernel reduction ($\mathbb{F}_2$-affine dimension $12$).
+Exhaustive verification confirms exact cardinality $M=290$, exact length $n=30$,
+constant weight $w=14$, $\min d_H = 12$, $\max \operatorname{ov} = 8$,
+$41,905$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_30\_12\_14\_M290.txt} (\texttt{SHA-256} \texttt{a18193393183ae8d...\allowbreak 81dd8cd5da71},
+FNV-64 \texttt{0x4056fc237fd582c5}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a30.12.14.290H} (\texttt{SHA-256} \texttt{a07f94d382478d06...\allowbreak 5aa720714fac}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_30\_12\_14}.
+
+\subsection{Record 5: $A(32, 12, 11) \ge 217$ ($+2$ vs.\ Live Brouwer $215$)}
+
+\begin{theorem}\label{thm:r5}
+$A(32, 12, 11) \ge 217$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Verified directly across all $23,436$ unordered pairs via chunked kernel reduction ($\mathbb{F}_2$-affine dimension $31$).
+Exhaustive verification confirms exact cardinality $M=217$, exact length $n=32$,
+constant weight $w=11$, $\min d_H = 12$, $\max \operatorname{ov} = 5$,
+$23,436$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_32\_12\_11\_M217.txt} (\texttt{SHA-256} \texttt{39105f3d4db218f7...\allowbreak d805017e717b},
+FNV-64 \texttt{0x9c80b3bd053cbc16}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a32.12.11.217H} (\texttt{SHA-256} \texttt{d35c67f70f14b7bf...\allowbreak a3327e3be1e9}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_32\_12\_11}.
+
+\subsection{Record 6: $A(29, 12, 14) \ge 176$ ($+2$ vs.\ Live Brouwer $174$)}
+
+\begin{theorem}\label{thm:r6}
+$A(29, 12, 14) \ge 176$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Verified directly across all $15,400$ unordered pairs via chunked kernel reduction ($\mathbb{F}_2$-affine dimension $26$).
+Exhaustive verification confirms exact cardinality $M=176$, exact length $n=29$,
+constant weight $w=14$, $\min d_H = 12$, $\max \operatorname{ov} = 8$,
+$15,400$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_29\_12\_14\_M176.txt} (\texttt{SHA-256} \texttt{81c4982a0460ac79...\allowbreak 9b93ee7eb1f5},
+FNV-64 \texttt{0x30444ed8ceff50e0}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a29.12.14.176H} (\texttt{SHA-256} \texttt{1b73ade00951a947...\allowbreak c2efa988ba23}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_29\_12\_14}.
+
+\subsection{Record 7: $A(29, 12, 13) \ge 155$ ($+1$ vs.\ Live Brouwer $154$)}
+
+\begin{theorem}\label{thm:r7}
+$A(29, 12, 13) \ge 155$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Verified directly across all $11,935$ unordered pairs via chunked kernel reduction ($\mathbb{F}_2$-affine dimension $18$).
+Exhaustive verification confirms exact cardinality $M=155$, exact length $n=29$,
+constant weight $w=13$, $\min d_H = 12$, $\max \operatorname{ov} = 7$,
+$11,935$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_29\_12\_13\_M155.txt} (\texttt{SHA-256} \texttt{31ede39c84ffe03e...\allowbreak 6aded1d446c1},
+FNV-64 \texttt{0x6f7d3ac73da79e48}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a29.12.13.155H} (\texttt{SHA-256} \texttt{e2abcb510e4c523f...\allowbreak 4b7e1aad049a}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_29\_12\_13}.
+
+\subsection{Record 8: $A(29, 12, 12) \ge 129$ ($+8$ vs.\ Live Brouwer $121$)}
+
+\begin{theorem}\label{thm:r8}
+$A(29, 12, 12) \ge 129$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Verified directly across all $8,256$ unordered pairs via chunked kernel reduction ($\mathbb{F}_2$-affine dimension $20$).
+Exhaustive verification confirms exact cardinality $M=129$, exact length $n=29$,
+constant weight $w=12$, $\min d_H = 12$, $\max \operatorname{ov} = 6$,
+$8,256$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_29\_12\_12\_M129.txt} (\texttt{SHA-256} \texttt{b58099fa5c8753e7...\allowbreak 4d578aaa8b06},
+FNV-64 \texttt{0x2727e3cfe18de0d9}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a29.12.12.129H} (\texttt{SHA-256} \texttt{fe300287536c5ebc...\allowbreak dce24ace9547}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_29\_12\_12}.
+
+\subsection{Record 9: $A(28, 12, 11) \ge 71$ ($+6$ vs.\ Live Brouwer $65$)}
+
+\begin{theorem}\label{thm:r9}
+$A(28, 12, 11) \ge 71$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Verified directly across all $2,485$ unordered pairs via chunked kernel reduction ($\mathbb{F}_2$-affine dimension $20$).
+Exhaustive verification confirms exact cardinality $M=71$, exact length $n=28$,
+constant weight $w=11$, $\min d_H = 12$, $\max \operatorname{ov} = 5$,
+$2,485$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_28\_12\_11\_M71.txt} (\texttt{SHA-256} \texttt{e9709d9ceb8ad4c2...\allowbreak 3ff8e5d24ce9},
+FNV-64 \texttt{0x531ca6858d792fb2}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a28.12.11.71H} (\texttt{SHA-256} \texttt{cd2177363dfdc2cc...\allowbreak 05612138b2d0}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_28\_12\_11}.
+
+\subsection{Record 10: $A(27, 12, 11) \ge 58$ ($+4$ vs.\ Live Brouwer $54$)}
+
+\begin{theorem}\label{thm:r10}
+$A(27, 12, 11) \ge 58$.
+\end{theorem}
+
+\paragraph{Witness Summary.}
+Verified directly across all $1,653$ unordered pairs via chunked kernel reduction ($\mathbb{F}_2$-affine dimension $11$).
+Exhaustive verification confirms exact cardinality $M=58$, exact length $n=27$,
+constant weight $w=11$, $\min d_H = 12$, $\max \operatorname{ov} = 5$,
+$1,653$ unordered pairs checked, and $0$ violations.
+Raw ASCII \texttt{0}/\texttt{1} file: \texttt{A\_27\_12\_11\_M58.txt} (\texttt{SHA-256} \texttt{c1eaf6ddc9cba50a...\allowbreak 17e09f096f66},
+FNV-64 \texttt{0x0e8dbedad81335eb}).
+Brouwer \texttt{\$BASE=16} hex file: \texttt{a27.12.11.58H} (\texttt{SHA-256} \texttt{e64dae74fc65e52e...\allowbreak 8d7755598da1}).
+Mechanized in \texttt{BrouwerCwcD12Wave2WorldRecords.lean} as \texttt{world\_record\_A\_27\_12\_11}.
+
+
+\section{Zero-Wolfram Multi-Oracle Verification and Negative Controls}
+
+\subsection{Oracle 1: Zero-Mathlib Lean~4.36.0 Formal Proof}
+The standalone proof file \texttt{BrouwerCwcD12Wave2WorldRecords.lean} (\texttt{SHA-256} \texttt{18d7ab13c46c2cf0...\allowbreak 3d5b81ef930e})
+imports zero external libraries (zero Mathlib) and compiles under Lean~4.36.0 with \texttt{EXIT\_CODE=0},
+490 verified theorems, $0$ \texttt{sorry}, $0$ \texttt{native\_decide},
+and \texttt{\#print axioms} restricted strictly to subsets of standard Lean core axioms
+\texttt{\{propext, Classical.choice, Quot.sound\}}. Every BCH-core record is verified via
+\texttt{bch\_extension\_sound} (combining complete $2047$-word kernel proof \texttt{bch32\_min\_weight}
+with chunked \texttt{rfl} cross-pair checks), while general non-BCH or $n<32$ codes are verified
+exhaustively via chunked \texttt{direct\_chunk\_sound} and \texttt{code\_append\_sound}.
+Five broken-model negative controls (\texttt{neg\_ctrl\_duplicate\_word},
+\texttt{neg\_ctrl\_wrong\_weight}, \texttt{neg\_ctrl\_distance\_violation},
+\texttt{neg\_ctrl\_out\_of\_range\_bit}, and \texttt{neg\_ctrl\_corrupted\_champion\_word})
+are formally refuted inside the same file.
+
+\subsection{Oracle 2: Pure-\texttt{OM-2} Witness Collider \& Standalone Python~3 Cross-Check}
+Both \texttt{src/omsci\_brouwer\_cwc\_d12\_wave2\_world\_records.om} and \texttt{verify\_cwc\_standalone.py} independently
+verify every codeword length, weight, uniqueness, and all $455,437$ unordered pairs,
+confirming bit-exact FNV-64 agreement and catching all deliberate corruption controls.
+
+\subsection{Oracle 3: Static Hazard Audit (\texttt{omega-inspector})}
+All 8/8 pure-\texttt{OM-2} source files
+passed \texttt{omega-inspector scan --strict --json} with \texttt{rc=0}, \texttt{verdict=CLEAN},
+\texttt{reg\_over=0}, and \texttt{call\_cycles=0}.
+
+\subsection{Oracle 4: Three-Node Bit-Exact \texttt{OMSC01} Capsule Parity}
+Compiling and executing \texttt{src/omsci\_brouwer\_cwc\_d12\_wave2\_world\_records.om} produces the bit-identical $672$-byte
+capsule \texttt{paper/brouwer\_cwc\_d12\_wave2\_world\_records.omp} (\texttt{SHA-256} \texttt{c4af83b04247d9c9...\allowbreak 41a9c9690a02},
+\texttt{x0=0x7c5d0d82aa1f6a3a}, \texttt{root=0x37ea132f11ebaaab}) across Apple Silicon macOS (\texttt{a64macos}),
+NVIDIA DGX Spark (\texttt{a64linux}), and Raspberry Pi~5 \texttt{hub} (\texttt{a64linux}).
+Flipping any single bit causes \texttt{omega-inspector verify-capsule} and the fail-closed S9
+publisher to abort with \texttt{rc=61} and $0$ bytes emitted.
+
+\subsection{Oracle 5: Live 48-SM Blackwell GB10 Gram-Matrix Verification}
+Every witness code was uploaded to live NVIDIA Blackwell GB10 silicon ($48$ SMs, $384$ warps,
+driverless ARM SMMUv3/VFIO, zero \texttt{nvidia.ko}, zero CUDA) via pure-\texttt{OM-2}
+\texttt{cwc\_gb10\_gram\_verify.om}, executing \texttt{HMMA.16816.F32.BF16} binary overlap Gram matrices
+(\texttt{scope=FULL\_WORKLOAD\_GPU\_PASS}, \texttt{workload\_kind=gemm},
+\texttt{payload\_bytes=1806336}, \texttt{gemm\_shape=672x672x32},
+\texttt{diffs=0}, \texttt{fault=0x00000000}, \texttt{XID\_DELTA=0},
+\texttt{dmesg\_base=1507}).
+
+
+\section{Standalone Reproduction Instructions}
+
+\begin{verbatim}
+# 1. Verify 100% Zenodo deposit integrity
+sha256sum -c SHA256SUMS.txt
+
+# 2. Verify all raw 0/1 codewords + 4 negative controls (zero dependencies)
+python3 verify_cwc_standalone.py --negative-control \
+  --file <A_n_12_w_M.txt> --n <n> --d 12 --w <w>
+
+# 3. Type-check zero-Mathlib Lean 4.36.0 proof (0 sorry, 0 native_decide)
+lean BrouwerCwcD12Wave2WorldRecords.lean
+\end{verbatim}
+
+\section{Honest Scope Boundaries and Limitations}
+
+\begin{enumerate}
+  \item \textbf{Constructive Lower Bounds Only:} These witnesses strictly raise the known lower
+  bounds on $A(n,12,w)$ while substantial gaps remain to the best known SDP/LP upper bounds
+  \cite{schrijver2005,polak2018}. Optimality is not claimed.
+  \item \textbf{Snapshot Pinning:} Tabulated baseline deltas are pinned to the December~5, 2026 fetch
+  (\texttt{Last-Modified: Thu, 03 Dec 2026 01:01:20 GMT}, $+47$ total codewords), and every witness
+  also strictly improves the subsequent December~5/6, 2026 \texttt{Andw.html} update
+  ($A(32,12,15)=640^{\text{Al}}$ beaten by $+2$ via the $Z_5$-symmetric size-$31$ orbit
+  of $\operatorname{Aut}(\operatorname{BCH}(31,10,12))$, and $A(32,12,13)=439^{\text{Al}}$
+  beaten by $+2$, $+33$ total codewords vs.\ live December~6, 2026 \texttt{Andw.html}).
+\end{enumerate}
+
+\section*{AI Tooling Disclosure}
+
+I am the sole human author of this preprint and take full responsibility for all mathematical
+statements, code, proofs, and claims. During this campaign, I used AI coding and research assistants
+(Google Antigravity / Gemini) to help engineer pure-\texttt{OM-2} search and harvesting kernels,
+generate Lean~4 proof scripts, and assemble manuscripts. No AI system is listed as an author; every
+mathematical claim and witness was independently certified by deterministic non-AI oracles
+(Lean~4.36.0 kernel reduction, standalone Python~3 pair verification, \texttt{omega-inspector},
+and three-node bit-exact \texttt{OMSC01} capsule verification).
+
+\begin{thebibliography}{9}
+\bibitem{bsss1990}
+A.\ E.\ Brouwer, J.\ B.\ Shearer, N.\ J.\ A.\ Sloane, and W.\ D.\ Smith, ``A new table of constant weight codes,'' \emph{IEEE Transactions on Information Theory}, vol.\ 36, no.\ 6, pp.\ 1334--1380, 1990.
+
+\bibitem{schrijver2005}
+A.\ Schrijver, ``New code upper bounds from the Terwilliger algebra and semidefinite programming,'' \emph{IEEE Transactions on Information Theory}, vol.\ 51, no.\ 8, pp.\ 2859--2866, 2005.
+
+\bibitem{shp2006}
+D.\ H.\ Smith, L.\ A.\ Hughes, and S.\ Perkins, ``A new table of constant weight codes of length greater than 28,'' \emph{Electronic Journal of Combinatorics}, vol.\ 13, no.\ 1, \#A2, 2006.
+
+\bibitem{ms2009}
+R.\ Montemanni and D.\ H.\ Smith, ``Heuristic algorithms for constructing binary constant weight codes,'' \emph{IEEE Transactions on Information Theory}, vol.\ 55, no.\ 10, pp.\ 4651--4656, 2009.
+
+\bibitem{polak2018}
+S.\ C.\ Polak, ``Semidefinite programming bounds for constant-weight codes,'' \emph{IEEE Transactions on Information Theory}, vol.\ 65, no.\ 1, pp.\ 28--38, 2019.
+
+\bibitem{brouwer2026}
+A.\ E.\ Brouwer, ``Bounds for constant weight binary codes ($A(n,d,w)$),'' live online table at \url{https://aeb.win.tue.nl/codes/Andw.html}, fetched December~5, 2026 (Last-Modified December~3, 2026).
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,80 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+
+\newtheorem{theorem}{Theorem}[section]
+
+\title{Symmetric Group $S_5 \cong \mathrm{PGL}_2(\mathbb{F}_5)$ Two-Sided Ramanujan Cayley Graphs: Universal Sign-Character Bipartiteness Obstruction and Exact $\mathbb{Z}[S_5]$ Cubic and Quartic Sum-of-Squares Certificates in Zero-Mathlib Lean~4}
+\author{M. Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111} \quad\textbar\quad \texttt{drake@aienos.com}}
+\date{December 2, 2026}
+
+\sloppy
+\begin{document}
+\maketitle
+
+\begin{abstract}
+I prove in zero-dependency Lean~4.36.0 core (\texttt{Wave21SymmetricGroup\allowbreak S5RamanujanSOS.lean}, \texttt{0 sorry}, \texttt{0 native\_decide}, zero Mathlib imports, $4$ standard-axiom theorems + $4$ strictly zero-axiom literal \texttt{neg\_ctrl\_*} broken-model controls) a universal character-eigenvector bipartiteness obstruction for Cayley graphs alongside explicit exact integer group-ring sum-of-squares (SOS) certificates proving that the symmetric group $S_5 \cong \mathrm{PGL}_2(\mathbb{F}_5)$ ($n = 120$) admits non-bipartite two-sided Ramanujan Cayley graphs at both cubic degree $d = 3$ and quartic degree $d = 4$. First, I prove that for any group $G$ and multiplicative character $\chi : G \to \mathbb{Z}$, $\chi$ is an exact eigenvector of the Cayley adjacency operator $A_S$ with eigenvalue $\sum_{s \in S} \chi(s)$ (\texttt{cayley\_char\_eigenvector}); consequently, any generating set $S \subset S_n$ consisting solely of odd permutations forces eigenvalue $-d$ (\texttt{odd\_gen\_cayley\_bipartite\_eigenvector}), obstructing non-bipartite Ramanujan expansion. Second, bypassing this obstruction with mixed-parity symmetric generating sets, I construct explicit integer elements $B_3, B_4 \in \mathbb{Z}[S_5]$ ($120$ coefficients each) certifying: (1) cubic ($d = 3$) non-bipartite Ramanujan bound $\lambda \approx 2.7093 < 2\sqrt{2}$ on $n = 120$ ($8.57\times$ above the two-sided cubic circulant ceiling $R_{\mathrm{circ}}^{\mathrm{nb}}(3) = 14$) with strict Gershgorin SOS margin $\mathrm{diag} = 39{,}921{,}720 > 18{,}197{,}520 = \mathrm{off}_{\ell_1}$ ($2.19\times$, \texttt{cert\_S5\_cubic\_d3}); and (2) quartic ($d = 4$) non-bipartite Ramanujan bound $\lambda \approx 3.3028 < 2\sqrt{3}$ on $n = 120$ ($3.43\times$ above $R_{\mathrm{circ}}^{\mathrm{nb}}(4) = 35$) with margin $\mathrm{diag} = 66{,}223{,}480 > 19{,}283{,}440 = \mathrm{off}_{\ell_1}$ ($3.43\times$, \texttt{cert\_S5\_quartic\_d4}). Independently, a pure seeded \texttt{OM-2} verifier audits all $240$ SOS coefficients and $4/4$ negative controls, sealing a 3-node bit-exact 672-byte \texttt{OMSC01} capsule (\texttt{4cfeb3da...}).
+\end{abstract}
+
+\section{Main Theorems and Exact $\mathbb{Z}[S_5]$ SOS Certificates}
+Constructing explicit non-bipartite Ramanujan Cayley graphs of low degree ($d = 3, 4$) on non-abelian finite groups extends the classical Lubotzky--Phillips--Sarnak and Margulis expander literature~\cite{LPS1988,AR1994,Kassabov2007} into machine-checkable exact group-ring arithmetic.
+
+\begin{theorem}[{Universal Character-Eigenvector and Odd-Generator Bipartiteness Obstruction}]
+Let $G$ be a group, $S \subset G$ a finite symmetric generating set of size $d$, and $\chi : G \to \mathbb{Z}$ a multiplicative homomorphism ($\chi(gh) = \chi(g)\chi(h)$). Then $(A_S \chi)(g) = (\sum_{s \in S} \chi(s))\,\chi(g)$ for all $g \in G$ (\texttt{cayley\_char\_eigenvector}). In particular, for $G = S_n$ and $\chi = \operatorname{sgn}$, if every $s \in S$ is an odd permutation then $-d$ is an exact eigenvalue of $A_S$ (\texttt{odd\_gen\_cayley\_bipartite\_eigenvector}), so $\mathrm{Cay}(S_n, S)$ is bipartite and cannot be two-sided non-bipartite Ramanujan.
+\end{theorem}
+
+\begin{theorem}[{Exact $\mathbb{Z}[S_5]$ Cubic ($d=3$) and Quartic ($d=4$) Ramanujan SOS Certificates}]
+Let $n = |S_5| = 120$. Mixing odd and even permutations yields two non-bipartite two-sided Ramanujan Cayley graphs certified by exact integer group-ring elements $B_3, B_4 \in \mathbb{Z}[S_5]$:
+\begin{enumerate}
+  \item \emph{Cubic ($d = 3$, \texttt{cert\_S5\_cubic\_d3})}: $S_3 = \{(3\;4),\, (0\;2\;4\;1\;3)^{\pm 1}\}$ satisfies $\lambda_{\max}^2 \le 8$ via $10^6 \cdot (120(8\mathbf{1} - A^2) + 9 J) - 120\, B_3^{\ast} B_3$ having strict diagonal dominance $39{,}921{,}720 > 18{,}197{,}520$ ($2.19\times$ margin).
+  \item \emph{Quartic ($d = 4$, \texttt{cert\_S5\_quartic\_d4})}: $S_4 = \{(1\;2\;4\;3)^{\pm 1},\, (0\;1\;4\;2\;3)^{\pm 1}\}$ satisfies $\lambda_{\max}^2 \le 12$ via $10^6 \cdot (120(12\mathbf{1} - A^2) + 16 J) - 120\, B_4^{\ast} B_4$ having strict diagonal dominance $66{,}223{,}480 > 19{,}283{,}440$ ($3.43\times$ margin).
+\end{enumerate}
+Four strictly zero-axiom literal negative controls verify non-commutativity of $S_5$, failure of sub-Ramanujan thresholds ($6$ for $d=3$ and $10$ for $d=4$), and the $-d$ bipartiteness eigenvalue for all-odd transpositions.
+\end{theorem}
+
+\section{Pure Seeded OM-2 Verification and 3-Node Capsule Parity}
+Independently of Spark Lean~4.36.0 (\texttt{RC=0}, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, $4$ standard-axiom + $4$ zero-axiom declarations), my pure seeded \texttt{OM-2} verifier (\texttt{src/omsci\_symmetric\_group\_s5\_\allowbreak cubic\_quartic\_ramanujan\_sos\_lean4.om}, \texttt{omega-inspector --strict} \texttt{CLEAN}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}) directly computes the $S_5$ multiplication table, evaluates both $120$-element convolutions $B_3^{\ast} B_3$ and $B_4^{\ast} B_4$, verifies all $4/4$ negative controls, and seals a 3-node bit-exact 672-byte \texttt{OMSC01} capsule.
+
+\begin{table}[h]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} proof capsule parity and verification receipts (Paper \#218).}
+\label{tab:parity}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Node / Check & Target / Scope & Verified Receipt / SHA-256 \\
+\midrule
+MacBook Apple Silicon & \texttt{a64macos} (\texttt{omc}) & \texttt{4cfeb3da1404d254c8e0f535cf7ed4f6b8dc66312371efa1bee5396ecab178d4} \\
+DGX Spark (Grace) & \texttt{a64linux} (\texttt{omc}) & \texttt{4cfeb3da1404d254c8e0f535cf7ed4f6b8dc66312371efa1bee5396ecab178d4} \\
+Raspberry Pi~5 (\texttt{hub}) & \texttt{a64linux} (\texttt{omc}) & \texttt{4cfeb3da1404d254c8e0f535cf7ed4f6b8dc66312371efa1bee5396ecab178d4} \\
+Capsule Commitments & \texttt{X0} / \texttt{ROOT} / \texttt{WITNESS\_HASH} & \texttt{0xd3cf27b52213d229} / \texttt{0x3ab58ce177523b29} / \texttt{0x227bb11bb5c5575e} \\
+\texttt{omega-inspector} & \texttt{verify-capsule} / 1-bit tamper & \texttt{rc=0 PASS} / \texttt{rc=61 ERR\_TAMPER} \\
+GPU Scope & Pure CPU exact verification & \texttt{NOT\_RUN} (no GPU workload claimed) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this paper. I used AI coding and theorem-proving assistants as tooling during witness search, formalization, and manuscript typesetting; every mathematical theorem, Lean~4.36.0 proof, and pure \texttt{OM-2} verifier was independently kernel-checked and bit-exact audited across three physical machines.
+
+\begin{thebibliography}{9}
+\bibitem{LPS1988}
+A.~Lubotzky, R.~Phillips, and P.~Sarnak,
+\emph{Ramanujan graphs},
+Combinatorica \textbf{8} (1988), 261--277.
+\bibitem{AR1994}
+N.~Alon and Y.~Roichman,
+\emph{Random Cayley graphs and expanders},
+Random Structures \& Algorithms \textbf{5} (1994), no.~2, 271--284.
+\bibitem{Kassabov2007}
+M.~Kassabov,
+\emph{Symmetric groups and expander graphs},
+Inventiones Mathematicae \textbf{170} (2007), 327--354.
+\end{thebibliography}
+\end{document}

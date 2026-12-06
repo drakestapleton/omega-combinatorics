@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "title": "Full 3D Icosahedral Group I_h = A_5 x Z_2 (n=120): Zero-Axiom Direct-Product Theorems and Exact Cubic & Golden-Ratio Quartic Ramanujan SOS Certificates",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I complete the order-120 non-abelian group Ramanujan trifecta (S_5, SL_2(F_5), I_h = A_5 x Z_2) with 9/10 strictly zero-axiom Lean 4.36.0 declarations (Wave41IcosahedralA5xZ2RamanujanSOS.lean, 4 neg_ctrl_*, 0 sorry, 0 native_decide), proving universal odd-coset bipartiteness, central-involution separation from S_5, and exact K=2000 Z[A_5 x Z_2] cubic (3.345x margin) and golden-ratio 2*phi quartic (4.330x margin) Ramanujan SOS certificates, sealed in a 3-node bit-exact 672-byte OMSC01 capsule.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Ramanujan graphs",
+      "icosahedral group",
+      "sum of squares",
+      "Lean 4",
+      "OMSC01"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this proof-carrying artifact or manuscript, please cite it as below."
+title: "First Four Certified Non-Lift Facet Orbits of the 10-Party (N=9, 511-Dimensional) Holographic Entropy Cone: 14,515,200 New Facets Proved in Pure Seeded Omega and Standalone Lean 4.36.0"
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    affiliation: "AIEN"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: 2026-12-03
+version: "1.0.0"
+license: "Apache-2.0"

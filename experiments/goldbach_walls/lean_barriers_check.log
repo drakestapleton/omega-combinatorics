@@ -1,0 +1,87 @@
+=== Lean 4.36.0 Verification Receipt ===
+Host: spark-b87b (aarch64)
+Date UTC: 2026-12-06T15:19:47Z
+Version: Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+File: proofs/GoldbachBarriersExactLaw.lean
+SHA256: f89c42f97451e6c8ed75c51c9e2f24aa6dbe01084065c17de7b803802c359a15
+Command: PATH=$HOME/.elan/bin:$PATH taskset -c 0,1 nice -n 10 lean -DwarningAsError=true proofs/GoldbachBarriersExactLaw.lean
+=== Compiler & Axiom Audit Output ===
+'GoldbachBarriersExactLaw.prime_dvd_mul' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.smallestDivisor_isPrime_and_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.isPrimeB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.goldbachR2_pos_implies_exists_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.circle_method_positivity' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.circle_method_exists_goldbach_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.parseval_l2_wall_obstruction' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.parseval_l2_wall_equal_energy_witness' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.discrete_minor_arc_triangle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.discrete_minor_arc_destructive_saturation' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.phase_cancellation_breaks_l2_wall' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.phase_cancellation_rational_breaks_l2_wall' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.attack1_n262144_q22_anchor_certifies_positivity' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.cancellation_regime_beats_parseval_wall' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_ternary' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.liouville_pm_one' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_prime_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_semiprime_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.liouville_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.liouville_semiprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.liouville_separates_primes_from_semiprimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachBarriersExactLaw.not_squarefree_mul_four' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_mul_four_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_mul_four_zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.parity_partition_of_unity' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.selberg_weight_zero_on_odd_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.selberg_weight_two_on_odd_semiprimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachBarriersExactLaw.selberg_mod4_even_omega_zero_on_all_mult4' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.wEvenMassMatched_zero_on_all_mult4' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.mass_matched_parity_divergence_window24' does not depend on any axioms
+'GoldbachBarriersExactLaw.e2m1_ternary_exact_roundtrip' does not depend on any axioms
+'GoldbachBarriersExactLaw.e2m1_mobius_exact_roundtrip' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.e2m1_liouville_exact_roundtrip' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.e2m1_signed_product_zero_rounding_error' does not depend on any axioms
+'GoldbachBarriersExactLaw.mobius_block4_nz_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_split_meta_and_sparsity_valid' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_sparse24_split_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.mobius_sparse24_nvfp4_dot_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.omma_tile_mobius_2stream_nvfp4_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachBarriersExactLaw.euler_factor_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.singular_series_strict_increase_on_odd_prime' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.singular_ratio_pos_and_ge_one' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.singular_ratio_strict_gt_one_of_nonempty' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.singular_ratio_eq_one_iff_empty' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.pow2_no_odd_prime_divisor' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.pow2_or_has_odd_prime_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.even_has_no_odd_prime_divisor_iff_pow2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachBarriersExactLaw.hostile_pow2_anchor_512' does not depend on any axioms
+'GoldbachBarriersExactLaw.hostile_pow2_witness_1024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.hostile_pow2_witness_2048' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.hostile_pow2_witness_4096' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.hostile_pow2_witness_8192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.sm121_r58_scaleb_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachBarriersExactLaw.neg_ctrl_1_triangle_fails_without_cancellation' does not depend on any axioms
+'GoldbachBarriersExactLaw.neg_ctrl_2_boundary_cancellation_fails' does not depend on any axioms
+'GoldbachBarriersExactLaw.neg_ctrl_3_parity_blind_misses_primes' does not depend on any axioms
+'GoldbachBarriersExactLaw.neg_ctrl_4_even_omega_zero_vs_primes' does not depend on any axioms
+'GoldbachBarriersExactLaw.neg_ctrl_5_dropping_4k_squarefree_breaks_mobius' does not depend on any axioms
+'GoldbachBarriersExactLaw.neg_ctrl_6_single_stream_2_4_fails_mobius' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.neg_ctrl_7_wrong_nvfp4_sign_nibble_breaks_neg1' does not depend on any axioms
+'GoldbachBarriersExactLaw.neg_ctrl_8_even_prime_2_hits_zero_denominator' does not depend on any axioms
+'GoldbachBarriersExactLaw.neg_ctrl_9_non_pow2_exceeds_minimal_floor' depends on axioms: [propext, Quot.sound]
+'GoldbachBarriersExactLaw.neg_ctrl_10_prime5_tamper_corrupts_hostile_16' does not depend on any axioms
+'GoldbachBarriersExactLaw.neg_ctrl_11_sm121_r6_overlaps_a_frag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachBarriersExactLaw.neg_ctrl_12_sm121_r10_overlaps_b_frag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Exit Code: 0 (PASS, 0 warnings, 0 sorry, 0 native_decide) ===

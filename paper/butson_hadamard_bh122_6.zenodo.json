@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "First-Ever Construction of the Open Prime-Doubled Butson Hadamard Matrix BH(122, 6) via an Index-6 Cyclotomic-Coset Symmetric 2-Circulant Over Z[zeta_6] in Pure Seeded Omega (OM-2) with Zero-Mathlib Lean 4 Proofs",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting the first-ever explicit construction of the open prime-doubled Butson Hadamard matrix BH(122, 6) (n = 2 x 61, absent from Czifra-Matolcsi-Szollosi 2026 Table 1, arXiv:2511.11230) as an index-6 cyclotomic-coset symmetric 2-circulant over Z[zeta_6] (G_0 = <3> <= Z_61*) discovered in 100% Pure Seeded Omega (OM-2). Exact unitarity U^dagger U = U U^dagger = 122 I_122 is certified by standalone zero-float Z[x]/(Phi_6(x)) Python verification, zero-Mathlib Lean 4.36.0 (QuantumWorldRecordsW2.lean, 19 theorems, 6 neg_ctrl, axioms subset of {propext}, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 HMMA.16816.F32.BF16 exact Gram (re_diffs=0, im_diffs=0) + OMMA.SF.SP.168128 real-payload sweep (883.595 TFLOP/s, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["Butson Hadamard matrix", "BH(122, 6)", "cyclotomic coset", "Eisenstein integers", "complex Hadamard", "quantum information", "Lean 4", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 72fa79a3e0f475a5886249c13772a3334376dc681cfa758333a32f5c40072f29 (x0=bbad44d706bf9b28, root=bec84a5a2a443f5a). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

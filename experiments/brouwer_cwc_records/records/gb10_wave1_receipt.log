@@ -1,0 +1,25 @@
+=== CWC WAVE 1 LIVE 48-SM BLACKWELL GB10 SILICON RECEIPT ===
+timestamp_utc=2026-12-02T05:03:40Z
+vfio_holder= 105072 omega-vfio-comp
+dmesg_lines_before=2973 xid_before=0
+--- Part 1: Live 48-SM GB10 HMMA.16816.F32.BF16 Parity & Record Verification ---
+GB10_HMMA_HAMMING_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_BCH_INIT n=30 d=12 w=15 M_init=302 M=304 pool=0 edges=0 gpu_launches=1 gpu_us=323 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+GB10_BCH_FINAL n=30 d=12 w=15 M_init=302 M=304 pool=0 edges=0 gpu_launches=1 gpu_us=323 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+GB10_HMMA_HAMMING_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_BCH_INIT n=32 d=12 w=13 M_init=400 M=435 pool=0 edges=0 gpu_launches=1 gpu_us=282 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+GB10_BCH_FINAL n=32 d=12 w=13 M_init=400 M=435 pool=0 edges=0 gpu_launches=1 gpu_us=282 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+GB10_HMMA_HAMMING_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_BCH_INIT n=32 d=12 w=15 M_init=572 M=630 pool=0 edges=0 gpu_launches=1 gpu_us=650 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+GB10_BCH_FINAL n=32 d=12 w=15 M_init=572 M=630 pool=0 edges=0 gpu_launches=1 gpu_us=650 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+--- Part 2: Live 48-SM GB10 SM121 ~1.0-PFLOP/s OMMA.SF.SP.168128 Real WR Codeword Collider ---
+BROUWER_CWC_SM121_1PFLOP_COLLIDER (48 SMs, 384 warps, L0-I-cache 64x unrolled OMMA.SF.SP.168128)
+  stageA_real_cwc_payload files=3 codewords=1369 tiles=8192 payload_bytes=524288 encoding=NVFP4_E2M1_2to4_lossless
+  vfio_persist_va=0x00000010025d0000 persist_mib=256 sms=48 warps=384 threads=12288 flops_per_iter=805306368
+  stageB_silicon_ctrl PASS pos_f32_hex=0x46940000 neg_f32_hex=0xc6940000 zero_f32_hex=0x00000000 sentinel=0x04f4f403 fault=0x00000000
+  stageC_sm121 iters=4096 runs=10 total_tflops=32.985 min_tf=789.021 med_tf=811.885 peak_tf=820.291 best_dt_us=4021 fault=0x00000000
+  stageC_sm121 iters=8192 runs=10 total_tflops=65.970 min_tf=899.713 med_tf=904.897 peak_tf=908.243 best_dt_us=7263 fault=0x00000000
+  stageC_sm121 iters=16384 runs=10 total_tflops=131.941 min_tf=944.387 med_tf=946.861 peak_tf=947.486 best_dt_us=13925 fault=0x00000000
+  scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=524288 gemm_shape=8192x64B_NVFP4_E2M1_OMMA_SF_SP_168128 peak_sm121_tflops=947.486 peak_pflops=0.947 total_tflops_executed=230.897
+BROUWER_CWC_SM121_1PFLOP_COLLIDER: FULL_WORKLOAD_GPU_PASS
+dmesg_lines_after=2973 xid_after=0 XID_DELTA=0

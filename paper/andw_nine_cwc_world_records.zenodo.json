@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Nine Certified Lower Bounds for Binary Constant-Weight Codes A(n, 4, w) (25 <= n <= 28, 5,808,102 Codewords): Pure-Omega Exact-Penalty Barrier Annealing and Codeword-Level Lean 4.36.0 Kernel Proofs",
+    "version": "1.0.0",
+    "publication_date": "2026-12-01",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Constant-Weight Codes", "Coding Theory", "Johnson Graph", "Simulated Annealing", "Lean 4", "Pure Omega", "OM-2", "OMSC01"],
+    "description": "<p>I establish nine strictly improved lower bounds for binary constant-weight codes A(n, 4, w) (25 &lt;= n &lt;= 28, totaling 5,808,102 certified codewords): A(25,4,12)&gt;=231,654 (+100), A(26,4,12)&gt;=402,372 (+231), A(27,4,10)&gt;=334,992 (+124), A(27,4,12)&gt;=686,332 (+105), A(27,4,13)&gt;=791,677 (+141), A(28,4,9)&gt;=263,089 (+81), A(28,4,10)&gt;=509,014 (+16), A(28,4,12)&gt;=1,167,971 (+16), and A(28,4,13)&gt;=1,421,001 (+81), strictly beating the symmetry, shortening, and padding closure of all checked 2026-12-01 public tables and registries (Brouwer Andw.html, Race Zenodo 10.5281/zenodo.24544651, Quantavane, and Palomar) using zero files from Race (2026). Seven new asymmetric truncated-support Johnson-graph partitions were discovered by 100% pure seeded OM-2 Exact-Penalty Per-Color Barrier Simulated Annealing (om_phi_sa, zero C/gcc/CUDA). Every codeword across all 31 BitTrie component partitions is kernel-proved directly in standalone Lean 4.36.0 (zero Mathlib, 33 files, 976,971 B, 148 public theorem declarations, 0 private, 0 lemma, 4 broken-model negative controls, 0 sorry, 0 native_decide, standard core axioms only, 0 warnings), independently replayed across all 69,432,623 unique (w-1)-shadows, live-verified by a 70,557 B pure-OM-2 verifier (75,124 B Linux AArch64 ELF, 1,185,676 distance-2 checks, fnv64=0xdfbfcfd61a738b0b), and sealed in a 3-node bit-exact 672-byte OMSC01 capsule (x0=0xef3dfe97a406b645, root=0x10fb7030f7aced56).</p>"
+  }
+}

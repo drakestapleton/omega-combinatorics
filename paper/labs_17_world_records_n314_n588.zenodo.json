@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "title": "Seventeen Low-Autocorrelation Binary Sequence (LABS) World Records Across N = 314..588, Breaking Beyond the N = 586 Ceiling with Zero-Axiom Lean 4 Certification",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I construct and certify seventeen strictly improved Low-Autocorrelation Binary Sequence (LABS) world records across N = 314, 326, 332, 333 (skew), 360, 383, 384, 385, 386, 392, 401, 535, 536, 537, 538, 587 (skew), and 588, beating live Dimitrov (2022) and Oct 2026 mdayan8/labs-continuation baselines by up to -324 E and establishing the first two published records beyond N=586. Every bound is kernel-proved with zero axioms in Lean 4.36.0 (LabsWorldRecordsW7/W8/W9.lean, 32 theorems, 15 negative controls), independently verified by a pure-OM-2 exact energy engine sealing a 3-node bit-exact 672-byte OMSC01 capsule (SHA-256 2527741b2e7a187b8ab327ff2faaf712f0a896113a513469d30d9e17bf4f9b4f), and complemented by live 48-SM GB10 OMMA/HMMA sweeps (958.920 TFLOP/s, XID=0).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "LABS",
+      "low-autocorrelation binary sequences",
+      "merit factor",
+      "Lean 4",
+      "Omega",
+      "OMSC01"
+    ],
+    "license": "apache-2.0",
+    "version": "1.0.0",
+    "notes": "Sole human author: M. Drake Stapleton (ORCID 0009-0002-6890-7111). Automated AI tools assisted with search, verifier engineering, Lean 4 formalization, and formatting; every claim is independently verified by zero-axiom Lean 4.36.0, pure OM-2, live GB10 silicon, and omega-inspector."
+  }
+}

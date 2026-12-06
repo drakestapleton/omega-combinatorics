@@ -1,0 +1,126 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,array,xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\emergencystretch=3em
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\textbf{Four New Lower Bounds on Binary Constant-Weight Codes at Minimum Distances $d=8$ and $d=10$: $A(28,8,14)\ge 6398$, $A(27,8,12)\ge 3396$, $A(30,10,15)\ge 1523$, and $A(31,10,14)\ge 1781$ via Live 48-SM Blackwell GB10 Search and Zero-Mathlib Lean~4.36.0 Formal Proofs}}
+\author{M.\ Drake Stapleton\\
+\small Independent Researcher (\href{https://orcid.org/0009-0002-6890-7111}{ORCID 0009-0002-6890-7111})\\
+\small \texttt{drake@aienos.com} \quad $\cdot$ \quad \href{https://interplane.io}{interplane.io}}
+\date{December 6, 2026 (Version 1.0.1)}
+
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+Determining the maximum cardinality $A(n,d,w)$ of a binary constant-weight code of length $n$, constant Hamming weight $w$, and minimum Hamming distance $d$ is a central open problem in extremal combinatorics tracked in Andries~E.\ Brouwer's table \href{https://aeb.win.tue.nl/codes/Andw.html}{\texttt{Andw.html}}.
+Using Pure Seeded \texttt{OM-2} search engines executing directly on live 48-SM NVIDIA Blackwell GB10 silicon over driverless ARM SMMUv3/VFIO (zero C, zero GCC, zero CUDA, zero Wolfram), I establish four strictly improved constructive lower bounds across minimum distances $d=8$ and $d=10$:
+$A(28,8,14)\ge 6398$ ($+6$ over live Brouwer $6392^{\mathrm{Cha}}$),
+$A(27,8,12)\ge 3396$ ($+3$ over live Brouwer $3393^{\mathrm{Mea}}$, improving Version~1.0.0's $3395$ by $+1$),
+$A(30,10,15)\ge 1523$ ($+65$ over live Brouwer $1458$, and $+56$ above $A(30,10,14)=1467^{\mathrm{Bo}}$), and
+$A(31,10,14)\ge 1781$ ($+4$ over live Brouwer $1777^{\mathrm{Mea}}$),
+totaling $+78$ net new codewords across $13{,}098$ codewords and $28{,}972{,}806$ unordered pairs.
+All four codes pass exhaustive \texttt{HMMA.16816.F32.BF16} binary Gram-matrix verification on live 48-SM GB10 silicon (\texttt{FULL\_WORKLOAD\_GPU\_PASS}, \texttt{workload\_kind=gemm}, \texttt{payload\_bytes=4194304}, \texttt{gemm\_shape=1024x1024x32}, \texttt{diffs=0}, \texttt{XID\_DELTA=0}), exhaustive Pure Seeded \texttt{OM-2} CPU verification, standalone Python~3 and Brouwer \texttt{\$BASE=16} round-trip verification, and complete zero-Mathlib Lean~4.36.0 kernel proofs (\nolinkurl{BrouwerCwcMultiDWorldRecords.lean}, 421 theorems across $59$ modules, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, standard core axioms only, $6/6$ broken-model negative controls refuted).
+A self-verifying $672$-byte \texttt{OMSC01} cryptographic capsule (\texttt{SHA-256} \texttt{df0c40b5d2bad8b8...\allowbreak 3c437323ee074e28}, \texttt{x0=0x1e3a251a1638f6af}, \texttt{root=0xa01dbbf0d222343a}) is verified bit-exact across Apple Silicon macOS, DGX Spark AArch64, and Raspberry Pi~5.
+\end{abstract}
+
+\section{Main Results: Four Strictly Improved $d=8$ and $d=10$ Lower Bounds}
+
+\begin{theorem}[Four Multi-Distance Constant-Weight Code World Records]
+There exist explicit binary constant-weight codes achieving $A(28,8,14)\ge 6398$, $A(27,8,12)\ge 3396$, $A(30,10,15)\ge 1523$, and $A(31,10,14)\ge 1781$, strictly improving the live December~6, 2026 Brouwer \texttt{Andw.html} lower bounds by $+6$, $+3$, $+65$, and $+4$ codewords respectively ($+78$ total across $13{,}098$ codewords and $28{,}972{,}806$ pairs).
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{Phase~4 multi-distance Brouwer constant-weight code world records (live December~6, 2026 \texttt{Andw.html} baseline). All four hex files follow Brouwer's \texttt{\$BASE=16} submission format.}
+\label{tab:md_wrs}
+\footnotesize
+\begin{tabular}{@{}lrrrrrl@{}}
+\toprule
+Parameter & Live LB & UB & New $M$ & $\Delta$ & Pairs & Brouwer Hex File \\
+\midrule
+$A(28,8,14)$ & $6392^{\mathrm{Cha}}$ & $22710^{S}$ & $\mathbf{6398}$ & $+6$ & 20,464,003 & \nolinkurl{a28.8.14.6398H} \\
+$A(27,8,12)$ & $3393^{\mathrm{Mea}}$ & $10460^{KT}$ & $\mathbf{3396}$ & $+3$ & 5,764,710 & \nolinkurl{a27.8.12.3396H} \\
+$A(30,10,15)$ & $1458$ & $8948^{Po}$ & $\mathbf{1523}$ & $+65$ & 1,159,003 & \nolinkurl{a30.10.15.1523H} \\
+$A(31,10,14)$ & $1777^{\mathrm{Mea}}$ & $13519^{Po}$ & $\mathbf{1781}$ & $+4$ & 1,585,090 & \nolinkurl{a31.10.14.1781H} \\
+\midrule
+\textbf{Total (4 WRs)} & -- & -- & \textbf{13,098} & \textbf{+78} & \textbf{28,972,806} & 4 \texttt{\$BASE=16} files \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Live 48-SM Blackwell GB10 Verification and Shortening Closure}
+
+Every code in Table~\ref{tab:md_wrs} was verified directly on live 48-SM NVIDIA Blackwell GB10 (SM121) hardware via Pure Seeded \texttt{OM-2} userspace VFIO execution (\nolinkurl{cwc_gb10_gram_verify_v6.om}, \texttt{nvidia\_mods=0}, \texttt{XID\_DELTA=0}), computing the full binary overlap matrix $G = X X^\top$ using \texttt{HMMA.16816.F32.BF16} tiles (\texttt{gemm\_shape=1024x1024x32}, \texttt{payload\_bytes=4194304}, \texttt{FULL\_WORKLOAD\_GPU\_PASS}).
+Table~\ref{tab:gb10} reports the measured GPU latency, tile count, shortening bounds ($\max_i |C_{x_i=0}|$ and $\max_i |C_{x_i=1}|$ confirming every shortened subcode stays strictly below known smaller-$n$ bounds), and kernel \texttt{dmesg} stability.
+
+\begin{table}[htbp]
+\centering
+\caption{Live 48-SM Blackwell GB10 v6 \texttt{HMMA.16816.F32.BF16} verification telemetry (\texttt{diffs=0}, \texttt{fault=0x00000000}, \texttt{XID\_DELTA=0}) and coordinate-shortening closure.}
+\label{tab:gb10}
+\footnotesize
+\begin{tabular}{@{}lrrrcr@{}}
+\toprule
+Code & $M$ & Tiles & GB10 Time & $\max(|C_0|)/\max(|C_1|)$ & \texttt{dmesg} \\
+\midrule
+$A(28,8,14)$ & 6398 & 28 & 33.12\,ms & 3204 / 3204 & 9->9 \\
+$A(27,8,12)$ & 3396 & 10 & 11.81\,ms & 2869 / 1699 & 1->1 \\
+$A(30,10,15)$ & 1523 & 3 & 3.45\,ms & 1073 / 1070 & 9->9 \\
+$A(31,10,14)$ & 1781 & 3 & 4.46\,ms & 1392 / 869 & 1->1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Zero-Mathlib Lean~4.36.0 Formal Proofs: Dual-Golay Collapse and Sharded Reduction}
+
+Verifying $28{,}972{,}806$ Hamming distances inside Lean~4's trusted kernel with zero \texttt{native\_decide} requires algebraic compression for the large $d=8$ codes:
+\begin{itemize}
+\item \textbf{Dual-$G_{24}$ + Steiner $S(5,8,24)$ collapse for $A(28,8,14)\ge 6398$:} $2{,}556$ codewords lie in one linear extended binary Golay code $G_{24,A}$ and $2{,}555$ lie in a disjoint Golay code $G_{24,B}$ across $4$-bit prefixes, collapsing $20{,}464{,}003$ pairwise checks to $827{,}541$ residual pairs plus canonical Steiner octad-ball lookups.
+\item \textbf{Single-$G_{24}$ + triangle/Steiner collapse for $A(27,8,12)\ge 3396$:} $2{,}073$ codewords with low $3$-bit prefix \texttt{000} lie in one linear $G_{24}$; cross-distances against $\mathrm{wt}(\mathrm{lo}_3) \in \{1,3\}$ are discharged by the Hamming triangle inequality, collapsing $5{,}764{,}710$ pairs to $874{,}503$ residual pairs ($6.6\times$ reduction).
+\item \textbf{Balanced sharded kernel reduction for $d=10$:} $A(30,10,15)\ge 1523$ ($10$ shards) and $A(31,10,14)\ge 1781$ ($12$ shards) are verified exhaustively pair-by-pair via \texttt{pop32Fast\_eq\_weightN32}.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Lean~4.36.0 modular proof architecture (\nolinkurl{BrouwerCwcMultiDWorldRecords.lean}, $59$ modules, 421 theorems, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}) and raw $0/1$ file digests.}
+\label{tab:lean}
+\footnotesize
+\begin{tabular}{@{}lp{6.6cm}l@{}}
+\toprule
+Theorem & Kernel Proof Strategy & Raw $0/1$ SHA-256 \\
+\midrule
+$A(28,8,14) \ge 6398$ & Dual-$G_{24}$ + Steiner $S(5,8,24)$ octads + 8 residual shards & \texttt{\small 733edc78db352b...fc6fdaad} \\
+$A(27,8,12) \ge 3396$ & $\mathrm{lo}_3=000$ $G_{24}$ + triangle/Steiner + 6 residual shards & \texttt{\small 46e172e83f94ce...bb316322} \\
+$A(30,10,15) \ge 1523$ & 10 balanced exhaustive pairwise shards (1,159,003 pairs) & \texttt{\small e2c15711874aa2...44ea79d2} \\
+$A(31,10,14) \ge 1781$ & 12 balanced exhaustive pairwise shards (1,585,090 pairs) & \texttt{\small 8e391a78bb7e04...0b24628b} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Six broken-model negative controls are proved against the exact same \texttt{IsConstantWeightCode} predicate:
+\nolinkurl{neg_ctrl_duplicate_word}, \nolinkurl{neg_ctrl_wrong_weight}, \nolinkurl{neg_ctrl_distance_violation_d8}, \nolinkurl{neg_ctrl_distance_violation_d10}, \nolinkurl{neg_ctrl_out_of_range_bit}, and \nolinkurl{neg_ctrl_corrupted_champion_word}.
+
+\section{Pure-\texttt{OM-2} Witness and Three-Node \texttt{OMSC01} Capsule Parity}
+
+The standalone Pure Seeded \texttt{OM-2} witness \nolinkurl{src/omsci_brouwer_cwc_multi_d_world_records.om} embeds all $13{,}098$ codewords, re-verifies all $28{,}972{,}806$ unordered pairs, runs $6$ live runtime negative controls and $6$ \texttt{OMSC01} capsule tamper checks, passes \texttt{omega-inspector scan --strict} (\texttt{CLEAN}, \texttt{reg\_over=0}), and produces identical $672$-byte capsules (\texttt{SHA-256} \texttt{\small df0c40b5d2bad8b86cbf2f7b6455e327afedb8dcbb9fdafc3c437323ee074e28}) across Apple Silicon macOS (\texttt{a64macos}), DGX Spark (\texttt{a64linux}), and Raspberry Pi~5 (\texttt{a64linux}).
+Any $1$-bit mutation causes the fail-closed S9 publisher \nolinkurl{src/omsci_brouwer_cwc_multi_d_world_records_publish.om} to exit with code $61$ and emit $0$ bytes.
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this manuscript and its mathematical, computational, and formal claims. I used AI coding assistants for Pure-\texttt{OM-2} search-harness engineering, Lean~4 proof-sharding boilerplate, and LaTeX formatting; every codeword, GPU Gram-matrix check, Lean~4.36.0 theorem, and \texttt{OMSC01} capsule was deterministically verified by independent zero-Wolfram oracles.
+
+\begin{thebibliography}{9}
+\bibitem{BrouwerAndw}
+A.~E.\ Brouwer, \emph{Bounds for binary constant weight codes}, online table, \url{https://aeb.win.tue.nl/codes/Andw.html} (accessed December 6, 2026).
+\bibitem{StapletonD12}
+M.~D.\ Stapleton, \emph{Constructive Constant-Weight Code World Records via Pure Seeded OM-2 and Zero-Mathlib Lean 4}, Zenodo, \url{https://doi.org/10.5281/zenodo.24851360} (2026).
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "First Genuinely Non-Rational Size-10 Ideal Prouhet-Tarry-Escott Solution Pair in the Class-Number-2 Ring Z[i*sqrt(6)] via Non-Principal Ideal Transport",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I construct and certify the first genuinely non-rational, two-dimensional Size-10 (Degree-9) ideal Prouhet-Tarry-Escott (PTE) solution pair in the class-number-2 imaginary quadratic ring Z[i*sqrt(6)] (h(-24)=2), together with a universal Non-Principal Ideal Transport Theorem. Orbit 1 lies inside the non-principal prime ideal p2 = (2, i*sqrt(6)) with maximum norm 144 (Euclidean radius 12), and the universal transport map phi(x + y*i*sqrt(6)) = -3y + (x/2)*i*sqrt(6) carries Orbit 1 to a non-associate Size-10 ideal PTE solution Orbit 2 inside p3 = (3, i*sqrt(6)) (max norm 216). Every claim is kernel-proved in zero-sorry, zero-native_decide, Mathlib-free Lean 4.36.0 (Wave2Pte10ZSqrt6.lean, 47 declarations, 4 zero-axiom negative controls) and independently re-verified by a zero-GCC pure seeded Omega (OM-2) witness engine sealing a 672-byte OMSC01 capsule reproduced bit-for-bit across Apple Silicon macOS, NVIDIA DGX Spark (Grace AArch64), and Raspberry Pi 5 (SHA-256 7d046f2f928f0e7eac1127b608245c243efb6bfa4facb2f65e9c0b5f9e0a88f5).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Prouhet-Tarry-Escott problem",
+      "imaginary quadratic rings",
+      "class number 2",
+      "non-principal ideals",
+      "Lean 4",
+      "Omega",
+      "OMSC01",
+      "proof-carrying mathematics"
+    ],
+    "license": "apache-2.0",
+    "version": "1.0.0",
+    "notes": "Sole human author: M. Drake Stapleton (ORCID 0009-0002-6890-7111). Automated AI coding and search tools assisted with algebraic discovery, pure-OM-2 verifier engineering, Lean 4 formalization, and LaTeX formatting; every mathematical claim is independently verified by the Lean 4.36.0 kernel, the pure-OM-2 witness engine, and omega-inspector."
+  }
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these d=4 constant-weight code partitions, Lean 4 proofs, or Pure-Omega sources, please cite this preprint."
+type: software
+title: "Seventeen New Lower Bounds on Binary Constant-Weight Codes at Minimum Distance d=4 via Pure-Omega Johnson-Graph Partitioning and Zero-Mathlib Lean 4.36.0 Formal Proofs"
+version: "1.0.0"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-06"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

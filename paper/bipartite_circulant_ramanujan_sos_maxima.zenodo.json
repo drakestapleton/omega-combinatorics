@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Exact Bipartite Circulant Ramanujan Maxima for Degrees d in {3, 4, 5}, Parity-Obstruction Separation, and Even-Block Pure-Integer SOS Certification",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I establish and machine-certify exact maximum vertex orders for connected bipartite d-regular circulant Ramanujan graphs Cay(Z/nZ, S) at degrees d in {3, 4, 5} via zero-float Even-Block Pure-Integer Sum-of-Squares (SOS) certificates: R_circ^bip(3) = 30 (Cay(Z/30Z, {+-1, 15}), 24.39x SOS margin), strict maximum R_circ^{bip,strict}(4) = 70 (Cay(Z/70Z, {+-5, +-7}), 9.73x margin; distinguishing weak equality at n = 72 via {+-1, +-11}), and parity-obstruction strict separation R_circ^bip(5) = 78 > 2*R_circ^nb(5) = 76 (Cay(Z/78Z, {+-1, +-7, 39}), 6.75x margin). Formally certified in standalone zero-Mathlib Lean 4 (Wave6BipartiteRamanujan.lean: 13 declarations, 0 sorry, 0 native_decide, 4 literal neg_ctrl_*) and sealed into a deterministic 672-byte pure seeded OM-2 OMSC01 proof-carrying capsule (X0=0xcc533af4a1df1669, ROOT=0xef3086e5c42fa7af, SHA-256 12ef2f40b13b658ef8f8ed44af3dd2f6d302826d2e5bcad122dc511321409b4c). AI Tooling Disclosure: I am the sole human author; I used an AI research assistant for pure seeded OM-2 verifier authoring, Lean 4 proof scripting, and verification automation, and independently machine-verified every mathematical claim.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Ramanujan graphs",
+      "bipartite circulant graphs",
+      "sum-of-squares certificates",
+      "spectral graph theory",
+      "Lean 4",
+      "Omega Principia",
+      "OMSC01"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "version": "1.0.0"
+  }
+}

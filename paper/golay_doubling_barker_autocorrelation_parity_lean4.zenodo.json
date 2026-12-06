@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Constructive Universal Golay Complementary Pair Doubling, Aperiodic Autocorrelation Parity Obstruction, and Exact Certification of All Seven Barker Sequences and Primitive Golay Seeds in Zero-Mathlib Lean 4",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Zero-dependency Lean 4.36.0 formalization (289 lines, 11 audited declarations, all 5 universal theorems constructive without Classical.choice, 4 literal negative controls, 0 sorry, 0 native_decide) proving the universal aperiodic autocorrelation parity obstruction and odd-lag energy floor E(a) >= floor(n/2), the universal Golay complementary pair doubling theorem for all lengths n -> 2n, and certifying all 7 known Barker sequences (F(13)=169/12) and all 3 primitive Golay seeds (n=2, 10, 26, plus doubled n=52 in pure OM-2), paired with a 3-node bit-exact pure seeded OM-2 OMSC01 proof capsule. Sole author: M. Drake Stapleton (ORCID 0009-0002-6890-7111).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Golay complementary pairs",
+      "Barker sequences",
+      "Aperiodic autocorrelation",
+      "Merit factor",
+      "Lean 4",
+      "Formal verification",
+      "OMSC01"
+    ],
+    "license": "cc-by-4.0",
+    "version": "1.0.0",
+    "access_right": "open"
+  }
+}

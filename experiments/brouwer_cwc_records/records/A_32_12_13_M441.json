@@ -1,0 +1,27 @@
+{
+  "n": 32,
+  "d": 12,
+  "w": 13,
+  "M": 441,
+  "brouwer_lb": 435,
+  "brouwer_ub": 1497,
+  "brouwer_label": "435Sta-1497Po",
+  "external_best": 435,
+  "delta_brouwer": 6,
+  "delta_external": 6,
+  "pairs": 97020,
+  "min_d": 12,
+  "max_ov": 7,
+  "fnv64": "654e8c9b59dde9e7",
+  "affine_dim": 22,
+  "code_path": "experiments/brouwer_cwc_records/codes/A_32_12_13_M441.txt",
+  "code_sha256": "884ec0861401a68db72925aafbbfdea5a23843b526bd81fec2d7f774a86ee740",
+  "brouwer_hex_path": "experiments/brouwer_cwc_records/brouwer_export/a32.12.13.441H",
+  "brouwer_hex_sha256": "bd44067b0b1fb9ebe7dafa2b3d8f536e38bba794e26dd1e99fddb80017223f26",
+  "pure_om2_verify": "PURE_OM2_CWC_VERIFY: PASS n=32 d=12 w=13 M=441 pairs=97020 min_d=12 max_ov=7 bad=0 nc_bad_sum=40 fnv64=0x654e8c9b59dde9e7",
+  "bch_summary": {
+    "coset_e_hex": "0x41738278",
+    "base_count": 379,
+    "ext_count": 62
+  }
+}

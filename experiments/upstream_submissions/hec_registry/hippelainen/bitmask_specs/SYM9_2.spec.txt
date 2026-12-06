@@ -1,0 +1,60 @@
+ORBIT_ID: SYM9_2
+PAPER: #302
+DOI: 10.5281/zenodo.24808654
+N: 9  PARTIES: 10 (A..I + purifier O)
+HASH: 0xd7664db8bd6c3123
+VERIFICATION_TIER: lean4_full_rank_facet
+LEAN_CERT: proofs/HecInfiniteAndSym9/SymHEC9Facet_2.lean
+M_LHS: 16  N_RHS_SPLIT: 18  LHS_WEIGHT: 17  MAX_COEFF: 2
+STAB_SIZE: 6  ORBIT_SIZE: 604800  HYPERCUBE_EDGES: 524288
+MAP_BIN: hippelainen/maps_bin/SYM9_2_map.bin  SHA256: c8416196b2d5114df0791f36e027b537c19d76a5ab4e17039afa78af4030c50c
+
+[LHS_TERMS] idx bitmask alpha subset
+   0  0x001f  1  ABCDE
+   1  0x008f  1  ABCDH
+   2  0x010f  1  ABCDI
+   3  0x0187  1  ABCHI
+   4  0x018b  1  ABDHI
+   5  0x01c3  1  ABGHI
+   6  0x00f1  1  AEFGH
+   7  0x01d1  1  AEGHI
+   8  0x01e1  1  AFGHI
+   9  0x003e  1  BCDEF
+  10  0x005e  1  BCDEG
+  11  0x007a  1  BDEFG
+  12  0x007c  1  CDEFG
+  13  0x00f8  1  DEFGH
+  14  0x01f0  1  EFGHI
+  15  0x00db  2  ABDEGH
+
+[RHS_TERMS_SPLIT] idx bitmask beta subset
+   0  0x000f  1  ABCD
+   1  0x0107  1  ABCI
+   2  0x008b  1  ABDH
+   3  0x0183  1  ABHI
+   4  0x00d1  1  AEGH
+   5  0x01c1  1  AGHI
+   6  0x001e  1  BCDE
+   7  0x005a  1  BDEG
+   8  0x003c  1  CDEF
+   9  0x0078  1  DEFG
+  10  0x00f0  1  EFGH
+  11  0x01e0  1  FGHI
+  12  0x018f  1  ABCDHI
+  13  0x01f1  1  AEFGHI
+  14  0x007e  1  BCDEFG
+  15  0x00df  1  ABCDEGH
+  16  0x00fb  1  ABDEFGH
+  17  0x01db  1  ABDEGHI
+
+[PARTY_BOUNDARY_ROWS] party x_p_hex y_p_hex
+  A  0x81ff  0x03b03f
+  B  0x8e3f  0x03d0cf
+  C  0x160f  0x00d143
+  D  0xbe17  0x03d3c5
+  E  0xfec1  0x03e7d0
+  F  0x7b40  0x016f00
+  G  0xfde0  0x03eeb0
+  H  0xe1fa  0x03bc3c
+  I  0x41bc  0x02382a
+  O  0x0000  0x000000

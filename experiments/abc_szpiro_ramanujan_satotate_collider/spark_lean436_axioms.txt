@@ -1,0 +1,30 @@
+'AbcSzpiroRamanujanLaw.abc_reyssat_sum_and_coprime' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.abc_reyssat_quality_gt_1_60' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.abc_reyssat_quality_gt_1_62' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.abc_de_weger_quality_gt_1_50' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.abc_classic_128_quality_gt_1_40' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.abc_classic_9_quality_gt_1_20' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.abc_infinite_family_3_div_4pow_sub1' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.mason_stothers_wronskian_identity' depends on axioms: [propext, Quot.sound]
+'AbcSzpiroRamanujanLaw.mason_stothers_polynomial_flt' depends on axioms: [propext, Quot.sound]
+'AbcSzpiroRamanujanLaw.mason_stothers_quadratic_sharp' depends on axioms: [propext, Quot.sound]
+'AbcSzpiroRamanujanLaw.frey_hellegouarch_discriminant_identity' depends on axioms: [propext, Quot.sound]
+'AbcSzpiroRamanujanLaw.frey_hellegouarch_nonsingular' depends on axioms: [propext, Quot.sound]
+'AbcSzpiroRamanujanLaw.szpiro_reyssat_exceeds_exponent_6' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.ramanujan_tau_1_to_8_exact' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.ramanujan_tau_9_to_16_exact' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.ramanujan_hecke_multiplicativity' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.ramanujan_hecke_prime_square_recurrence' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.ramanujan_hecke_prime_power_p2_higher' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.ramanujan_congruence_mod_691_n1_to_16' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.deligne_ramanujan_petersson_bound_primes' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.sato_tate_strict_interior_primes' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.sato_tate_first6_sign_balance' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.sato_tate_norm_bound_law' depends on axioms: [propext, Quot.sound]
+'AbcSzpiroRamanujanLaw.neg_ctrl_noncoprime_abc_rejected' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.neg_ctrl_degenerate_frey_disc_zero' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.neg_ctrl_mason_flt_cubic_polynomial_refuted' depends on axioms: [propext, Quot.sound]
+'AbcSzpiroRamanujanLaw.neg_ctrl_noncoprime_tau_not_multiplicative' depends on axioms: [propext]
+'AbcSzpiroRamanujanLaw.neg_ctrl_fake_tau2_violates_deligne' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.neg_ctrl_fake_tau3_violates_691_congruence' does not depend on any axioms
+'AbcSzpiroRamanujanLaw.neg_ctrl_subunity_quality_triple_refuted' does not depend on any axioms

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use the N=108 or N=118 LABS world records or LabsWorldRecordsW10.lean, please cite this preprint."
+type: software
+title: "Two Direct LABS World-Record Beats (N=108 E=666, N=118 E=799) in Pure Seeded Omega (OM-2)"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

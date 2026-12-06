@@ -1,0 +1,43 @@
+# Live Spark `autocorr_sdp` Rational-Sector Hermitian Toeplitz ADMM Sweep (2026-12-01)
+
+Command: `taskset -c 0..4 nice -n 10 ./autocorr_sdp <<< "$K $ITERS 1.0 0 1 1 $SEC"`
+Sectors covering Q_1 = {a_1 >= 0, b_1 >= 0}: `(1,0)->(6,1)->(3,1)->(3,2)->(1,1)->(0,1)`
+
+```
+=== K=4 ===
+  sec[0] (1 0 6 1): RESULT 4 pobj=1.197606 dobj=1.197606 pr=0.000000001762
+  sec[1] (6 1 3 1): RESULT 4 pobj=1.195211 dobj=1.195211 pr=0.000000000024
+  sec[2] (3 1 3 2): RESULT 4 pobj=1.192383 dobj=1.192383 pr=0.000000049359
+  sec[3] (3 2 1 1): RESULT 4 pobj=1.201443 dobj=1.201443 pr=0.000000000003
+  sec[4] (1 1 0 1): RESULT 4 pobj=1.267488 dobj=1.267488 pr=0.000000033835
+=== K=8 ===
+  sec[0] (1 0 6 1): RESULT 8 pobj=1.244330 dobj=1.244330 pr=0.000000013276
+  sec[1] (6 1 3 1): RESULT 8 pobj=1.245651 dobj=1.245651 pr=0.000000053213
+  sec[2] (3 1 3 2): RESULT 8 pobj=1.247481 dobj=1.247481 pr=0.000000007519
+  sec[3] (3 2 1 1): RESULT 8 pobj=1.266720 dobj=1.266720 pr=0.000000000378
+  sec[4] (1 1 0 1): RESULT 8 pobj=1.404803 dobj=1.404803 pr=0.000000003226
+=== K=12 ===
+  sec[0] (1 0 6 1): RESULT 12 pobj=1.264724 dobj=1.264724 pr=0.000000073983
+  sec[1] (6 1 3 1): RESULT 12 pobj=1.267079 dobj=1.267078 pr=0.000000093463
+  sec[2] (3 1 3 2): RESULT 12 pobj=1.270402 dobj=1.270402 pr=0.000000082844
+  sec[3] (3 2 1 1): RESULT 12 pobj=1.298831 dobj=1.298831 pr=0.000000024217
+  sec[4] (1 1 0 1): RESULT 12 pobj=1.472937 dobj=1.472937 pr=0.000000001646
+=== K=16 ===
+  sec[0] (1 0 6 1): RESULT 16 pobj=1.276163 dobj=1.276163 pr=0.000000092193
+  sec[1] (6 1 3 1): RESULT 16 pobj=1.278761 dobj=1.278761 pr=0.000000044934
+  sec[2] (3 1 3 2): RESULT 16 pobj=1.283799 dobj=1.283799 pr=0.000000039177
+  sec[3] (3 2 1 1): RESULT 16 pobj=1.318742 dobj=1.318742 pr=0.000000044883
+  sec[4] (1 1 0 1): RESULT 16 pobj=1.513076 dobj=1.513077 pr=0.000000096953
+=== K=20 ===
+  sec[0] (1 0 6 1): RESULT 20 pobj=1.283383 dobj=1.283383 pr=0.000000095208
+  sec[1] (6 1 3 1): RESULT 20 pobj=1.286272 dobj=1.286272 pr=0.000000039122
+  sec[2] (3 1 3 2): RESULT 20 pobj=1.292170 dobj=1.292170 pr=0.000000047930
+  sec[3] (3 2 1 1): RESULT 20 pobj=1.332006 dobj=1.332008 pr=0.000000047545
+  sec[4] (1 1 0 1): RESULT 20 pobj=1.539787 dobj=1.539787 pr=0.000000047321
+=== K=24 ===
+  sec[0] (1 0 6 1): RESULT 24 pobj=1.288347 dobj=1.288347 pr=0.000000094592
+  sec[1] (6 1 3 1): RESULT 24 pobj=1.291488 dobj=1.291488 pr=0.000000018556
+  sec[2] (3 1 3 2): RESULT 24 pobj=1.297866 dobj=1.297867 pr=0.000000095066
+  sec[3] (3 2 1 1): RESULT 24 pobj=1.341195 dobj=1.341197 pr=0.000000049811
+  sec[4] (1 1 0 1): RESULT 24 pobj=1.558513 dobj=1.558514 pr=0.000000045098
+```

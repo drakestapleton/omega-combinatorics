@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use BH(242, 6), QLS(242), or QuantumWorldRecordsW5.lean, please cite this preprint."
+type: software
+title: "Non-Kronecker 2-Group-Developed BH(242, 6) Over GF(11^2) in Pure Seeded Omega (OM-2)"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

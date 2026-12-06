@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this covering design or formal proof, please cite it as below."
+title: "An Explicit 132-Block Z_4-Symmetric Covering Design Improving the Verified Upper Bound for C(20,5,3) in Pure Seeded Omega and Lean 4"
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+    affiliation: "AIEN (Omega Principia)"
+date-released: "2026-12-04"
+license: "Apache-2.0"
+repository-code: "https://github.com/drakestapleton/omega-principia"

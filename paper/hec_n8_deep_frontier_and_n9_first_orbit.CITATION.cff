@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this proof-carrying artifact or manuscript, please cite it as below."
+title: "Deep Frontier of the 9-Party (N=8) Holographic Entropy Cone: Eleven Brand-New Contraction-Proved Orbits and Seven Lean 4.36.0 Kernel-Certified Rank-254 Facet Orbits"
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    affiliation: "AIEN"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: 2026-12-01
+version: "1.0.0"
+license: "Apache-2.0"

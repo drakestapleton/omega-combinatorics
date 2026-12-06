@@ -1,0 +1,13 @@
+=== LIVE 48-SM BLACKWELL GB10 GRAM-MATRIX VERIFICATION RECEIPT (WAVE 3 v1.0.2 — ALL 7 WORLD RECORDS) ===
+hardware=NVIDIA_Blackwell_GB10_SM121_48SM_384warps_vfio_v5_PID135635 nvidia_mods=0 xid_delta=0
+GB10_GRAM_VERIFY_PASS n=32 d=12 w=15 M=638 min_d=12 max_ov=9 max_ov_limit=9 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=768 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=1638400 gemm_shape=640x640x32
+GB10_GRAM_VERIFY_PASS n=32 d=12 w=13 M=439 min_d=12 max_ov=7 max_ov_limit=7 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=226 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=802816 gemm_shape=448x448x32
+BURST_RECEIPT lane=cwc-gb10-gram-verify-w1 rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1518 DMESG_AFTER=1518
+GB10_GRAM_VERIFY_PASS n=29 d=12 w=12 M=129 min_d=12 max_ov=6 max_ov_limit=6 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=1147 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=102400 gemm_shape=160x160x32
+GB10_GRAM_VERIFY_PASS n=30 d=12 w=15 M=309 min_d=12 max_ov=9 max_ov_limit=9 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=345 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=409600 gemm_shape=320x320x32
+BURST_RECEIPT lane=cwc-gb10-gram-and-smash-w17 rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1529 DMESG_AFTER=1529
+GB10_GRAM_VERIFY_PASS n=29 d=12 w=13 M=155 min_d=12 max_ov=7 max_ov_limit=7 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=1253 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=102400 gemm_shape=160x160x32
+BURST_RECEIPT lane=cwc-gb10-gram-verify-wr7 rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1536 DMESG_AFTER=1536
+GB10_GRAM_VERIFY_PASS n=28 d=12 w=11 M=71 min_d=12 max_ov=5 max_ov_limit=5 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=289 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=36864 gemm_shape=96x96x32
+GB10_GRAM_VERIFY_PASS n=27 d=12 w=11 M=58 min_d=12 max_ov=5 max_ov_limit=5 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=59 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+BURST_RECEIPT lane=cwc-gb10-gram-w4-and-pbridge rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1531 DMESG_AFTER=1532

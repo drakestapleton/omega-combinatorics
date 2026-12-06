@@ -1,0 +1,38 @@
+{
+  "record_id": "A_30_12_15_M304",
+  "n": 30,
+  "d": 12,
+  "w": 15,
+  "M_new": 304,
+  "M_brouwer": 302,
+  "delta": 2,
+  "brouwer_label": "302sb-894Po",
+  "brouwer_url": "https://aeb.win.tue.nl/codes/Andw.html",
+  "brouwer_last_modified": "Tue, 01 Dec 2026 18:47:07 GMT",
+  "brouwer_snapshot": "brouwer_Andw_20261201.html",
+  "brouwer_snapshot_sha256": "9e6b1fde4966b0e379c210b03ee1aa7ee8b0c92eeb6be9567b1b34970b120fef",
+  "code_file": "codes/A_30_12_15_M304.txt",
+  "code_sha256": "03ec336eac1574d4a87806d9a693b443f2fa1e1a633b76d42f391cfbeb39e11c",
+  "construction": "Extended dual [32,11,12] BCH coset (e=0xe21342b0) 2-bit shortening (smask=0x81000000, svals=0x80000000, base=302) + 2 non-linear extension codewords found by Pure Seeded OM-2 cwc_gb10_bch_extender on live 48-SM Blackwell GB10 HMMA.16816.F32.BF16",
+  "bch_decomposition": {
+    "base_count": 302,
+    "ext_count": 2,
+    "coset_e_hex": "0xe21342b0",
+    "smask_hex": "0x81000000",
+    "svals_hex": "0x80000000"
+  },
+  "lean_theorem": "BrouwerCwcWorldRecords.world_record_A_30_12_15",
+  "lean_file": "BrouwerCwcWorldRecords.lean",
+  "gpu_receipt": {
+    "scope": "FULL_WORKLOAD_GPU_PASS",
+    "workload_kind": "gemm",
+    "engine": "cwc_gb10_bch_extender.om",
+    "gemm_shape": "64x64x32",
+    "payload_bytes": 16384,
+    "gpu_launches": 2,
+    "gpu_us": 970,
+    "fault": "0x00000000",
+    "xid_delta": 0,
+    "receipt_log": "records/gb10_wave1_receipt.log"
+  }
+}

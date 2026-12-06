@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "First Genuinely Non-Rational Primitive Size-10 Ideal Prouhet-Tarry-Escott Solution in Z[i*sqrt(2)], Closing the Final Size-10 Imaginary Quadratic Gap",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I construct and certify the first genuinely non-rational, primitive (gcd(norms) = 1), two-dimensional Size-10 (Degree-9) ideal Prouhet-Tarry-Escott (PTE) solution in Z[i*sqrt(2)], closing the final open size-10 gap across all three imaginary quadratic rings studied in Coppersmith, Mossinghoff, Scheinerman, and VanderKam (Math. Comp. 2023, arXiv:2304.11254). Exact power sums S1..S9 match (S2=2486, S4=843494, S6=281716910, S8=94462412294, odds 0) while separating at degree 10 (S10(A)=31407956495726 != 34791907777646=S10(B)). Every claim is kernel-proved in zero-sorry, zero-native_decide, Mathlib-free Lean 4.36.0 (Wave3Pte10ZSqrt2.lean, 39 declarations, 4 zero-axiom negative controls) and independently verified by a zero-GCC pure seeded Omega (OM-2) witness engine sealing a 672-byte OMSC01 capsule reproduced bit-for-bit across Apple Silicon macOS, NVIDIA DGX Spark (Grace AArch64), and Raspberry Pi 5 (SHA-256 d1c54889c17cd526851f45c924e5cf803d33515caa87a7304dc1121e9694b567).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Prouhet-Tarry-Escott problem",
+      "imaginary quadratic rings",
+      "Z[i*sqrt(2)]",
+      "Lean 4",
+      "Omega",
+      "OMSC01",
+      "proof-carrying mathematics"
+    ],
+    "license": "apache-2.0",
+    "version": "1.0.0",
+    "notes": "Sole human author: M. Drake Stapleton (ORCID 0009-0002-6890-7111). Automated AI coding and search tools assisted with algebraic discovery, pure-OM-2 verifier engineering, Lean 4 formalization, and LaTeX formatting; every mathematical claim is independently verified by the Lean 4.36.0 kernel, the pure-OM-2 witness engine, and omega-inspector."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "Ten New World Records for the Low Autocorrelation Binary Sequences (LABS) Problem Across N in [204, 537], Including Four Direct Beats Over the October 2026 Continuation Benchmark and a -720 Energy Drop at Odd N = 449",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting 10 strictly improved General LABS world records across N in {204, 218, 220, 238, 449, 529, 530, 535, 536, 537} (cumulative energy reduction -976), including a -720 energy drop at odd skew-symmetric N=449 (E=13392 < 14112, F=7.5269), four direct beats over the October 2026 mdayan8/labs-continuation benchmark (N=529, 530, 535, 536), and a new N=537 record (E=22680 < 22716). Discovered in 100% Pure Seeded Omega (OM-2), certified by zero-Mathlib zero-axiom Lean 4.36.0 (LabsWorldRecordsW4.lean, 16 theorems, 6 neg_ctrl, 0 axioms, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 OMMA.SF.SP.168128 real-payload sweep (909.176 TFLOP/s, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["LABS", "low autocorrelation binary sequences", "merit factor", "combinatorial optimization", "Lean 4", "formal verification", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 286b8c1ea7fd2390c30a7fb1d1cf58728dd5f5e59dd01ca2f2fdad0557cc1129 (x0=33fd669a7b412322, root=80ac3fa9162075f3). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

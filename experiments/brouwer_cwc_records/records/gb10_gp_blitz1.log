@@ -1,0 +1,108 @@
+=== [1] A(29,12,12) M129 -> 135+ (pool_champ_29_12_12_M129_deg7.bin) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=29 d=12 w=12 affine_dim=20 pool=227286 ext=27402 M=129
+GB10_GIANT_STAT rd=25 best_M=129 jumps=0 plateau=15 free_n=5 ms=1584
+GB10_GIANT_STAT rd=50 best_M=129 jumps=0 plateau=28 free_n=18 ms=2724
+GB10_GIANT_STAT rd=75 best_M=129 jumps=0 plateau=41 free_n=97 ms=3916
+GB10_GIANT_STAT rd=100 best_M=129 jumps=0 plateau=55 free_n=58 ms=5046
+GB10_GIANT_STAT rd=125 best_M=129 jumps=0 plateau=69 free_n=27 ms=5762
+GB10_GIANT_STAT rd=150 best_M=129 jumps=0 plateau=81 free_n=67 ms=6166
+GB10_GIANT_STAT rd=175 best_M=129 jumps=0 plateau=93 free_n=72 ms=6989
+GB10_GIANT_STAT rd=200 best_M=129 jumps=0 plateau=106 free_n=9 ms=7727
+GB10_GIANT_STAT rd=225 best_M=129 jumps=0 plateau=123 free_n=49 ms=9191
+GB10_GIANT_STAT rd=250 best_M=129 jumps=0 plateau=134 free_n=10 ms=10435
+GB10_GIANT_STAT rd=275 best_M=129 jumps=0 plateau=149 free_n=68 ms=12047
+GB10_GIANT_STAT rd=300 best_M=129 jumps=0 plateau=164 free_n=10 ms=13659
+GB10_GIANT_STAT rd=325 best_M=129 jumps=0 plateau=175 free_n=19 ms=14816
+GB10_GIANT_STAT rd=350 best_M=129 jumps=0 plateau=187 free_n=25 ms=15819
+GB10_GIANT_STAT rd=375 best_M=129 jumps=0 plateau=204 free_n=192 ms=17235
+GB10_GIANT_STAT rd=400 best_M=129 jumps=0 plateau=218 free_n=62 ms=18549
+GB10_GIANT_FINAL n=29 d=12 w=12 best_M=129 jumps=0 plateau=218 gpu_launches=366 gpu_us=130426 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32 ms=18549
+=== [2] A(30,12,15) M309 -> 312+ (pool_champ_30_12_15_M309_deg7.bin) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=30 d=12 w=15 affine_dim=10 pool=79017 ext=78407 M=309
+GB10_GIANT_STAT rd=25 best_M=309 jumps=0 plateau=12 free_n=47 ms=269
+GB10_GIANT_STAT rd=50 best_M=309 jumps=0 plateau=22 free_n=38 ms=487
+GB10_GIANT_STAT rd=75 best_M=309 jumps=0 plateau=32 free_n=11 ms=823
+GB10_GIANT_STAT rd=100 best_M=309 jumps=0 plateau=40 free_n=50 ms=1190
+GB10_GIANT_STAT rd=125 best_M=309 jumps=0 plateau=47 free_n=14 ms=1527
+GB10_GIANT_STAT rd=150 best_M=309 jumps=0 plateau=55 free_n=34 ms=1875
+GB10_GIANT_STAT rd=175 best_M=309 jumps=0 plateau=64 free_n=33 ms=2241
+GB10_GIANT_STAT rd=200 best_M=309 jumps=0 plateau=75 free_n=20 ms=2572
+GB10_GIANT_STAT rd=225 best_M=309 jumps=0 plateau=85 free_n=48 ms=3064
+GB10_GIANT_STAT rd=250 best_M=309 jumps=0 plateau=91 free_n=42 ms=3499
+GB10_GIANT_STAT rd=275 best_M=309 jumps=0 plateau=103 free_n=17 ms=3924
+GB10_GIANT_STAT rd=300 best_M=309 jumps=0 plateau=112 free_n=16 ms=4356
+GB10_GIANT_STAT rd=325 best_M=309 jumps=0 plateau=124 free_n=7 ms=4778
+GB10_GIANT_STAT rd=350 best_M=309 jumps=0 plateau=133 free_n=11 ms=5373
+GB10_GIANT_STAT rd=375 best_M=309 jumps=0 plateau=145 free_n=57 ms=6160
+GB10_GIANT_STAT rd=400 best_M=309 jumps=0 plateau=153 free_n=58 ms=6698
+GB10_GIANT_FINAL n=30 d=12 w=15 best_M=309 jumps=0 plateau=153 gpu_launches=305 gpu_us=80306 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32 ms=6698
+=== [3] A(28,12,13) gp_konig -> SMASH BROUWER 112! (680K deg5) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=28 d=12 w=13 affine_dim=7 pool=174016 ext=173931 M=85
+GB10_GIANT_RECORD n=28 d=12 w=13 M=97 k=7 free_n=139 clq_k=19 ms=130
+GB10_GIANT_RECORD n=28 d=12 w=13 M=98 k=45 free_n=1833 clq_k=46 ms=967
+GB10_GIANT_STAT rd=25 best_M=98 jumps=2 plateau=23 free_n=397 ms=2693
+GB10_GIANT_RECORD n=28 d=12 w=13 M=99 k=40 free_n=1301 clq_k=41 ms=3198
+GB10_GIANT_STAT rd=50 best_M=99 jumps=3 plateau=41 free_n=33 ms=4444
+GB10_GIANT_STAT rd=75 best_M=99 jumps=3 plateau=58 free_n=18 ms=5875
+GB10_GIANT_STAT rd=100 best_M=99 jumps=3 plateau=74 free_n=11 ms=7285
+GB10_GIANT_RECORD n=28 d=12 w=13 M=100 k=41 free_n=626 clq_k=42 ms=8022
+GB10_GIANT_STAT rd=125 best_M=100 jumps=4 plateau=94 free_n=27 ms=8630
+GB10_GIANT_RECORD n=28 d=12 w=13 M=101 k=48 free_n=1211 clq_k=49 ms=8858
+GB10_GIANT_STAT rd=150 best_M=101 jumps=5 plateau=111 free_n=4 ms=9251
+GB10_GIANT_STAT rd=175 best_M=101 jumps=5 plateau=124 free_n=689 ms=10764
+GB10_GIANT_STAT rd=200 best_M=101 jumps=5 plateau=141 free_n=55 ms=11870
+GB10_GIANT_RECORD n=28 d=12 w=13 M=102 k=31 free_n=156 clq_k=32 ms=12718
+GB10_GIANT_RECORD n=28 d=12 w=13 M=103 k=30 free_n=131 clq_k=31 ms=13684
+GB10_GIANT_RECORD n=28 d=12 w=13 M=104 k=26 free_n=65 clq_k=27 ms=14033
+GB10_GIANT_STAT rd=225 best_M=104 jumps=8 plateau=158 free_n=6 ms=14326
+GB10_GIANT_STAT rd=250 best_M=104 jumps=8 plateau=175 free_n=10 ms=15243
+GB10_GIANT_STAT rd=275 best_M=104 jumps=8 plateau=192 free_n=36 ms=16255
+GB10_GIANT_STAT rd=300 best_M=104 jumps=8 plateau=212 free_n=65 ms=17579
+GB10_GIANT_FINAL n=28 d=12 w=13 best_M=104 jumps=8 plateau=212 gpu_launches=283 gpu_us=148459 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=36864 gemm_shape=96x96x32 ms=17582
+=== [4] A(28,12,11) gp_konig -> SMASH BROUWER 65! (995K deg4) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=28 d=12 w=11 affine_dim=7 pool=254471 ext=254421 M=50
+GB10_GIANT_RECORD n=28 d=12 w=11 M=65 k=9 free_n=1372 clq_k=24 ms=209
+GB10_GIANT_STAT rd=25 best_M=65 jumps=1 plateau=18 free_n=700 ms=3781
+GB10_GIANT_STAT rd=50 best_M=65 jumps=1 plateau=24 free_n=2048 ms=7587
+GB10_GIANT_STAT rd=75 best_M=65 jumps=1 plateau=38 free_n=38 ms=12089
+GB10_GIANT_RECORD n=28 d=12 w=11 M=66 k=36 free_n=1642 clq_k=37 ms=12857
+GB10_GIANT_RECORD n=28 d=12 w=11 M=67 k=29 free_n=491 clq_k=30 ms=14871
+GB10_GIANT_STAT rd=100 best_M=67 jumps=3 plateau=53 free_n=4 ms=16604
+GB10_GIANT_STAT rd=125 best_M=67 jumps=3 plateau=65 free_n=7 ms=20096
+GB10_GIANT_STAT rd=150 best_M=67 jumps=3 plateau=77 free_n=79 ms=24290
+GB10_GIANT_RECORD n=28 d=12 w=11 M=68 k=38 free_n=2048 clq_k=39 ms=25527
+GB10_GIANT_STAT rd=175 best_M=68 jumps=4 plateau=96 free_n=88 ms=27909
+GB10_GIANT_STAT rd=200 best_M=68 jumps=4 plateau=112 free_n=204 ms=31082
+GB10_GIANT_STAT rd=225 best_M=68 jumps=4 plateau=130 free_n=4 ms=35536
+GB10_GIANT_STAT rd=250 best_M=68 jumps=4 plateau=147 free_n=2048 ms=38194
+GB10_GIANT_STAT rd=275 best_M=68 jumps=4 plateau=167 free_n=1988 ms=42396
+GB10_GIANT_STAT rd=300 best_M=68 jumps=4 plateau=189 free_n=53 ms=47090
+GB10_GIANT_FINAL n=28 d=12 w=11 best_M=68 jumps=4 plateau=189 gpu_launches=277 gpu_us=522034 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32 ms=47093
+=== [5] A(29,12,11) gp_konig -> SMASH BROUWER 87! (386K deg5) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=29 d=12 w=11 affine_dim=8 pool=98572 ext=98496 M=76
+GB10_GIANT_RECORD n=29 d=12 w=11 M=84 k=17 free_n=568 clq_k=25 ms=64
+GB10_GIANT_STAT rd=25 best_M=84 jumps=1 plateau=18 free_n=35 ms=1084
+GB10_GIANT_STAT rd=50 best_M=84 jumps=1 plateau=30 free_n=125 ms=1950
+GB10_GIANT_STAT rd=75 best_M=84 jumps=1 plateau=44 free_n=913 ms=2749
+GB10_GIANT_STAT rd=100 best_M=84 jumps=1 plateau=58 free_n=5 ms=4468
+GB10_GIANT_STAT rd=125 best_M=84 jumps=1 plateau=67 free_n=1299 ms=5412
+GB10_GIANT_STAT rd=150 best_M=84 jumps=1 plateau=80 free_n=74 ms=6881
+GB10_GIANT_STAT rd=175 best_M=84 jumps=1 plateau=87 free_n=11 ms=7507
+GB10_GIANT_STAT rd=200 best_M=84 jumps=1 plateau=98 free_n=467 ms=8259
+GB10_GIANT_STAT rd=225 best_M=84 jumps=1 plateau=108 free_n=749 ms=9392
+GB10_GIANT_STAT rd=250 best_M=84 jumps=1 plateau=125 free_n=2017 ms=11073
+GB10_GIANT_RECORD n=29 d=12 w=11 M=85 k=22 free_n=82 clq_k=23 ms=12306
+GB10_GIANT_STAT rd=275 best_M=85 jumps=2 plateau=140 free_n=148 ms=12356
+GB10_GIANT_STAT rd=300 best_M=85 jumps=2 plateau=150 free_n=1177 ms=13060
+GB10_GIANT_FINAL n=29 d=12 w=11 best_M=85 jumps=2 plateau=150 gpu_launches=289 gpu_us=241729 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=5607424 gemm_shape=1184x1184x32 ms=13060
+=== GP BLITZ 1 HITS ===
+  68 runs/gb10/hits/gp1_28_12_11.txt
+ 104 runs/gb10/hits/gp1_28_12_13.txt
+  85 runs/gb10/hits/gp1_29_12_11.txt
+ 257 total
+BURST_RECEIPT lane=cwc-gb10-gp-blitz1 rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1529 DMESG_AFTER=1529

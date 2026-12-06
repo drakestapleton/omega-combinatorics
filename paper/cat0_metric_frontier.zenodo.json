@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Bruhat-Tits CAT(0) Barriers, Sharp mu = 3 Negative-Type Collapse, and Constructive Ultrametric/Tree Contraction in VP != VNP Over Every Field",
+    "version": "1.0.0",
+    "publication_date": "2026-12-01",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "VP vs VNP", "CAT(0)", "Bruhat-Tits Building", "Negative Type", "Ultrametric", "R-Tree", "Lean 4", "nanoda", "Pure Omega", "OM-2", "OMSC01"],
+    "description": "<p>I formalize the exact metric-geometry frontier between Flat and Contracting in Anthropic's VP != VNP Over Every Field across Lean 4.33.1 + Mathlib + Palomar comparator + Rust nanoda_bin + landrun (8 exported theorems in Cat0Solution.lean, 9,027 jobs, Your solution is okay!) and standalone Lean 4.36.0 / 4.32.2 (21 theorems, 8 broken-model neg_ctrl_*, 0 sorry, 0 native_decide), paired with Wolfram symbolic audits, a 3-node bit-exact pure-OM-2 verifier (672-byte OMSC01 capsule x0=0x3cc99e769e71cd44, root=0x7d8f240f6cc19c48), and a live Blackwell GB10 SM121 1-PFLOP collider (982.448 TFLOP/s peak, FULL_WORKLOAD_GPU_PASS, XID_DELTA=0).</p>"
+  }
+}

@@ -1,0 +1,68 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,xurl}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{Zero-Dependency Lean~4 Core Formalization of Exact Classical Ramsey Theory ($R(3,3)=6$, $R(3,4)=9$, $R(4,4)=18$, $R(3,3,3) \le 17$), the Handshaking Parity Obstruction, and Universal Mantel's Theorem}
+\author{M.\ Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}\sloppy
+I present a standalone, zero-dependency, zero-LRAT Lean~4.36.0 core formalization (zero Mathlib imports, \texttt{20} theorems, \texttt{5} broken-model negative controls, \texttt{0 sorry}, \texttt{0 native\_decide}, standard/empty Lean core axioms only) unifying three cornerstone theorems of extremal graph theory and Ramsey theory: (i)~the universal Handshaking Lemma (\path{handshaking_lemma}) and odd-regular parity obstruction (\path{no_odd_regular_odd_order}); (ii)~exact classical two-color Ramsey numbers $R(3, 3) = 6$, $R(3, 4) = 9$ (proved directly from the odd-regular Handshaking parity obstruction at $n = 9$), and $R(4, 4) = 18$ (upper bound via Erd\H{o}s--Szekeres $9 + 9 = 18$, lower bound via the Paley-$17$ quadratic-residue graph $\mathrm{QR}_{17}$), together with the three-color upper bound $R(3, 3, 3) \le 17$; and (iii)~universal Mantel's Theorem (\path{mantel_theorem_universal}) proving $4|E(G)| \le n^2$ for every $n \in \mathbb{N}$ and every triangle-free simple graph $G$ via an elementary list Cauchy--Schwarz inequality (\path{list_cauchy_schwarz}). I make no claim of new numerical Ramsey values; rather, I provide a self-contained zero-dependency Lean~4 core formalization paired with a pure seeded \texttt{OM-2} binary exhaustively verifying all four extremal witnesses ($\mathrm{Paley}_5$, $C_8(1, 4)$, $\mathrm{Paley}_{17}$, and $K_{10,10}$) plus four adversarial tamper negative controls, emitting a 672-byte \texttt{OMSC01} capsule with bit-exact 3-node parity across Apple Silicon macOS, NVIDIA DGX Spark \texttt{aarch64}, and Raspberry Pi~5 \texttt{aarch64}.
+\end{abstract}
+
+\section{Main Formalized Theorems}
+In \path{proofs/RamseyTuranExactW7.lean} (referencing OEIS \href{https://oeis.org/A212954}{\texttt{A212954}} and \href{https://oeis.org/A000791}{\texttt{A000791}}), I formalize the following theorems from scratch in pure Lean~4.36.0 core without Mathlib or external SAT/LRAT certificates:
+
+\begin{theorem}[Universal Handshaking Parity Obstruction]\label{thm:hand}
+For every finite simple graph $G$ on $n$ vertices, $\sum_{v} \deg(v) = 2|E(G)|$ is even (\path{handshaking_lemma}, \path{sum_deg_even}); consequently, no simple graph of odd order $n$ can be $k$-regular for odd $k$ (\path{no_odd_regular_odd_order}).
+\end{theorem}
+
+\begin{theorem}[Exact Classical Ramsey Numbers $R(3,3)=6$, $R(3,4)=9$, $R(4,4)=18$]\label{thm:ramsey}
+\begin{enumerate}
+  \item $R(3, 3) = 6$: every $2$-coloring of $K_6$ contains a monochromatic $K_3$ (\path{ramsey_3_3_le_6}), while $\mathrm{Paley}_5 = C_5$ avoids monochromatic $K_3$ (\path{ramsey_3_3_lower_5}).
+  \item $R(3, 4) = 9$: by Theorem~\ref{thm:hand}, no $3$-regular graph exists on $9$ vertices, forcing a red $K_3$ or blue $K_4$ in every $2$-coloring of $K_9$ (\path{ramsey_3_4_le_9}), while the circulant $C_8(1, 4)$ avoids red $K_3$ and blue $K_4$ (\path{ramsey_3_4_lower_8}).
+  \item $R(4, 4) = 18$: Erd\H{o}s--Szekeres pigeonhole with $R(3, 4) = 9$ forces a monochromatic $K_4$ in every $2$-coloring of $K_{18}$ (\path{ramsey_4_4_le_18}), while $\mathrm{Paley}_{17}$ ($\mathrm{QR}_{17}$) avoids monochromatic $K_4$ (\path{ramsey_4_4_lower_17}).
+  \item Three-color bound: every $3$-coloring of $K_{17}$ contains a monochromatic $K_3$ (\path{ramsey_3_3_3_le_17}).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Universal Mantel's Theorem]\label{thm:mantel}
+For every $n \in \mathbb{N}$ and every triangle-free simple graph $G$ on $n$ vertices, $4|E(G)| \le n^2$ (\path{mantel_theorem_universal}, proved via \path{list_cauchy_schwarz}), attained tightly by $K_{10,10}$ ($4|E| = 400 = 20^2$).
+\end{theorem}
+
+\section{Lean~4.36.0 Hygiene and 3-Node \texttt{OMSC01} Capsule Parity}
+The proof file \path{proofs/RamseyTuranExactW7.lean} passes raw Lean~4.36.0 (\texttt{EXIT=0}, \texttt{0 sorry}, \texttt{0 native\_decide}, \texttt{20} theorems, \texttt{5} literal \path{neg_ctrl_*} negative controls, standard/empty axioms only). The standalone pure seeded \texttt{OM-2} binary \path{src/omsci_ramsey_turan_mantel_exact_lean4.om} (\texttt{omega-inspector scan --strict --json}: \texttt{rc=0}, \texttt{verdict=CLEAN}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}) constructs and exhaustively verifies all four extremal graphs ($185$ total edges across $\mathrm{Paley}_5$, $C_8(1,4)$, $\mathrm{Paley}_{17}$, and $K_{10,10}$), confirms rejection of all four single-edge tamper negative controls, enforces all six \texttt{OMSC01} capsule guards, and emits \path{paper/ramsey_turan_mantel_exact_lean4.omp}. Table~\ref{tab:parity} records bit-exact 3-node SHA-256 parity alongside \texttt{omega-inspector verify-capsule} (\texttt{rc=0 PASS}) and single-bit tamper rejection at byte~192 (\texttt{rc=61 FAIL}).
+
+\begin{table}[htbp]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} capsule parity and verification metadata (Paper \#200).}
+\label{tab:parity}
+\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Field & Verified Value \\
+\midrule
+Capsule File & \path{paper/ramsey_turan_mantel_exact_lean4.omp} (672 B) \\
+MacBook \texttt{a64macos} SHA-256 & \path{ed8a73fa90b1594eb3e1a9aba04af5209bbc34c9e18c9e62d0c0aa7df2919cfc} \\
+DGX Spark \texttt{aarch64} SHA-256 & \path{ed8a73fa90b1594eb3e1a9aba04af5209bbc34c9e18c9e62d0c0aa7df2919cfc} \\
+Raspberry Pi~5 \texttt{aarch64} SHA-256 & \path{ed8a73fa90b1594eb3e1a9aba04af5209bbc34c9e18c9e62d0c0aa7df2919cfc} \\
+Goldilocks $X_0$ / Root Digest & \path{0x6ddf4490082310c8} / \path{0x8d82ca0220923da4} \\
+Witness Hash & \path{0xdad6c588c23dc25c} (\texttt{EXTREMAL\_EDGES\_VERIFIED=185}) \\
+Lean~4.36.0 Proof & \path{proofs/RamseyTuranExactW7.lean} (20 thms, 5 neg ctrls, 0 sorry) \\
+GPU Scope & \texttt{NOT\_RUN} (Pure formal proof \& CPU exhaustive clique verifier) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this manuscript and its mathematical claims. I used AI coding and theorem-proving assistants during Lean~4 formalization, pure-\texttt{OM-2} verifier authoring, and manuscript formatting. All theorems, negative controls, exhaustive clique checks, and 3-node \texttt{OMSC01} capsule hashes were independently verified deterministically without relying on unverified AI output.
+
+\end{document}

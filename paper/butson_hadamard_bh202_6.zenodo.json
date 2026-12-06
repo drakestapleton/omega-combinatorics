@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "First-Ever Construction of the Open Prime-Doubled Butson Hadamard Matrix BH(202, 6) via a Non-Symmetric Parity-Locked 2-Circulant Over Z[zeta_6] with Zero-Axiom Lean 4 Proofs and 900.2 TFLOP/s GB10 Telemetry",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting the first-ever explicit construction of the open prime-doubled Butson Hadamard matrix BH(202, 6) (n = 2 x 101, zero Kronecker decompositions, absent from Czifra-Matolcsi-Szollosi 2026 Table 1, arXiv:2511.11230) as a non-symmetric parity-locked 2-circulant over Z[zeta_6] (H_0 = <6> <= Z_101*) discovered in 100% Pure Seeded Omega (OM-2). Exact unitarity H H^dagger = 202 I_202 is certified by standalone zero-float Z[x]/(Phi_6(x)) Python verification, zero-Mathlib zero-axiom Lean 4.36.0 (QuantumWorldRecordsW4.lean, 15 theorems, 7 neg_ctrl, 0 axioms across all 21 declarations, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 HMMA exact Gram (re_diffs=0, im_diffs=0) + OMMA.SF.SP.168128 real-payload sweep (900.162 TFLOP/s, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["Butson Hadamard matrix", "BH(202, 6)", "non-symmetric 2-circulant", "Eisenstein integers", "complex Hadamard", "quantum information", "Lean 4", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: ee9b0f2de95f9b3bf6cdc09ce30c49ad0e89881d6f1fb6d6cedab43d01d25492 (x0=05c53b3058d8af36, root=8392589af998932c). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

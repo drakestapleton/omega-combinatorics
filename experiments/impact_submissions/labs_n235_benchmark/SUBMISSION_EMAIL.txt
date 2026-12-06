@@ -1,0 +1,20 @@
+To: Janez Brest <janez.brest@um.si>, Borko Boskovic <borko.boskovic@um.si>, Miroslav Dimitrov <mirdim@math.bas.bg>
+Subject: Eight New General LABS Records (N=235..442, total delta E = -1260), incl. N=235 E=3005 (F=9.1889)
+
+Dear Professors Brest, Boskovic, and Dimitrov,
+
+I am submitting eight improved General LABS witnesses across N in {235, 376, 377, 378, 380, 404, 416, 442} (cumulative delta E = -1,260 vs. arXiv:2011.00068 and arXiv:2206.12070):
+- N=235 (skew-symmetric): E=3005 < 3101 (-96, F=9.1889)
+- N=376: E=9524 (-184); N=377 (skew): E=9388 (-280); N=378: E=9621 (-416)
+- N=380: E=10118 (-168); N=404: E=11590 (-20); N=416: E=12196 (-80); N=442: E=13781 (-16)
+
+Preprint and axiom-free Lean 4.36.0 proof (0 axioms, 0 sorry, 0 native_decide): https://zenodo.org/records/24748121 (DOI 10.5281/zenodo.24748121).
+
+Attached are labs_n235_witness.txt, labs_w5_all8_witnesses.json, a zero-dependency exact-integer Python 3 verifier (verify.py), and SHA256SUMS.txt.
+Verify locally in 0.02 s:
+  shasum -a 256 -c SHA256SUMS.txt && python3 verify.py
+
+Best regards,
+M. Drake Stapleton
+ORCID: 0009-0002-6890-7111
+drake@aienos.com

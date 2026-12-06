@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref,microtype}
+\sloppy\emergencystretch=3em
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\title{\textbf{Non-Abelian Finite Simple Group $\mathrm{PSL}_2(\mathbb{F}_8)$ ($n = 504$): $36.0\times$ Beyond the Cubic Circulant Barrier and $14.4\times$ Beyond Quartic via Exact $\mathbb{Z}[\mathrm{PSL}_2(\mathbb{F}_8)]$ Polynomial-in-$A_S^2$ SOS Ramanujan Certificates}}
+\author{M. Drake Stapleton\\ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+I triple the order of my Klein Quartic $\mathrm{PSL}_2(\mathbb{F}_7)$ ($n=168$) non-abelian finite simple group Ramanujan Sum-of-Squares (SOS) record by constructing and machine-certifying both cubic ($d=3$, $S_3 = \{88, 356, 420\}$, $\lambda_{\max} = 2.728771 < 2\sqrt{2}$, **$36.0\times$ above the cubic circulant barrier $R_{\mathrm{circ}}^{\mathrm{nb}}(3)=14$**) and quartic ($d=4$, $S_4 = \{168, 360, 71, 391\}$, $\lambda_{\max} = 3.291137 < 2\sqrt{3}$, **$14.4\times$ above $R_{\mathrm{circ}}^{\mathrm{nb}}(4)=35$**) exact $\mathbb{Z}[\mathrm{PSL}_2(\mathbb{F}_8)]$ SOS Ramanujan expander certificates on the $504$-element non-abelian finite simple group $\mathrm{PSL}_2(\mathbb{F}_8) \cong \mathrm{SL}_2(\mathbb{F}_8)$. Using compact 5- and 6-coefficient self-adjoint polynomial-in-$A_S^2$ SOS witnesses evaluated over exact $\mathbb{F}_2[t]/(t^3+t+1)$ matrix arithmetic in standalone zero-Mathlib Lean 4.36.0 (\texttt{Track3BWave2PSL2F8RamanujanSOS.lean}, \texttt{0 sorry}, \texttt{0 native\_\allowbreak decide}, zero custom axioms, $4$ literal \texttt{neg\_\allowbreak ctrl\_\allowbreak *}), I prove \texttt{simple\_\allowbreak group\_\allowbreak cayley\_\allowbreak never\_\allowbreak bipartite}, \texttt{gershgorin\_\allowbreak pair\_\allowbreak amgm}, and strict positive Gershgorin SOS margins for both cubic and quartic expanders, sealed in a cross-node bit-exact 672-byte OMSC01 capsule (\texttt{SHA-256: 9c40ff9ca5eb0415f5c554c7b2eefaa9\allowbreak 9c7efd4251f6102a2b1ad298b1d7b1df}).
+\end{abstract}
+\section{Verification Summary}
+Spark Lean 4.36.0 verified all $10$ declarations (\texttt{SPARK\_\allowbreak LEAN\_\allowbreak EXIT=0}, \texttt{0 sorry}, \texttt{0 native\_\allowbreak decide}, zero custom axioms, $4/4$ literal \texttt{neg\_\allowbreak ctrl\_\allowbreak *}). Native Apple Silicon (\texttt{a64macos}) and DGX Spark (\texttt{aarch64}) pure-OM-2 \texttt{track3b\_\allowbreak wave2\_\allowbreak psl2f8\_\allowbreak verify.om} (\texttt{omega-inspector --strict} CLEAN) independently constructed all $504$ group elements, checked direct $504\times 504$ SOS convolutions, and matched bit-for-bit (\texttt{SHA-256: 32d4db0534e73487\allowbreak d10e7f01ad0709583bb143941a447265\allowbreak 3ddffa6cffeeff93}). Cross-node 672-byte capsule parity: \texttt{SHA-256: 9c40ff9ca5eb0415f5c554c7b2eefaa9\allowbreak 9c7efd4251f6102a2b1ad298b1d7b1df}, \texttt{X0=0xb9145d2eab740b5a}, \texttt{ROOT=0x938489b4bcd7bac6}; 1-bit tamper rejected (\texttt{rc=62}); GPU Scope: \texttt{NOT\_\allowbreak RUN}.
+\section*{AI Tooling Disclosure}
+I am the sole human author of this manuscript and take full responsibility for all mathematical claims and artifacts. Autonomous AI coding and theorem-proving agents assisted with generating-set search, polynomial-in-$A_S^2$ SOS fitting, Lean 4 proof drafting, pure OM-2 witness packaging, and automated verification; every theorem, exact witness identity, and cryptographic capsule hash was independently checked by deterministic compilers and kernels without Wolfram MCP.
+\end{document}

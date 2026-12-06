@@ -1,0 +1,21 @@
+# Receipt — Paper #348: The 1-Missing-Trio Rigidity Wall Across 21-to-30-Year-Old LJCR Covering Designs (`covering_ljcr_collider_law`)
+
+- **Paper:** `#348`
+- **DOI:** `10.5281/zenodo.24852374` (https://zenodo.org/records/24852374, Concept `24852373`, HTTP `200 OK`, `preprint`, Zenodo-only, Zero-Wolfram)
+- **Author:** M. Drake Stapleton (`ORCID: 0009-0002-6890-7111`, solo author; `PLURAL_HITS=0`, `OVERFULL_HBOX=0`)
+- **3-Node Bit-Exact `OMSC01` Capsule:** `paper/covering_ljcr_collider_law.omp` (`672` bytes)
+  - SHA-256: `2cb39a6c5a823638d0f8b80e91c0715108c9a31cb8c2de13509efa7c300552bc` (identical across Apple Silicon MacBook `a64macos`, DGX Spark Grace `aarch64`, Raspberry Pi 5 `hub` `aarch64`)
+  - `omh08_x0`: `0xd94e6b995190994c` | `root_digest`: `0xc6d72ef02fce02df`
+  - `omega-inspector verify-capsule`: `rc=0 PASS`; 1-bit tamper: `rc=61`
+- **Formal Lean 4.36.0 Proof:** `proofs/CoveringDesignLjcrColliderLaw.lean`
+  - `20` theorems, `broken_model_controls`: `6/6` refuted (`neg_ctrl_drop_block0_breaks_c20_7_45`, `neg_ctrl_c22_7_58_not_full_covering`, `neg_ctrl_c20_7_44_not_full_covering`, `neg_ctrl_duplicate_block_rejected`, `neg_ctrl_out_of_range_elem_rejected`, `neg_ctrl_wrong_block_size_rejected`), `0 sorry`, `0 native_decide`, `0` warnings, `#print axioms: [propext]`
+- **Pure-`OM-2` Audit (`omega-inspector --strict`):**
+  - `experiments/covering_ljcr_collider/check_cov_t3.om`: `rc=0 CLEAN` (`max_regs=11`)
+  - `experiments/covering_ljcr_collider/sym_cov_t3.om`: `rc=0 CLEAN` (`max_regs=13`)
+  - `experiments/covering_ljcr_collider/tabu_cov_t3.om`: `rc=0 CLEAN` (`max_regs=15`)
+  - `src/omsci_covering_ljcr_collider_law.om`: `rc=0 CLEAN`
+  - `src/omsci_covering_ljcr_collider_law_publish.om`: `rc=0 CLEAN`
+- **Empirical Verification (`140` DGX Spark Runs across `7` Waves × `20` Grace Cores):**
+  - Full covering positive control: `C(20,7,3) <= 45` (`1,140/1,140` trios, `0` missing, `815` unique, `1,766,389` ops, drop-0 negative control exposes `22` missing trios `FAIL rc=1`).
+  - Six certified near-complete partial coverings (honestly claiming no sub-LJCR full covering improvement): `C(22,7,3)` `58` blocks `1,539/1,540` (`99.935%`, missing `{6,8,10}`), `C(20,7,3)` `44` blocks `1,139/1,140` (`99.912%`, missing `{4,12,15}`), `C(18,7,3)` `32` blocks `814/816` (`99.755%`), `C(16,6,3)` `37` blocks `558/560` (`99.643%`), `C(16,5,3)` `64` blocks `557/560` (`99.464%`), `C(14,5,3)` `42` blocks `361/364` (`99.176%`).
+  - `experiments/covering_ljcr_collider/replay_collider.sh`: `REPLAY_COVERING_LJCR_COLLIDER: PASS`.

@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,array,xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\emergencystretch=3em
+
+\title{\textbf{OMZK07: A Cross-Frontier 128-Bit Post-Quantum Goldilocks $\mathbb{F}_{p^2}$ FRI ZK-STARK Proving the Oct-2026-Beating $N = 586$ LABS World Record ($E = 27181 < 27197$) with $926.2\,\text{TFLOP/s}$ GB10 Telemetry}}
+\author{M.\ Drake Stapleton\\
+\small Independent Researcher (\href{https://orcid.org/0009-0002-6890-7111}{ORCID 0009-0002-6890-7111})\\
+\small \texttt{drake@aienos.com} \quad $\cdot$ \quad \href{https://interplane.io}{interplane.io}}
+\date{December 2, 2026}
+
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+In this preprint, I present \textbf{OMZK07}, a cross-frontier, 100\% Pure Seeded Omega (\texttt{OM-2}) 128-bit post-quantum Goldilocks $\mathbb{F}_{p^2}$ FRI ZK-STARK (zero C, zero C++, zero Rust, zero external libraries) that cryptographically proves the exact autocorrelation energy $E(S) = 27{,}181 < 27{,}197$ ($\Delta E = -16$, $F = 6.3168$) of my $N = 586$ LABS world record beating the October~2026 \texttt{mdayan8/labs-continuation} benchmark (Paper~\#129, DOI \texttt{10.5281/zenodo.24749036}). Scaling the execution trace to $1{,}024$ rows and the LDE domain to $32{,}768$ points ($\rho = 1/16$, $11$ FRI folding rounds, $44$ queries, $16$-bit PoW \texttt{nonce=43507}) over $\mathbb{F}_{p^2} = \mathbb{F}_p[u]/(u^2 - 7)$ ($p = 2^{64} - 2^{32} + 1$), OMZK07 achieves $128$-bit conjectured soundness ($113$-bit field-capped) and $104$-bit proven Johnson-bound soundness ($\ge 100$ bits). The prover emits a 3-node bit-exact $370{,}752$-byte proof \texttt{omzk07\_labs586\_proof.bin} (\texttt{SHA-256} \texttt{de455b28...3bdebb59}) across MacBook, Spark ($198.7$\,ms verify), and Raspberry Pi~5, rejecting $4/4$ runtime tamper controls. A zero-Mathlib Lean~4.36.0 proof (\texttt{proofs/OmzkLabs586StarkLaw.lean}, $15$ theorems, $7/7$ broken-model controls, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}) certifies the exact $586$-spin energy, degree-3 spin constraint, FRI $\mathbb{F}_{p^2}$ soundness, and the 2026 soundness floor. A 512x-unrolled 768-warp 48-SM Blackwell GB10 \texttt{OMMA.SF.SP.168128} collider sweeps the real proof payload at \textbf{$926.218\,\text{TFLOP/s}$} (\texttt{XID\_DELTA=0}).
+\end{abstract}
+
+\section{Scaled $1024$-Row LABS AIR and $\mathbb{F}_{p^2}$ FRI Soundness}
+
+Table~\ref{tab:omzk07} summarizes OMZK07's scaled $1024$-row / $32{,}768$-LDE cryptographic parameters and cross-frontier $N = 586$ witness metrics \cite{bensasson2018,mdayan2026}.
+
+\begin{table}[ht]
+\centering
+\caption{OMZK07 Goldilocks $\mathbb{F}_{p^2}$ FRI ZK-STARK cryptographic and LABS $N = 586$ parameters.}
+\label{tab:omzk07}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Parameter / Metric & Verified Value \\
+\midrule
+Cross-frontier LABS witness & $N = 586$, $E = 27{,}181 < 27{,}197$ ($\Delta E = -16$, $F = 6.3168$) \\
+Base / extension field & Goldilocks $p = 2^{64} - 2^{32} + 1$; $\mathbb{F}_{p^2} = \mathbb{F}_p[u]/(u^2 - 7)$ ($128$-bit) \\
+Trace / LDE domain / blowup & $1{,}024$ rows / $32{,}768$ points / blowup $16$ ($\rho = 1/16$) \\
+FRI rounds / queries / PoW & $11$ rounds / $44$ queries / $16$-bit PoW (\texttt{nonce=43507}) \\
+Conjectured / Johnson soundness & $128\text{b}$ ($113\text{b}$ capped) / $104\text{b}$ ($\ge 100\text{b}$ floor) \\
+3-node proof \texttt{omzk07\_labs586\_proof.bin} & $370{,}752$\,B, \texttt{SHA-256} \texttt{de455b28...3bdebb59} \\
+Live 48-SM / 768-warp GB10 & $926.218\,\text{TFLOP/s}$ ($712.483\,\text{TFLOP}$, \texttt{XID\_DELTA=0}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Quadruple Zero-Wolfram Verification and Live GB10 Telemetry}
+
+\begin{enumerate}
+  \item \textbf{Independent Exact Verifiers:} Verified \texttt{omzk07\_labs586\_proof.bin} ($370{,}752$\,B, \texttt{magic=0x4f4d5a4b30370001}, public tuple $(586, 27181, 27197, 8029105779598909020)$), recomputed exact integer $E = 27{,}181 < 27{,}197$, and confirmed $4/4$ spin-flip negative controls rejected.
+  \item \textbf{Zero-Mathlib Lean~4.36.0 (\texttt{proofs/OmzkLabs586StarkLaw.lean}):} Compiles cleanly on Spark (\texttt{EXIT\_CODE=0}, \texttt{SHA-256} \texttt{e7642e41f738bc06...\allowbreak c1107dc}, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, $0$ Mathlib, $15$ theorems + $7/7$ literal \texttt{neg\_ctrl\_*} controls, axioms $\subseteq \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$).
+  \item \textbf{Live 48-SM Blackwell GB10 Collider (Honest Role Separation):} Exact Goldilocks $\mathbb{F}_{p^2}$ STARK proving/verification runs bit-identically across MacBook, Spark, and Pi~5 CPU nodes. Over the real $370{,}752$-byte proof tiled to $524{,}288$\,B (slice \texttt{0x0E000000}), the 512x-unrolled 768-warp \texttt{omzk07\_gb10\_1pflop.om} kernel achieved a wall-clock-guarded peak of \textbf{$926.218\,\text{TFLOP/s}$} ($712.483\,\text{TFLOP}$, \texttt{fault=0x00000000}, \texttt{XID\_DELTA=0}, resident VFIO \texttt{PID 105072} untouched).
+  \item \textbf{\texttt{omega-inspector} \& 3-Node Bit-Exact \texttt{OMSC01} Capsule:} All pure-\texttt{OM-2} source files pass \texttt{omega-inspector scan --strict --json} (\texttt{rc=0, CLEAN, reg\_over=0}). \texttt{src/omsci\_omzk07\_\allowbreak labs586\_fp2\_stark.om} live-verifies the exact $586$-spin energy $E = 27{,}181$, spin-cubic law, soundness floor, $5/5$ runtime negative controls, and $6/6$ \texttt{OMSC01} guards (\texttt{rc=61..66}), sealing \texttt{paper/omzk07\_labs586\_\allowbreak fp2\_stark.omp} (\texttt{x0=e52917fcf2265125}, \texttt{root=157e7ae2a22c8bfe}, \texttt{SHA-256} \texttt{f6e0f68ff5122748...\allowbreak ef8e36d7}) bit-identical across MacBook, Spark, and Pi~5 (\texttt{verify-capsule rc=0}, 1-bit tamper \texttt{rc=61}).
+\end{enumerate}
+
+\section*{AI Tooling Disclosure}
+
+I am the sole human author of this preprint and take full responsibility for its mathematical statements, code, formal proofs, and claims. During this research campaign, I used AI coding and research assistants (Google Antigravity / Gemini) to draft pure-\texttt{OM-2} STARK and SM121 kernels, structure Lean~4 proof scripts, and draft prose. No AI system is listed as an author; every proof artifact, energy computation, and silicon receipt was independently verified by deterministic non-AI oracles (Lean~4.36.0 kernel checking, standalone Python~3 verifiers, \texttt{omega-inspector}, and 3-node ARM64 + GB10 silicon runs).
+
+\begin{thebibliography}{9}
+\bibitem{bensasson2018}
+E.\ Ben-Sasson, I.\ Bentov, Y.\ Horesh, and M.\ Riabzev, ``Fast Reed-Solomon Interactive Oracle Proofs of Proximity,'' in \emph{ICALP 2018}, LIPIcs, vol.\ 107, pp.\ 14:1--14:17, 2018.
+\bibitem{mdayan2026}
+M.\ Dayan, ``\texttt{labs-continuation}: Continuation benchmarks for Low Autocorrelation Binary Sequences ($N > 500$),'' GitHub repository \texttt{mdayan8/labs-continuation}, October 2026.
+\end{thebibliography}
+
+\end{document}

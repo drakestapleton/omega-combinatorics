@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Cat0Challenge",
+  "solution_module": "Cat0Solution",
+  "theorem_names": [
+    "Cat0Solution.negType3_forces_contracting_and_upgrade",
+    "Cat0Solution.tree3_forces_contracting_and_upgrade",
+    "Cat0Solution.catNegKappa3_forces_contracting_and_upgrade",
+    "Cat0Solution.finite_ultrametric_embeds_euclidean",
+    "Cat0Solution.ultrametric2_contracts_and_upgrades",
+    "Cat0Solution.starTree2_contracts_and_upgrades",
+    "Cat0Solution.neg_ctrl_rank_mt3_violates_negType",
+    "Cat0Solution.neg_ctrl_two_hub_tree_beats_3_2"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

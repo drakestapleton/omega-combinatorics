@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "An Explicit 132-Block Z_4-Symmetric Covering Design Improving the Verified Upper Bound for C(20,5,3) in Pure Seeded Omega and Lean 4",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Explicit 132-block Z_4-symmetric covering design (33 base blocks x 4 rotations of five 4-cycles, zero fixed points) covering all 1,140 trios of Fin 20 with 0 missing trios, improving the verified LJCR 1997 upper bound from 133 to 132 (124 <= C(20,5,3) <= 132; optimality not claimed). Independently verified in pure seeded OM-2 (check_c20_5_3.om), formally proved in Lean 4.36.0 (CoveringDesignC20_5_3Law.lean, 21 theorems, 5 broken-model negative controls, 0 sorry, 0 native_decide, axioms [propext, Quot.sound]), and sealed in a 3-node bit-exact 672-byte OMSC01 capsule (omh08_x0=0xfdb66d76130294d8, root=0x4293d9a5291196b2).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "affiliation": "AIEN (Omega Principia)",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "covering design",
+      "C(20,5,3)",
+      "Z_4 symmetric covering",
+      "combinatorial optimization",
+      "Lean 4",
+      "Omega OM-2",
+      "OMSC01"
+    ],
+    "license": "cc-by-4.0",
+    "version": "1.0.0"
+  }
+}

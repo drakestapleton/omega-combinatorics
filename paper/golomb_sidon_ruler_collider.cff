@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this Omega Principia paper as below."
+title: "The Optimal Golomb Ruler & Modular Singer Sidon Collider: Exact Exhaustive Classification of G(2)..G(11) and Cyclic q=6 (N=43) Projective-Plane Non-Existence via Pure-OM-2 Bit-Parallel Search"
+type: article
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+    affiliation: "AIEN"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/drakestapleton/omega-principia"

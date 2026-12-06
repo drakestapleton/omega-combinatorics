@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "article",
+    "title": "The Circulant Ramsey & Paley-Orbit Spectrum Collider: Exact Exhaustive Classification of R_circ(4,4), R_circ(4,5), R_circ(3,9), R_circ(4,6), and the Erdos Frontier R_circ(5,5) = 42 via Pure-OM-2 Bit-Parallel Search",
+    "version": "1.0.1",
+    "publication_date": "2026-12-01",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Pure Omega", "OM-2", "Ramsey Theory", "Circulant Graphs", "Paley Graphs", "Multiplier Orbits", "Lean 4", "OMSC01"],
+    "description": "<p>Omega Principia Circulant Ramsey &amp; Paley-Orbit Spectrum Collider (100% pure seeded OM-2; zero Wolfram, zero C, zero libc, zero Python, zero floats). Exhaustively classifies all 6,497,024 symmetric circulant graphs across 14 sweeps spanning five Ramsey thresholds: R_circ(4,4)=18=R(4,4) (n=17: 2 Paley-17 witnesses, 1 orbit, 0x0074), R_circ(4,5)=25=R(4,5) (n=24: 4 witnesses, 1 orbit, 0x018b), R_circ(3,9)=36=R(3,9) (n=35: 4 Kalbfleisch-orbit witnesses, 1 orbit, 0x0168), R_circ(4,6)=34 &lt; 36 &lt;= R(4,6) &lt;= 40 (n=33: 10 witnesses, 1 orbit, 0x148e; 0 at n=34..37), and R_circ(5,5)=42 &lt; 43 &lt;= R(5,5) &lt;= 46 (n=41: 20 strictly non-Paley witnesses, 1 orbit, 0xc76e; 0 at n=42 and n=43 across 5,242,880 circulants in 78 ms on 20-core DGX Spark Grace). Every extremal threshold exhibits 1 unique multiplier orbit and 100% single-bit flip rigidity, verified by independent non-transitive full-vertex dual-oracles, diagonal and off-diagonal complement duality, and 12,578 fast-vs-DFS parity cross-checks (0 diffs). Paired with an 184-instruction SM121 HMMA.16816.F32.BF16 kernel (0/16,384 diffs in 32-lane warp simulator; live GB10 NOT_RUN) and 28/28 theorems in Lean 4.36.0 (proofs/RamseyCirculantPaleyLaw.lean, 0 sorry, 0 native_decide, formal soundness bridges proving IsRamseyFree through n=41 (R(5,5)&gt;41), bidirectional multiplier-isomorphism invariance, and 4/4 formal not-IsRamseyFree broken-model negative controls including concrete K_5={0,1,5,9,10} refuting Paley-41). Sealed in bit-identical 672-byte OMSC01 capsule ramsey_circulant_paley_collider.omp (x0=0x328eafac20da0702, root=0x43c85465a88e8b7d).</p>"
+  }
+}

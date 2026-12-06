@@ -1,0 +1,96 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref,microtype}
+\emergencystretch=3em
+\sloppy
+\title{\textbf{An Explicit 132-Block $\mathbb{Z}_4$-Symmetric Covering Design Improving the Verified Upper Bound for $C(20,5,3)$ in Pure Seeded Omega and Lean~4}}
+\author{M. Drake Stapleton\\AIEN (Omega Principia) \texttt{<drake@aienos.com>} \quad ORCID: 0009-0002-6890-7111}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A $(20,5,3)$-covering design is a family of $5$-element blocks from $\{0,\dots,19\}$ such that every one of the $\binom{20}{3}=1{,}140$ triples appears in at least one block. As verified on 4~December~2026 against Dan Gordon's permanent La Jolla Coverings Repository (LJCR) Zenodo archive (\texttt{10.5281/zenodo.10779736}, v1.2.1, frozen March~2026), the best verified published upper bound is $C(20,5,3)\le 133$, achieved by the 1997 Nurmela--\"Osterg\aa rd $\mathbb{Z}_{19}$-symmetric construction ($7\times 19=133$ blocks), while the recorded derived lower bound is $124$ (Sch\"onheim bound $116$). Here I report an explicit $132$-block covering design with \emph{zero missing trios}, improving the verified upper bound to $124\le C(20,5,3)\le 132$. Every tool in this study---the independent checker \texttt{check\_c20\_5\_3.om}, the multi-strategy repair engine \texttt{search\_c20\_5\_3.om}, the orbit-symmetric solver \texttt{sym\_c20\_5\_3.om}, the witness engine \texttt{omsci\_covering\_c20\_5\_3\_z4\_132.om}, and this fail-closed publisher---is written in pure seeded Omega (\texttt{OM-2}, zero C, zero \texttt{libc}, zero Python, zero Wolfram). On DGX Spark ($20$ Grace cores), $28.8\times 10^9$ counted operations of unstructured local repair from the published $133$-block design minus one meeting consistently snapped back to a rigid $\mathbb{Z}_{19}$ basin with $5$ missing trios. Sweeping all $11$ cyclic symmetry groups whose orbits sum to $132$, Omega discovered that the zero-fixed-point $\mathbb{Z}_4$ action of five $4$-cycles ($33\times 4=132$ blocks) converges to $0$ missing trios in $22{,}266{,}215$ orbit-swap operations ($67.5\,\mathrm{s}$, seed~\texttt{303016}), yielding $132$ distinct valid blocks covering all $1{,}140$ trios ($1{,}016$ uniquely covered). I formally prove $C(20,5,3)\le 132$ in standalone Lean~4.36.0 (\texttt{CoveringDesignC20\_5\_3Law.lean}, $21$ theorems, $5$ broken-model negative controls, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, axioms \texttt{[propext, Quot.sound]}) and seal a $672$-byte \texttt{OMSC01} capsule bit-identical across MacBook, DGX Spark, and Raspberry Pi~5 (\texttt{omh08\_x0=0x}fdb66d76130294d8, \texttt{root=0x}4293d9a5291196b2). I do not claim optimality: $124\le C(20,5,3)\le 132$ remains open below $132$.
+\end{abstract}
+
+\section{Verified Target and Independent Checker}
+On 4~December~2026 I checked Dan Gordon's official LJCR Zenodo archive (\texttt{doi:10.5281/zenodo.10779736}, v1.2.1, record~\texttt{24119701}, updated 10~November~2026) and \texttt{github.com/dmgordo/LJCR} (\texttt{coverings/coverdata.json}). The recorded entry for $C(20,5,3)$ gives upper bound $133$ (\emph{Nurmela--\"Osterg\aa rd symmetric covering}, 1997-10-31; prior entries $145$ in 1996, $137$ and $135$ in 1997) and lower bound $124=\lceil \frac{20}{5}C(19,4,2)\rceil$ (Sch\"onheim bound $116$). Gordon's index notes that \texttt{coveringrepository.com} may list post-freeze updates; automated HTTP access to that host returned a Cloudflare WAF block (Ray~ID \texttt{a64f19cf7db11b3f}), which I did not bypass, and open arXiv, GitHub, and Zenodo searches returned no substantiated schedule below $133$.
+
+I first built the standalone pure-\texttt{OM-2} verifier \texttt{check\_c20\_5\_3.om} (\texttt{omega-inspector --strict CLEAN}, \texttt{max\_regs=12}). It validates that every line holds five distinct integers in $0\dots 19$ and independently enumerates all $1{,}140$ trios. Replaying the $0$-indexed LJCR schedule (\texttt{published\_ljcr\_133.txt}) yields \texttt{meetings=133 valid=133 covered=1140 missing=0 unique=988 PASS} with identical SHA-256 on MacBook and DGX Spark. Its block uniqueness splits cleanly into seven $\mathbb{Z}_{19}$ orbits: $19$ blocks with $5$ unique trios, $19$ with $6$, $76$ with $8$, and $19$ with $9$. Dropping block~2 (\texttt{\{0,1,4,5,15\}}, \texttt{uniq=5}) triggers exit code~1 and identifies the exact five missing trios $\{0,1,5\},\{0,4,15\},\{0,5,15\},\{1,4,15\},\{4,5,15\}$; malformed meetings (duplicate, out-of-range, wrong size) trigger exit code~2.
+
+\section{Strategy Comparison and Symmetry Sweep}
+To compare repair strategies fairly under identical counted operations ($1\text{ op}=12$ trio checks), I built \texttt{search\_c20\_5\_3.om} implementing five strategies holding meeting count fixed at $132$: \texttt{random}, \texttt{guided\_tabu}, \texttt{weighted\_bls}, \texttt{sa\_guided}, and \texttt{lns\_ejection}. Across controlled $50\times 10^6$-op benchmarks ($4$ seeds \texttt{1001..1004}, both unperturbed \texttt{start\_drop\_u9} and \texttt{shake=16}) and $28.8\times 10^9$ total ops in Waves~1--2, all unstructured local-repair baselines snapped back to the rigid $\mathbb{Z}_{19}$ basin at $5$ missing trios (even after destroying $50$ meetings, $230\to 5$). From random $132$-block starts (\texttt{shake=132}), \texttt{lns\_ejection} and \texttt{guided\_tabu} reached $9$ missing trios.
+
+Because $19\nmid 132$, I built \texttt{sym\_c20\_5\_3.om} to sweep all $11$ cyclic subgroups of $S_{20}$ whose orbit sizes sum to $132$, plus a $\mathbb{Z}_{19}$ ($133$-block) positive control. Table~\ref{tab:bench} summarizes both the controlled $50\mathrm{M}$-op comparison and the symmetry sweep on DGX Spark.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Controlled $50\mathrm{M}$-op comparison ($132$ meetings) and cyclic symmetry sweep on DGX Spark ($20$ Grace cores).}
+\label{tab:bench}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Method / Group & Seed(s) & Ops ($\times 10^6$) & Best Miss \\
+\midrule
+\texttt{random} (drop u9 / sh16) & 1001--1004 & 50.0 & 5 \\
+\texttt{guided\_tabu} (drop u9 / sh16) & 1001--1004 & 50.0 & 5 \\
+\texttt{weighted\_bls} (drop u9 / sh16) & 1001--1004 & 50.0 & 5 \\
+\texttt{lns\_ejection} (drop u9 / sh16) & 1001--1004 & 50.0 & 5 \\
+\texttt{sa\_guided} (unstructured) & 1001--1004 & 50.0 & 5--17 \\
+\midrule
+$\mathbb{Z}_{19}$ ctrl ($7{\times}19=133$) & 303000 & 2.17 & \textbf{0} \\
+$\mathbb{Z}_{18}$ ($1{\times}6+7{\times}18=132$) & 303001--02 & 25.0 & 36 \\
+$\mathbb{Z}_{16}$ ($1{\times}4+8{\times}16=132$) & 303003--04 & 28.0 & 56 \\
+$\mathbb{Z}_{14}$ ($6{\times}1+9{\times}14=132$) & 303005--06 & 32.0 & 140 \\
+$\mathbb{Z}_{13},\mathbb{Z}_{12},\mathbb{Z}_{11}$ (fixed pts) & 303007--11 & 35--42 & 115--202 \\
+$\mathbb{Z}_{10}$ ($1{\times}2+13{\times}10=132$) & 303012--13 & 45.0 & 10 \\
+$\mathbb{Z}_{6}$ ($22{\times}6=132$) & 303014--15 & 75.0 & 19 \\
+\textbf{$\mathbb{Z}_{4}$ ($33{\times}4=132$, $5{\times}4$-cyc)} & \textbf{303016} & \textbf{22.27} & \textbf{0} \\
+$\mathbb{Z}_{4}$ (second seed) & 303017 & 110.0 & 4 \\
+$\mathbb{Z}_{3}$ ($44{\times}3=132$) & 303018 & 140.0 & 16 \\
+$\mathbb{Z}_{2}$ ($66{\times}2=132$) & 303019 & 200.0 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Explicit 132-Block $\mathbb{Z}_4$-Symmetric Covering}
+Let $\sigma\in S_{20}$ be the zero-fixed-point order-$4$ permutation $\sigma(v)=4\lfloor v/4\rfloor+((v+1)\bmod 4)$, acting as the five disjoint $4$-cycles $(0\,1\,2\,3)(4\,5\,6\,7)(8\,9\,10\,11)(12\,13\,14\,15)(16\,17\,18\,19)$. Expanding each of the $33$ base blocks $B_1,\dots,B_{33}$ in Table~\ref{tab:base33} under $\{\sigma^0,\sigma^1,\sigma^2,\sigma^3\}$ produces exactly $132$ pairwise distinct $5$-blocks covering all $1{,}140$ trios ($0$ missing, $1{,}016$ uniquely covered, $180$ surplus trio-incidences).
+
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{All $33$ base blocks generating the verified $132$-block covering design for $C(20,5,3)$ under $\sigma(v)=4\lfloor v/4\rfloor+((v+1)\bmod 4)$.}
+\label{tab:base33}
+\begin{tabular}{@{}rlrlrl@{}}
+\toprule
+\# & Base Block & \# & Base Block & \# & Base Block \\
+\midrule
+1 & \texttt{\{6,12,13,14,17\}} & 12 & \texttt{\{2,8,9,11,19\}} & 23 & \texttt{\{3,7,12,15,17\}} \\
+2 & \texttt{\{1,5,6,10,17\}} & 13 & \texttt{\{5,7,10,14,16\}} & 24 & \texttt{\{3,6,10,13,15\}} \\
+3 & \texttt{\{0,3,5,10,12\}} & 14 & \texttt{\{1,2,6,17,19\}} & 25 & \texttt{\{4,10,14,16,18\}} \\
+4 & \texttt{\{0,6,10,16,19\}} & 15 & \texttt{\{3,4,5,7,13\}} & 26 & \texttt{\{1,10,12,14,16\}} \\
+5 & \texttt{\{3,5,8,14,15\}} & 16 & \texttt{\{2,5,7,9,17\}} & 27 & \texttt{\{7,8,9,11,15\}} \\
+6 & \texttt{\{2,7,10,15,19\}} & 17 & \texttt{\{0,6,7,17,18\}} & 28 & \texttt{\{5,6,11,12,19\}} \\
+7 & \texttt{\{8,14,16,17,19\}} & 18 & \texttt{\{2,3,10,14,17\}} & 29 & \texttt{\{1,11,14,15,19\}} \\
+8 & \texttt{\{1,3,15,16,19\}} & 19 & \texttt{\{7,8,10,15,17\}} & 30 & \texttt{\{0,2,3,6,8\}} \\
+9 & \texttt{\{2,3,12,13,19\}} & 20 & \texttt{\{1,3,6,10,12\}} & 31 & \texttt{\{0,7,8,10,15\}} \\
+10 & \texttt{\{6,8,15,18,19\}} & 21 & \texttt{\{0,8,9,13,18\}} & 32 & \texttt{\{3,6,7,14,19\}} \\
+11 & \texttt{\{1,9,10,14,15\}} & 22 & \texttt{\{1,6,8,9,17\}} & 33 & \texttt{\{0,4,5,8,11\}} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Formal Lean~4 Proof, Sub-132 Probes, and Capsule Parity}
+In \texttt{proofs/CoveringDesignC20\_5\_3Law.lean}, I formally verify $C(20,5,3)\le 132$ in standalone Lean~4.36.0 ($21$ theorems, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, $4\,\mathrm{s}$ on Spark). Using an explicit $1{,}140$-entry witness table and an $O(1)$ kernel-reducible bitmask map proved equal to the $\mathbb{Z}_4$ expansion (\texttt{schedMask\_eq\_schedule132}), \texttt{schedule\_covers\_all\_1140\_trios} proves that every triple $a<b<c$ in \texttt{Fin~20} is covered by one of the $132$ valid distinct blocks (axioms: \texttt{[propext, Quot.sound]}). Five broken-model negative controls (\texttt{neg\_ctrl\_*}) falsify dropping block~112 (exposing all five missing trios at $131$ blocks), duplicate people, out-of-range index~$20$, and $4$-person blocks.
+
+\paragraph{Sub-132 Boundary and Non-Optimality.}
+Probing below $132$ with zero-fixed-point $\mathbb{Z}_5$ ($4{\times}5$-cycles) and $\mathbb{Z}_4$ ($5{\times}4$-cycles) across $20$ Spark cores (seeds \texttt{404001..404020}) reached $15$ missing trios at $131$, $10$ at $130$, $15$ at $129$, and $10$ at $128$. Asymmetric repair from my $132$-block design minus block~112 (seeds \texttt{505001..505020}, $100\mathrm{M}$ ops each) reached $4$ missing trios ($1{,}136/1{,}140$ covered) at $131$ blocks. Thus $124\le C(20,5,3)\le 132$ remains open below $132$, and I claim only an improved upper bound.
+
+\paragraph{3-Node \texttt{OMSC01} Parity and Verification Command.}
+The pure-\texttt{OM-2} witness engine \texttt{src/omsci\_covering\_c20\_5\_3\_z4\_132.om} seals the $672$-byte capsule \texttt{paper/covering\_c20\_5\_3\_z4\_132.omp} with identical SHA-256 \texttt{0c2495c572aeb635...588d40} across Apple Silicon MacBook, DGX Spark Grace, and Raspberry Pi~5 (\texttt{omh08\_x0=0x}fdb66d76130294d8, \texttt{root=0x}4293d9a5291196b2), verified by \texttt{omega-inspector verify-capsule} (\texttt{rc=0 PASS}; $1$-bit tamper \texttt{rc=61}/\texttt{65}). Anyone can verify zero missing trios locally via \texttt{bash experiments/covering\_c20\_5\_3/replay\_c20\_5\_3.sh}.
+
+\paragraph{AI Tooling Disclosure.}
+I am the sole human author of this manuscript. I used AI coding and proof-engineering assistants (Google Antigravity / Gemini) to help draft pure-\texttt{OM-2} code, Lean~4 scripts, and LaTeX prose; every numerical claim, covering schedule, and formal proof was independently machine-checked on physical hardware by \texttt{omc}, \texttt{omega-inspector}, and Lean~4.36.0.
+
+\end{document}

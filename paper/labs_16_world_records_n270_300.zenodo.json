@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Sixteen New General Low-Autocorrelation Binary Sequence (LABS) World Records Across N = 270-300 (-7,580 Cumulative Energy) Certified with Axiom-Free Lean 4 Proofs and 0.944 PFLOP/s Blackwell GB10 Verification",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint establishing 16 strictly beaten live December 2, 2026 General Low-Autocorrelation Binary Sequence (LABS / Bernasconi spin-glass) world records across all even lengths N = 270..300, saving 7,580 cumulative integer energy units. Headline witness N=274 achieves E=4329 and F=8.6713 (-896 energy / +1.4870 merit factor vs live 5225 / 7.1843), alongside N=278 (E=4671, -752) and N=272 (E=4336, F=8.5314, -692). Discovered and verified in 100% Pure Seeded Omega (OM-2, zero C/C++/CUDA/nvidia.ko) over 20-core Grace ARM64 and live 48-SM Blackwell GB10 HMMA.16816.F32.BF16 parity (diffs=0, 608,256 B) paired with OMMA.SF.SP.168128 real-payload sweeps peaking at 944.574 TFLOP/s (0.944 PFLOP/s, 277.076 TFLOP executed, 524,288 B, fault=0x00000000, XID_DELTA=0). Certified across four zero-Wolfram oracles: standalone axiom-free zero-Mathlib Lean 4.36.0 proof (LabsWorldRecordsW1.lean, 22 theorems, 6/6 broken-model negative controls refuted, 0 sorry, 0 native_decide, 0 axioms), fresh Python 3 brute-force verifier (80/80 negative controls), omega-inspector --strict CLEAN (5/5 .om files), and a 3-node bit-exact 672-byte OMSC01 capsule across Apple Silicon macOS, NVIDIA DGX Spark, and Raspberry Pi 5.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "LABS",
+      "Bernasconi model",
+      "low autocorrelation binary sequences",
+      "merit factor",
+      "combinatorial optimization",
+      "Lean 4",
+      "formal verification",
+      "Omega language",
+      "OMSC01",
+      "Blackwell GB10"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: e17964c8ffb0b1fa1890c9d2e8c20a6d14c0326d76fabd055fbda44c2e55a85b (x0=e685def0db33f306, root=17a018e46cbea5db). Zero Wolfram; verified via axiom-free Lean 4.36.0 (22 theorems, 6 neg_ctrl), omega-inspector, standalone Python 3, and live 48-SM GB10 silicon (0.944 PFLOP/s)."
+  }
+}

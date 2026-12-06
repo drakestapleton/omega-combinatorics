@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "title": "Universal Butson Hadamard Algebra, Quantum Fourier Transform QFT_p in BH(p, p), Kronecker Product Closure, Monomial Invariance, and Divisibility Obstructions in Zero-Mathlib Lean 4.36.0",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Standalone zero-Mathlib Lean 4.36.0 formalization and pure seeded OM-2 OMSC01 proof-carrying capsule proving Butson prime divisibility obstruction (p | n), Hadamard mod-4 obstruction (4 | n), monomial phase-shift invariance, universal Kronecker product closure, constructive egcd Quantum Fourier Transform orthogonality QFT_p in BH(p, p) for all primes p >= 2, concrete BH(9, 3), 4 adversarial negative controls, and 3-node bit-exact capsule parity.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "license": "Apache-2.0",
+    "keywords": [
+      "Butson Hadamard matrix",
+      "complex Hadamard matrix",
+      "Quantum Fourier Transform",
+      "Kronecker product",
+      "Lean 4",
+      "OMSC01",
+      "Omega"
+    ],
+    "notes": "AI Tooling Disclosure: M. Drake Stapleton is the sole human author. AI-assisted tooling was used for Lean 4 tactic drafting, pure-Omega verifier engineering, and literature cross-checking; all proofs and capsules were independently machine-checked by Lean 4.36.0 and native omc compilers."
+  }
+}

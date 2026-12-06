@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref,microtype}
+\sloppy\emergencystretch=3em
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\title{\textbf{Full 3D Icosahedral Group $I_h = A_5 \times \mathbb{Z}_2$ ($n = 120$): Zero-Axiom Direct-Product Theorems and Exact Cubic \& Golden-Ratio Quartic Ramanujan SOS Certificates}}
+\author{M. Drake Stapleton\\ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+I complete the order-120 non-abelian group Ramanujan trifecta ($S_5$, $\mathrm{SL}_2(\mathbb{F}_5)$, and the full 3D icosahedral group $I_h = A_5 \times \mathbb{Z}_2$) with $9/10$ strictly zero-axiom Lean 4.36.0 declarations (\texttt{Wave41IcosahedralA5xZ2RamanujanSOS.lean}, \texttt{0 sorry}, \texttt{0 native\_\allowbreak decide}, zero Mathlib, $4$ literal \texttt{neg\_\allowbreak ctrl\_\allowbreak *} controls). I prove universal odd-coset bipartiteness (\texttt{direct\_\allowbreak product\_\allowbreak odd\_\allowbreak coset\_\allowbreak bipartite}) and central-involution separation from centerless $S_5$ (\texttt{direct\_\allowbreak product\_\allowbreak has\_\allowbreak central\_\allowbreak involution}), together with exact $K=2000$ $\mathbb{Z}[A_5 \times \mathbb{Z}_2]$ sum-of-squares (SOS) Ramanujan certificates for a cubic graph ($d=3$, $S_3=\{68,32,45\}$, $8.57\times$ above $R_{\mathrm{circ}}^{\mathrm{nb}}(3)=14$, $R_3[\mathrm{id}] = 996{,}056 > 297{,}804$, $3.345\times$ margin) and a golden-ratio quartic graph ($d=4$, $S_4=\{76,108,34,42\}$, $\lambda_{\max} = 2\varphi = 1+\sqrt{5} < 2\sqrt{3}$, $R_4[\mathrm{id}] = 3{,}207{,}247 > 740{,}624$, $4.330\times$ margin), sealed in a 3-node bit-exact 672-byte OMSC01 capsule (\texttt{SHA-256: f0a1733143936ec7b6e7d164623cf4ac\allowbreak 650bef295c5d661516d6e49ac7e86db9}).
+\end{abstract}
+\section{Zero-Axiom Group-Ring SOS Certificates and Verification}
+Every SOS identity was independently checked by clean-room exact $\mathbb{Z}[A_5 \times \mathbb{Z}_2]$ arithmetic ($120/120$ bit-exact Lean \texttt{ITree} parity, $4/4$ tampers rejected), native pure-OM-2 \texttt{wave41\_\allowbreak a5xz2\_\allowbreak verify.om} (\texttt{omega-inspector --strict} CLEAN, bit-exact MacBook $\equiv$ Spark stdout), and Spark Lean 4.36.0 (\texttt{RC=0}, $9/10$ strictly zero-axiom declarations). Native 3-node capsule parity: \texttt{SHA-256: f0a1733143936ec7b6e7d164623cf4ac\allowbreak 650bef295c5d661516d6e49ac7e86db9}, \texttt{X0=0x95e0cf549b63661d}, \texttt{ROOT=0x330b2854b4e408ac}; 1-bit tamper rejected (\texttt{rc=61}); GPU Scope: \texttt{NOT\_\allowbreak RUN}.
+\section*{AI Tooling Disclosure}
+I am the sole human author of this manuscript and take full responsibility for all mathematical claims and artifacts. Autonomous AI coding and theorem-proving agents assisted with search orchestration, Lean 4 proof drafting, pure OM-2 witness packaging, and automated verification; every theorem, exact witness identity, and cryptographic capsule hash was independently checked by deterministic compilers and kernels without Wolfram MCP.
+\end{document}

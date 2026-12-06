@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Universal Hoffman-Singleton Diameter-2 Moore Graph Classification (d in {2, 3, 7, 57}), Unconditional Strict Ramanujan Bound, and Zero-Axiom Constructive Certification of C_5, Petersen, and Robertson's 50-Vertex Hoffman-Singleton Graph in Lean 4.36.0",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Standalone zero-Mathlib Lean 4.36.0 formalization and pure seeded OM-2 OMSC01 proof-carrying capsule proving the pure-integer Hoffman-Singleton diameter-2 Moore graph degree classification d in {2, 3, 7, 57}, unconditional strict Ramanujan bound lambda^2 < 4(d-1), strictly zero-axiom constructive certifications of C_5, Petersen, and Robertson's 50-vertex Hoffman-Singleton graph, 4 adversarial negative controls, and 3-node bit-exact capsule parity.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "license": "Apache-2.0",
+    "keywords": [
+      "Moore graph",
+      "Hoffman-Singleton graph",
+      "Petersen graph",
+      "Ramanujan graph",
+      "algebraic graph theory",
+      "Lean 4",
+      "OMSC01",
+      "Omega"
+    ],
+    "notes": "AI Tooling Disclosure: M. Drake Stapleton is the sole human author. AI-assisted tooling was used for Lean 4 tactic drafting, pure-Omega verifier engineering, and literature cross-checking; all proofs and capsules were independently machine-checked by Lean 4.36.0 and native omc compilers."
+  }
+}

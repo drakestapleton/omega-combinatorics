@@ -1,0 +1,17 @@
+# Ready-to-Email Brouwer Constant-Weight Code ($BASE=16) Submission Pack
+# Campaign: 2026-12-06 Phase 4 Multi-Distance Pure Seeded OM-2 + Lean 4.36.0 + Live 48-SM Blackwell GB10 v6
+# Author: M. Drake Stapleton (drake@aienos.com, ORCID 0009-0002-6890-7111)
+# Total: 4 strictly improved d=8 and d=10 lower bounds (+78 codewords vs. live Dec 6, 2026 Andw.html; 13,098 codewords, 28,972,806 pairs verified)
+
+1. A(28, 8, 14) >= 6398  (Brouwer 6392^Cha, +6; pairs=20464003, min_d=8, max_ov=10)
+   $BASE=16 file: a28.8.14.6398H  (sha256=ebd41b91540cc96d799e1a1846a344ff1be2e3744e9f2993c4fd0234fdc9fbd1)
+   0/1 raw file:  A_28_8_14_M6398.txt  (sha256=733edc78db352b2095d8cf9dee0d3fd8ccc165ac03de0d032d62f017fc6fdaad)
+2. A(27, 8, 12) >= 3396  (Brouwer 3393^Mea, +3; pairs=5764710, min_d=8, max_ov=8)
+   $BASE=16 file: a27.8.12.3396H  (sha256=9da69393c868671cfc7d0592204d7284df0b79a65c913646c49e6de53ea86792)
+   0/1 raw file:  A_27_8_12_M3396.txt  (sha256=46e172e83f94ce68829b98cbbdc8c55edf82ceaa0c1d1314564f9fc7bb316322)
+3. A(30, 10, 15) >= 1523  (Brouwer 1458, +65; pairs=1159003, min_d=10, max_ov=10)
+   $BASE=16 file: a30.10.15.1523H  (sha256=dbaac882a6bee480791fe7ed23c5c832ac00e673ec7a637e354c2cbb578ea1fd)
+   0/1 raw file:  A_30_10_15_M1523.txt  (sha256=e2c15711874aa2981f37185c2feb41a4f65da3e080f47a7585b098df44ea79d2)
+4. A(31, 10, 14) >= 1781  (Brouwer 1777^Mea, +4; pairs=1585090, min_d=10, max_ov=9)
+   $BASE=16 file: a31.10.14.1781H  (sha256=402717e044bd5d449ac64e3b68c33a9d7f350270483699859449d99c53b47d42)
+   0/1 raw file:  A_31_10_14_M1781.txt  (sha256=8e391a78bb7e04c9dcfd01f6d4417885968e95593c1d61de80e5cfb40b24628b)

@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\title{\textbf{Universal Butson Hadamard Algebra, Quantum Fourier Transform $\mathrm{QFT}_p \in \mathrm{BH}(p, p)$, Kronecker Product Closure, Monomial Invariance, and Divisibility Obstructions in Zero-Mathlib Lean 4.36.0}}
+\author{M. Drake Stapleton\\ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+I present a standalone, zero-Mathlib Lean 4.36.0 formalization and pure seeded Omega (\texttt{OM-2}) proof-carrying capsule (\texttt{OMSC01}) of universal Butson Hadamard matrix algebra over prime roots of unity. In \texttt{proofs/ButsonQFTUniversalAlgebraW18.lean} ($609$ lines, $32$ theorems/lemmas, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, zero custom axioms), I prove Butson's prime divisibility obstruction ($H \in \mathrm{BH}(n, p) \implies p \mid n$ for all $p, n \ge 2$), Hadamard's mod-4 obstruction ($H \in \mathrm{BH}(n, 2) \implies 4 \mid n$ for all $n \ge 3$), monomial row-and-column phase-shift invariance, universal Kronecker product closure ($A \in \mathrm{BH}(n_1, p) \land B \in \mathrm{BH}(n_2, p) \implies A \otimes B \in \mathrm{BH}(n_1 n_2, p)$), constructive \texttt{egcd}-based Quantum Fourier Transform orthogonality ($\mathrm{QFT}_p \in \mathrm{BH}(p, p)$ for every prime $p \ge 2$, with concrete certifications of $\mathrm{QFT}_3$, $\mathrm{QFT}_5$, and $\mathrm{QFT}_3 \otimes \mathrm{QFT}_3 \in \mathrm{BH}(9, 3)$), and four adversarial negative controls (two strictly zero-axiom). The companion pure \texttt{OM-2} verifier reproduces a bit-exact 672-byte capsule across Apple Silicon macOS, NVIDIA DGX Spark Grace \texttt{aarch64}, and Raspberry Pi 5 \texttt{aarch64}.
+\end{abstract}
+
+\noindent\textbf{AI Tooling Disclosure.} I am the sole human author of this manuscript and its mathematical program. I used AI-assisted tooling for Lean 4 tactic drafting, pure-Omega verifier engineering, and literature cross-checking; every theorem, negative control, and binary capsule was independently machine-checked by the Lean 4.36.0 kernel and native \texttt{omc} compilers, and no AI system is listed as a co-author.
+
+\section{Classical Attribution and Main Theorems}
+Real and complex Hadamard matrices originate with Hadamard (1893), Paley (1933), and Butson (1962), with modern catalogs surveyed by Tadej and \.Zyczkowski (2006, \url{https://arxiv.org/abs/quant-ph/0512154}) and Horadam (2007). My contribution is the standalone zero-Mathlib Lean 4.36.0 unification in \texttt{proofs/ButsonQFTUniversal\allowbreak AlgebraW18.lean} ($32$ theorems/lemmas, $4$ negative controls):
+\begin{table}[h]
+\centering
+\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{4.6cm}p{2.5cm}p{5.1cm}p{1.9cm}}
+\toprule
+Declaration & Scope & Certified Property & Axioms \\
+\midrule
+\texttt{butson\_prime\_divisibility\_\allowbreak obstruction} & $\forall p, n \ge 2$ & $H \in \mathrm{BH}(n, p) \implies p \mid n$ & Standard core \\
+\texttt{butson\_real\_hadamard\_mod4\_\allowbreak obstruction} & $\forall n \ge 3$ & $H \in \mathrm{BH}(n, 2) \implies 4 \mid n$ & Standard core \\
+\texttt{butson\_monomial\_invariance}, \texttt{butson\_kronecker\_closure} & $\forall n_1, n_2, p > 0$ & Phase-shift invariance and $A \otimes B \in \mathrm{BH}(n_1 n_2, p)$ & Constructive \\
+\texttt{butson\_qft\_dft\_orthogonality} & $\forall$ prime $p \ge 2$ & $\mathrm{QFT}_p \in \mathrm{BH}(p, p)$ via constructive \texttt{egcd} (plus $\mathrm{BH}(9,3)$) & Standard core \\
+$4$ \texttt{neg\_ctrl\_*} declarations & Broken models & $\mathrm{BH}(4,3)$, $\mathrm{BH}(6,2)$, $\mathrm{QFT}_4$, perturbed $\mathrm{QFT}_5$ & Zero / std \\
+\bottomrule
+\end{tabular}
+\caption{Zero-Mathlib Lean 4.36.0 theorems and negative controls in \texttt{ButsonQFTUniversalAlgebraW18.lean}.}
+\end{table}
+
+\section{Pure Seeded OM-2 Capsule and 3-Node Bit-Exact Parity}
+The pure seeded \texttt{OM-2} verifier \texttt{src/omsci\_butson\_hadamard\_\allowbreak qft\_universal\_algebra\_lean4.om} passes \texttt{omega-inspector scan --strict --json} with verdict \texttt{CLEAN} (\texttt{rc=0}, \texttt{max\_regs=11}, \texttt{reg\_over=0}), certifies $\mathrm{QFT}_3, \mathrm{QFT}_5, \mathrm{QFT}_7$, $\mathrm{QFT}_3 \otimes \mathrm{QFT}_3 \in \mathrm{BH}(9,3)$, and $H_4$, and rejects composite $\mathrm{QFT}_4$ and perturbed $\mathrm{QFT}_5$ (\texttt{BUTSON\_QFT\_CHECKS=192}). Native compilation across Apple Silicon macOS (\texttt{a64macos}), DGX Spark Grace (\texttt{aarch64}), and Raspberry Pi 5 (\texttt{aarch64}) emits the bit-exact 672-byte capsule \texttt{paper/butson\_hadamard\_qft\_\allowbreak universal\_algebra\_lean4.omp}. \texttt{omega-inspector verify-capsule} returns \texttt{rc=0} on the authentic capsule and \texttt{rc=61} under a 1-bit flip at byte 192. Scope: CPU-only verification (\texttt{GPU Scope: NOT\_RUN}).
+
+\end{document}

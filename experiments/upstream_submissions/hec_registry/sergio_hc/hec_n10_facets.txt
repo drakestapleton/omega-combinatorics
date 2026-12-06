@@ -1,0 +1,15 @@
+# Brand-New Genuine N=10 (11-Party, 1023D) Holographic Entropy Cone Orbits
+# Count: 4 orbits | Total inequalities: 26,611,200
+# Canonical subset ordering: itertools.combinations(range(10), k) for k=1..10 (purifier O absent)
+
+# NEW10_1 | Paper #304 | DOI: 10.5281/zenodo.24811415 | |Stab|=6 | |Orb|=6,652,800 | tier=lean4_full_rank_facet | Lean: proofs/HecN10FirstOrbits/NewHEC10Facet_1.lean
+S_BEHJ + S_ABCDE + S_ABCDI + S_ABCHI + S_ABEHI + S_ABGHI + S_ABHIJ + S_AFGHI + S_BCDEF + S_BCDEH + S_BCDEJ + S_BEFGH + S_CDEFG + S_DEFGH + S_EFGHI + S_EFGHJ >= S_J + S_BEH + S_ABCD + S_ABCI + 2 S_ABHI + S_AGHI + 2 S_BCDE + S_CDEF + S_DEFG + 2 S_EFGH + S_FGHI + S_ABEHIJ + S_BCDEHJ + S_BEFGHJ + S_ABCDEFGHI
+
+# NEW10_2 | Paper #304 | DOI: 10.5281/zenodo.24811415 | |Stab|=6 | |Orb|=6,652,800 | tier=lean4_full_rank_facet | Lean: proofs/HecN10FirstOrbits/NewHEC10Facet_2.lean
+S_ABCDI + S_ABCDJ + S_ABCIJ + S_AFGHI + S_AGHIJ + S_CDEFG + S_CDEFJ + S_DEFGJ + S_FGHIJ + S_ABCDEF + S_ABCGHI + S_DEFGHI >= S_ABCD + S_ABCI + S_ABCJ + S_AGHI + S_CDEF + S_DEFG + S_DEFJ + S_FGHI + S_GHIJ + S_ABCDIJ + S_AFGHIJ + S_CDEFGJ + S_ABCDEFGHI
+
+# NEW10_3 | Paper #304 | DOI: 10.5281/zenodo.24811415 | |Stab|=6 | |Orb|=6,652,800 | tier=lean4_full_rank_facet | Lean: proofs/HecN10FirstOrbits/NewHEC10Facet_3.lean
+S_BEHJ + S_ABCEH + S_ABEHI + S_ABHIJ + S_BCDEH + S_BCDEJ + S_BDEFH + S_BEFGH + S_BEGHI + S_EFGHJ + S_ABCDEF + S_ABCGHI + S_DEFGHI >= S_J + S_ABC + 2 S_BEH + S_DEF + S_GHI + S_ABHI + S_BCDE + S_EFGH + S_ABEHIJ + S_BCDEHJ + S_BEFGHJ + S_ABCDEFH + S_ABCEGHI + S_BDEFGHI
+
+# NEW10_4 | Paper #304 | DOI: 10.5281/zenodo.24811415 | |Stab|=6 | |Orb|=6,652,800 | tier=lean4_full_rank_facet | Lean: proofs/HecN10FirstOrbits/NewHEC10Facet_4.lean
+S_BEHJ + S_ABCDE + S_ABCDI + S_ABCHI + 2 S_ABEHI + S_ABGHI + S_ABHIJ + S_AFGHI + S_BCDEF + 2 S_BCDEH + S_BCDEJ + 2 S_BEFGH + S_CDEFG + S_DEFGH + S_EFGHI + S_EFGHJ >= S_J + 2 S_BEH + S_ABCD + S_ABCI + 2 S_ABHI + S_AGHI + 2 S_BCDE + S_CDEF + S_DEFG + 2 S_EFGH + S_FGHI + S_ABEHIJ + S_BCDEHJ + S_BEFGHJ + S_ABCDEHI + S_ABEFGHI + S_BCDEFGH

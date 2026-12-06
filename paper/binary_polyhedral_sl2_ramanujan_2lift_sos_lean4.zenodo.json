@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Unique Central Involution Cubic-Cayley Obstruction, Central 2-Lift Spectral Orthogonality, and Zero-Axiom Z[SL_2(F_p)] Quartic Ramanujan SOS Certificates for Binary Polyhedral Groups",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Zero-dependency Lean 4.36.0 formalization (0 sorry, 0 native_decide, 9 strictly zero-axiom declarations, 4 literal negative controls) and 3-node bit-exact pure seeded OM-2 OMSC01 proof capsule establishing: (1) any non-abelian finite group with a unique involution (including all binary polyhedral groups SL_2(F_3), SL_2(F_5), generalized quaternion groups, and SL_2(F_q) for odd q) admits no connected 3-regular Cayley graph; (2) central 2-lift even/odd spectral orthogonality; and (3) explicit zero-axiom integer Z[SL_2(F_p)] quartic Ramanujan SOS certificates on SL_2(F_3) (n=24) and SL_2(F_5) (n=120, 3.43x above the non-bipartite circulant ceiling 35). Sole author: M. Drake Stapleton (ORCID 0009-0002-6890-7111).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Ramanujan graphs",
+      "Binary polyhedral groups",
+      "SL_2(F_5)",
+      "Cayley graphs",
+      "Sum of squares",
+      "Lean 4",
+      "Formal verification",
+      "OMSC01"
+    ],
+    "license": "cc-by-4.0",
+    "version": "1.0.0",
+    "access_right": "open"
+  }
+}

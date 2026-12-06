@@ -1,0 +1,62 @@
+Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== HEC9WitnessGraphs.lean ===
+'HEC9WitnessGraphs.bell10_certified' depends on axioms: [propext, Quot.sound]
+'HEC9WitnessGraphs.star10_certified' depends on axioms: [propext, Quot.sound]
+'HEC9WitnessGraphs.doubleStar10_certified' depends on axioms: [propext, Quot.sound]
+'HEC9WitnessGraphs.baseRay9_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HEC9WitnessGraphs.realized9_permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HEC9WitnessGraphs.realized9_permute_pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HEC9WitnessGraphs.facetVec511_valid_all_finite_graphs_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HEC9WitnessGraphs.facetVec511_valid_all_finite_graphs_QNonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HEC9WitnessGraphs.modp_kron510_implies_linear_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_WITNESS_RC=0
+=== NewHEC9Facet_1.lean ===
+'NewHEC9Facet_1.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_1.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_1.master_new_hec9_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_1.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC9Facet_1.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC9Facet_1.neg_ctrl_3_separating_vector_passes_known_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F1_RC=0
+=== NewHEC9Facet_2.lean ===
+'NewHEC9Facet_2.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_2.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_2.master_new_hec9_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_2.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC9Facet_2.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC9Facet_2.neg_ctrl_3_separating_vector_passes_known_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F2_RC=0
+=== NewHEC9Facet_3.lean ===
+'NewHEC9Facet_3.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_3.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_3.master_new_hec9_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_3.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC9Facet_3.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC9Facet_3.neg_ctrl_3_separating_vector_passes_known_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F3_RC=0
+=== NewHEC9Facet_4.lean ===
+'NewHEC9Facet_4.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_4.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_4.master_new_hec9_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC9Facet_4.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC9Facet_4.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC9Facet_4.neg_ctrl_3_separating_vector_passes_known_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F4_RC=0

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this proof-carrying paper or verifier, please cite it as below."
+title: "Resolution of Open Legendre Pair Length l = 195 and Two-Circulant-Core Hadamard Matrix H_392 via Pure-Omega Orbit-Space Tabu Search and Zero-Choice Lean 4.36.0"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-03"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"

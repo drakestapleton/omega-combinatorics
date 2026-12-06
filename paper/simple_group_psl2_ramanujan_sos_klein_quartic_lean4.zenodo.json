@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Zero-Abelianization Non-Abelian Simple-Group Two-Sided Ramanujan Cayley Graphs on A_5 = PSL_2(F_5) and the Klein Quartic Group PSL_2(F_7) via Zero-Axiom Z[G] Sum-of-Squares Certificates in Lean 4",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Zero-dependency Lean 4.36.0 core proof (17 theorems, 8 zero-axiom theorems, 4 broken-model negative controls, 0 sorry, 0 native_decide) certifying four exact two-sided non-abelian Z[G] group-ring SOS Ramanujan Cayley graphs on A_5 = PSL_2(F_5) (n=60, d=3,4) and Klein quartic PSL_2(F_7) (n=168, cubic d=3 at 12.00x above two-sided R_circ^nb(3)=14 and 6.00x above the one-sided Mobius-ladder ceiling 28; quartic d=4 at 4.80x above R_circ^nb(4)=35), paired with a pure-integer parabolic-wave proof of the one-sided Mobius-ladder ceiling 28 and a 3-node bit-exact 672-byte OMSC01 capsule (MacBook a64macos, DGX Spark aarch64, Pi 5 aarch64).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Ramanujan graphs",
+      "PSL_2(F_7)",
+      "Klein quartic",
+      "simple groups",
+      "Cayley graphs",
+      "sum-of-squares",
+      "Lean 4",
+      "OMSC01",
+      "Omega"
+    ],
+    "notes": "Solo human author: M. Drake Stapleton. AI tooling disclosure included in manuscript. OMSC01 capsule SHA-256: 005d2aa1a5870be904ac80526082eaf3c1fb80c30b01ee4298c322917a55c328 (X0=0x11718a04ae064824, ROOT=0x744a15aa8d3f4e7a)."
+  }
+}

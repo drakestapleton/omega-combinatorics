@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "First Genuinely Non-Rational Primitive Size-10 (Degree-9) Ideal Prouhet-Tarry-Escott Solution in the Eisenstein Integers Z[omega] with Zero-Mathlib Lean 4 Proofs",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-03",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting the first genuinely non-rational primitive size-10 (degree-9) ideal Prouhet-Tarry-Escott (PTE) solution in the Eisenstein integers Z[omega], closing the open size-10 Eisenstein gap from Coppersmith, Mossinghoff, Scheinerman, and VanderKam (Math. Comp. 2023, arXiv:2304.11254). Discovered and verified in 100% Pure Seeded Omega (OM-2): disjoint symmetric sets A and B of size 10 satisfy exact equality S_k(A) = S_k(B) for all 1 <= k <= 9, S_10(A) = 8916330285868 != 5797846131628 = S_10(B), primitivity (gcd of norms = 1), and genuine 2D non-collinearity in C (max cross product 528). Certified by clean-room exact Z[omega] verification, zero-Mathlib Lean 4.36.0 (Wave1Pte10Eisenstein.lean, 45 theorems including 3 universal Z[omega] structural theorems + 4 zero-axiom neg_ctrl, 0 sorry, 0 native_decide), and 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["Prouhet-Tarry-Escott", "ideal PTE", "Eisenstein integers", "Z[omega]", "size 10", "Diophantine equations", "number theory", "Lean 4", "Omega language", "OMSC01"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: cd8a5defdde010fb5fb2666ed2ae69baa71c98b84770e418ee6e27c00bc563f8 (x0=7333f9a33e9f0bc1, root=1e4322aaebbaf064). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent Z[omega] verifier, and 3-node ARM64 runs."
+  }
+}

@@ -1,0 +1,24 @@
+# Brand-New Genuine N=9 (10-Party, 511D) Holographic Entropy Cone Orbits
+# Count: 7 orbits | Total inequalities: 16,934,400
+# Canonical subset ordering: itertools.combinations(range(9), k) for k=1..9 (purifier O absent)
+
+# NEW9_1 | Paper #288 | DOI: 10.5281/zenodo.24803637 | |Stab|=1 | |Orb|=3,628,800 | tier=lean4_full_rank_facet | Lean: proofs/HecN9FirstOrbits/NewHEC9Facet_1.lean
+S_ADEI + S_BDFI + S_CDEH + S_DEHI + S_DFGI + S_ABEFG + S_ACEHI + S_AEFGI + S_BCDHI + S_CDFHI + S_CFGHI + 2 S_ABCFGH + S_ABCFGI + S_ACEFGH >= 2 S_CH + S_AEI + S_BDI + S_DEH + S_DEI + S_DFI + S_FGI + S_ABFG + S_AEFG + S_ABCFG + S_ACDEHI + S_BCDFHI + S_CDFGHI + S_ABCEFGH + S_ABCFGHI + S_ACEFGHI
+
+# NEW9_2 | Paper #288 | DOI: 10.5281/zenodo.24803637 | |Stab|=1 | |Orb|=3,628,800 | tier=lean4_full_rank_facet | Lean: proofs/HecN9FirstOrbits/NewHEC9Facet_2.lean
+S_BCDI + 2 S_BCHI + S_ABCEH + S_ABCEI + S_ABCFH + S_ABDEG + S_ABDEI + S_ACEFH + S_ACEHI + S_ADEGI + S_BCDFG + S_BCFGH + S_BDEGI + S_ABCEFG >= 2 S_AE + S_BCH + S_BCI + S_BDG + S_BDI + S_CHI + S_ACFH + S_BCFG + S_BCFH + S_DEGI + S_ABCDEI + 2 S_ABCEHI + S_ABDEGI + S_ABCDEFG + S_ABCEFGH
+
+# NEW9_3 | Paper #288 | DOI: 10.5281/zenodo.24803637 | |Stab|=1 | |Orb|=3,628,800 | tier=lean4_full_rank_facet | Lean: proofs/HecN9FirstOrbits/NewHEC9Facet_3.lean
+S_AFGH + S_BCFG + S_BEFG + S_ABCDE + S_ABCEH + S_ABCGH + S_BFGHI + S_DEFGI + S_DFGHI + S_ABCDEI + S_ACDEHI + S_ACDGHI + S_ADEFHI + S_BCDEFI >= S_AGH + S_BCG + S_BEF + S_BFG + S_FGH + S_ABCE + S_ABCH + S_ACDE + S_DEFI + S_DFGI + S_FGHI + S_ACDHI + S_ADEHI + S_BCDEI + 2 S_ABCDEFGHI
+
+# NEW9_4 | Paper #288 | DOI: 10.5281/zenodo.24803637 | |Stab|=1 | |Orb|=3,628,800 | tier=lean4_full_rank_facet | Lean: proofs/HecN9FirstOrbits/NewHEC9Facet_4.lean
+S_ADEI + S_BCDI + 2 S_BCHI + S_ABCEH + S_ABCEI + S_ABDEG + S_ABDEI + S_ACEFH + S_ACEHI + S_BCDFG + S_BDEGI + S_ABCEFG + S_ABCFGH >= 2 S_AE + S_BCH + S_BCI + S_BDG + S_BDI + S_CHI + S_DEI + S_ACFH + S_BCFG + S_ABCDEI + 2 S_ABCEHI + S_ABDEGI + S_ABCDEFG + S_ABCEFGH
+
+# SYM9_1 | Paper #302 | DOI: 10.5281/zenodo.24808654 | |Stab|=6 | |Orb|=604,800 | tier=lean4_full_rank_facet | Lean: proofs/HecInfiniteAndSym9/SymHEC9Facet_1.lean
+S_ABCDE + S_ABCDG + S_ABCDI + S_ABCHI + S_ABGHI + S_ADEFG + S_ADGHI + S_AFGHI + S_BCDEF + S_CDEFG + S_DEFGH + S_EFGHI + 2 S_BCEFHI >= 2 S_ADG + S_ABCD + S_ABCI + S_ABHI + S_AGHI + S_BCDE + S_BCEF + S_BCHI + S_CDEF + S_DEFG + S_EFGH + S_EFHI + S_FGHI + 2 S_ABCDEFGHI
+
+# SYM9_2 | Paper #302 | DOI: 10.5281/zenodo.24808654 | |Stab|=6 | |Orb|=604,800 | tier=lean4_full_rank_facet | Lean: proofs/HecInfiniteAndSym9/SymHEC9Facet_2.lean
+S_ABCDE + S_ABCDH + S_ABCDI + S_ABCHI + S_ABDHI + S_ABGHI + S_AEFGH + S_AEGHI + S_AFGHI + S_BCDEF + S_BCDEG + S_BDEFG + S_CDEFG + S_DEFGH + S_EFGHI + 2 S_ABDEGH >= S_ABCD + S_ABCI + S_ABDH + S_ABHI + S_AEGH + S_AGHI + S_BCDE + S_BDEG + S_CDEF + S_DEFG + S_EFGH + S_FGHI + S_ABCDHI + S_AEFGHI + S_BCDEFG + S_ABCDEGH + S_ABDEFGH + S_ABDEGHI
+
+# SYM9_3 | Paper #302 | DOI: 10.5281/zenodo.24808654 | |Stab|=3 | |Orb|=1,209,600 | tier=lean4_full_rank_facet | Lean: proofs/HecInfiniteAndSym9/SymHEC9Facet_3.lean
+S_ACDG + S_ADFG + S_ADGI + S_ABCDE + S_ABCDI + S_ABCHI + S_ABGHI + S_AFGHI + S_BCDEF + S_CDEFG + S_DEFGH + S_EFGHI + S_ABEFHI + S_BCDEHI + S_BCEFGH + S_BCEFHI >= S_ADG + S_ADI + S_AFG + S_CDG + S_ABCD + S_ABCI + S_ABHI + S_AGHI + S_BCDE + S_CDEF + S_DEFG + S_EFGH + S_FGHI + S_BCEFH + S_BCEHI + S_BEFHI + 2 S_ABCDEFGHI

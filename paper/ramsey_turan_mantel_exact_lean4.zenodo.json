@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Zero-Dependency Lean 4 Core Formalization of Exact Classical Ramsey Theory (R(3,3)=6, R(3,4)=9, R(4,4)=18, R(3,3,3)<=17), the Handshaking Parity Obstruction, and Universal Mantel's Theorem",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Standalone zero-dependency, zero-LRAT Lean 4.36.0 core formalization (20 theorems, 5 broken-model negative controls, 0 sorry, 0 native_decide, standard/empty axioms) proving the universal Handshaking Lemma, exact classical Ramsey numbers R(3,3)=6, R(3,4)=9, R(4,4)=18, R(3,3,3)<=17, and universal Mantel's Theorem (4|E(G)| <= n^2 for all n in N), paired with a pure seeded OM-2 exhaustive verifier across Paley-5, C_8(1,4), Paley-17, and K_{10,10} and a 3-node bit-exact 672-byte OMSC01 capsule (MacBook a64macos, DGX Spark aarch64, Pi 5 aarch64).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Ramsey theory",
+      "Mantel theorem",
+      "Turan theorem",
+      "Paley graphs",
+      "extremal graph theory",
+      "Lean 4",
+      "OMSC01",
+      "Omega"
+    ],
+    "notes": "Solo human author: M. Drake Stapleton. AI tooling disclosure included in manuscript. OMSC01 capsule SHA-256: ed8a73fa90b1594eb3e1a9aba04af5209bbc34c9e18c9e62d0c0aa7df2919cfc (X0=0x6ddf4490082310c8, ROOT=0x8d82ca0220923da4)."
+  }
+}

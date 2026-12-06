@@ -1,0 +1,70 @@
+# Spark Lean 4.36.0 Verbatim #print axioms — proofs/HecInfiniteAndSym9/*
+Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+## ScaledContractionSoundness.lean
+'ScaledContractionSoundness.scaled_contraction_soundness_nat' depends on axioms: [propext, Quot.sound]
+'ScaledContractionSoundness.scaled_contraction_soundness_QNonneg' depends on axioms: [propext, Quot.sound]
+'ScaledContractionSoundness.universal_family_edge_contraction_soundness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ScaledContractionSoundness.neg_ctrl_1_scale_zero_breaks_soundness_nat' depends on axioms: [propext, Quot.sound]
+'ScaledContractionSoundness.neg_ctrl_2_scale_zero_breaks_soundness_QNonneg' depends on axioms: [propext, Quot.sound]
+'ScaledContractionSoundness.neg_ctrl_3_tampered_contraction_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+## InfiniteHECFamily.lean
+'InfiniteHECFamily.glueIter_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteHECFamily.infinite_hec_family_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteHECFamily.infinite_hec_family_soundness_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteHECFamily.infinite_hec_family_soundness_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteHECFamily.infinite_hec_family_all_pair_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteHECFamily.infinite_hec_family_superbalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteHECFamily.infinite_hec_family_vsep_violates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InfiniteHECFamily.infinite_hec_family_vsep_satisfies_SA_SSA_MMI' depends on axioms: [propext, Quot.sound]
+'InfiniteHECFamily.neg_ctrl_1_tampered_mmi_gadget_fails' does not depend on any axioms
+'InfiniteHECFamily.neg_ctrl_2_trivial_lift_fails_all_pair_sep' depends on axioms: [propext, Quot.sound]
+'InfiniteHECFamily.neg_ctrl_3_tampered_vsep_violates_mmi' depends on axioms: [propext, Quot.sound]
+
+## SymHEC9Facet_1.lean
+'SymHEC9Facet_1.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_1.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_1.stabGen_0_preserves_facet' depends on axioms: [propext, Quot.sound]
+'SymHEC9Facet_1.stabGen_1_preserves_facet' depends on axioms: [propext, Quot.sound]
+'SymHEC9Facet_1.master_sym_hec9_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_1.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'SymHEC9Facet_1.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SymHEC9Facet_1.neg_ctrl_3_separating_vector_passes_known_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+## SymHEC9Facet_2.lean
+'SymHEC9Facet_2.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_2.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_2.stabGen_0_preserves_facet' depends on axioms: [propext, Quot.sound]
+'SymHEC9Facet_2.stabGen_1_preserves_facet' depends on axioms: [propext, Quot.sound]
+'SymHEC9Facet_2.master_sym_hec9_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_2.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'SymHEC9Facet_2.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SymHEC9Facet_2.neg_ctrl_3_separating_vector_passes_known_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+## SymHEC9Facet_3.lean
+'SymHEC9Facet_3.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_3.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_3.stabGen_0_preserves_facet' depends on axioms: [propext, Quot.sound]
+'SymHEC9Facet_3.stabGen_1_preserves_facet' depends on axioms: [propext, Quot.sound]
+'SymHEC9Facet_3.master_sym_hec9_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymHEC9Facet_3.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'SymHEC9Facet_3.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SymHEC9Facet_3.neg_ctrl_3_separating_vector_passes_known_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+

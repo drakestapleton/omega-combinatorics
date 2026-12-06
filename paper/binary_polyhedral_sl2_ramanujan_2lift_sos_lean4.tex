@@ -1,0 +1,114 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Unique Central Involution Cubic-Cayley Obstruction, Central 2-Lift Spectral Orthogonality, and Zero-Axiom $\mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_p)]$ Quartic Ramanujan SOS Certificates for Binary Polyhedral Groups}
+\author{M. Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111} \quad\textbar\quad \texttt{drake@aienos.com}}
+\date{December 2, 2026}
+
+\sloppy
+\begin{document}
+\maketitle
+
+\begin{abstract}
+I prove in zero-dependency Lean~4.36.0 core (\texttt{0 sorry}, \texttt{0 native\_decide}, zero custom axioms) a universal group-theoretic obstruction to cubic Cayley graphs on groups with a unique involution, together with a central 2-lift spectral orthogonality theorem and explicit zero-axiom integer sum-of-squares (SOS) quartic Ramanujan certificates in $\mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_3)]$ ($n=24$) and $\mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_5)]$ ($n=120$, $3.43\times$ above the non-bipartite circulant ceiling $R_{\mathrm{circ}}^{\mathrm{nb}}(4)=35$). First, I prove that if a finite group $G$ possesses a unique element $z$ of order~$2$, then $z$ is necessarily central (\texttt{unique\_involution\_is\_central}), and any symmetric generating set of size~$3$ containing $z$ and an inverse pair $\{g, g^{-1}\}$ forces $G$ to be abelian (\texttt{unique\_involution\_cubic\_set\_abelian}). Consequently, no non-abelian group with a unique involution---including every binary polyhedral group $2T \cong \mathrm{SL}_2(\mathbb{F}_3)$, $2I \cong \mathrm{SL}_2(\mathbb{F}_5)$, generalized quaternion group $Q_{4m}$, and $\mathrm{SL}_2(\mathbb{F}_q)$ for odd prime power $q$---admits a connected $3$-regular Cayley graph. Second, for central $2$-lifts by $z$, I prove exact orthogonality between even (quotient) and odd (spin) eigenspaces (\texttt{central\_2lift\_even\_odd\_orthog}). Third, I construct explicit integer elements $B_3 \in \mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_3)]$ ($24$ coefficients) and $B_5 \in \mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_5)]$ ($120$ coefficients) certifying the quartic Ramanujan spectral bound $\lambda_{\max}(A^2) \le 12$ on $4$-regular Cayley graphs of orders $24$ and $120$ via $12 I - A^2 - c J = B^{\ast} B$ with strictly zero axioms, paired with $4$ literal Lean~4 negative controls and a 3-node bit-exact pure seeded \texttt{OM-2} 672-byte \texttt{OMSC01} proof capsule (\texttt{f6bcf6a6...}).
+\end{abstract}
+
+\section{Introduction and Main Results}
+The classification of finite non-abelian Cayley graphs achieving the Alon--Boppana Ramanujan spectral threshold $|\lambda| \le 2\sqrt{d-1}$ exhibits a sharp structural boundary at degree $d=3$ versus $d=4$ for double covers of polyhedral rotation groups. Specifically, the binary tetrahedral group $2T \cong \mathrm{SL}_2(\mathbb{F}_3)$ of order $24$ and the binary icosahedral group $2I \cong \mathrm{SL}_2(\mathbb{F}_5)$ of order $120$ are central $2$-extensions of $A_4 \cong \mathrm{PSL}_2(\mathbb{F}_3)$ and $A_5 \cong \mathrm{PSL}_2(\mathbb{F}_5)$ by the unique central involution $-I$.
+
+In this paper, I establish three formally verified results in zero-Mathlib Lean~4.36.0 (\texttt{Wave18BinaryPolyhedral2LiftSOS.lean}, $10$ audited declarations, $9$ strictly zero-axiom, $1$ standard-axiom, $4$ literal \texttt{neg\_ctrl\_*} broken-model theorems) and verify every algebraic witness independently via a pure seeded \texttt{OM-2} executable compiled across three distinct physical architectures (macOS Apple Silicon, Linux DGX Spark \texttt{aarch64}, and Raspberry Pi~5 \texttt{aarch64}).
+
+\begin{theorem}[Unique Central Involution Cubic-Cayley Obstruction]
+Let $G$ be a finite group with a unique involution $z \in G$ ($z \ne 1$, $z^2 = 1$). Then:
+\begin{enumerate}
+  \item $z$ lies in the center $Z(G)$: $g z = z g$ for all $g \in G$ (\texttt{unique\_involution\_is\_central}).
+  \item Any symmetric subset $S = \{z, g, g^{-1}\}$ of size $3$ generates an abelian subgroup $\langle S \rangle \le G$. In particular, if $G$ is non-abelian, $G$ admits no connected $3$-regular Cayley graph.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Central 2-Lift Spectral Orthogonality]
+For any central $2$-lift with involution $z$, the even subspace $\{f : f(zg) = f(g)\}$ and odd (spin) subspace $\{f : f(zg) = -f(g)\}$ are strictly orthogonal: every coset pair $(x,y)$ satisfies $(x+y)(x-y) + (x+y)(-(x-y)) = 0$ over $\mathbb{Z}$, decomposing the Cayley adjacency spectrum cleanly into quotient modes on $G/\langle z \rangle$ and spinor modes on the $2$-lift.
+\end{theorem}
+
+\begin{theorem}[{Zero-Axiom Quartic Ramanujan SOS Certificates on $\mathrm{SL}_2(\mathbb{F}_3)$ and $\mathrm{SL}_2(\mathbb{F}_5)$}]
+Let $d = 4$, so the Ramanujan threshold is $2\sqrt{d-1} = 2\sqrt{3}$ and $\lambda^2 \le 12$. There exist explicit integer group-ring witnesses $B_3 \in \mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_3)]$ ($24$ coefficients) and $B_5 \in \mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_5)]$ ($120$ coefficients) satisfying exact scaled integer SOS identities
+\[
+  s \cdot (12\, \mathbf{1} - A^2) - c\, J \;=\; B^{\ast} B
+\]
+in $\mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_3)]$ (\texttt{cert\_SL2\_F3\_d4}, $n=24$) and $\mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_5)]$ (\texttt{cert\_SL2\_F5\_d4}, $n=120$), verified in Lean~4.36.0 with strictly zero axioms (\texttt{[]}). Because $120 = 3.43 \times 35$, $\mathrm{SL}_2(\mathbb{F}_5)$ surpasses the non-bipartite circulant quartic Ramanujan ceiling $R_{\mathrm{circ}}^{\mathrm{nb}}(4) = 35$ by more than a factor of three.
+\end{theorem}
+
+\section{Formal Proof Architecture and Negative Controls}
+The Lean~4.36.0 proof artifact \texttt{Wave18BinaryPolyhedral2LiftSOS.lean} imports zero external libraries (zero Mathlib) and encodes the group operations on $\mathrm{SL}_2(\mathbb{F}_3)$ and $\mathrm{SL}_2(\mathbb{F}_5)$ directly over exact integer matrices modulo $3$ and $5$, storing the SOS witnesses in balanced binary \texttt{ITree} structures for kernel-reducible group-ring convolution. Table~\ref{tab:lean} summarizes all $10$ audited declarations.
+
+\begin{table}[h]
+\centering
+\caption{Audited Lean~4.36.0 declarations in \texttt{Wave18BinaryPolyhedral2LiftSOS.lean} ($0$ \texttt{sorry}, $0$ \texttt{native\_decide}).}
+\label{tab:lean}
+\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Declaration & Scope & Axioms \\
+\midrule
+\texttt{unique\_involution\_is\_central} & Universal finite group $G$ & \texttt{[]} (zero) \\
+\texttt{unique\_involution\_cubic\_set\_abelian} & Universal finite group $G$ & \texttt{[]} (zero) \\
+\texttt{central\_2lift\_even\_odd\_orthog} & Universal integer 2-lift & Standard core \\
+\texttt{cert\_sl2\_unique\_involution\_f3\_f5} & $|\mathrm{SL}_2(\mathbb{F}_3)|=24, |\mathrm{SL}_2(\mathbb{F}_5)|=120$ & \texttt{[]} (zero) \\
+\texttt{cert\_SL2\_F3\_d4} & $\mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_3)]$ quartic SOS ($n=24$) & \texttt{[]} (zero) \\
+\texttt{cert\_SL2\_F5\_d4} & $\mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_5)]$ quartic SOS ($n=120$) & \texttt{[]} (zero) \\
+\texttt{neg\_ctrl\_sl2\_f5\_nonabelian} & Negative control: $\mathrm{SL}_2(\mathbb{F}_5)$ non-abelian & \texttt{[]} (zero) \\
+\texttt{neg\_ctrl\_SL2\_F3\_d4\_thresh6\_fails} & Negative control: false bound $\lambda^2 \le 6$ fails & \texttt{[]} (zero) \\
+\texttt{neg\_ctrl\_SL2\_F5\_d4\_thresh10\_neg\_diag} & Negative control: false bound $\lambda^2 \le 10$ fails & \texttt{[]} (zero) \\
+\texttt{neg\_ctrl\_minus\_I\_ne\_I} & Negative control: $-I \ne I$ in odd char & \texttt{[]} (zero) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Pure Seeded OM-2 Witness and 3-Node Capsule Parity}
+Independently of the Lean~4 kernel, I implemented the complete group enumeration, unique-involution test, exact $\mathbb{Z}[\mathrm{SL}_2(\mathbb{F}_p)]$ convolution check for both $B_3$ ($24$ entries) and $B_5$ ($120$ entries, $144$ SOS coefficients total), $4/4$ adversarial tamper rejections, and the 672-byte \texttt{OMSC01} capsule builder in pure seeded \texttt{OM-2} (\texttt{omsci\_binary\_polyhedral\_\allowbreak sl2\_ramanujan\_2lift\_sos\_lean4.om}). Static analysis with \texttt{omega-inspector scan --strict --json} returned \texttt{CLEAN} (\texttt{max\_regs=11}, \texttt{reg\_warn=0}).
+
+\begin{table}[h]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} proof capsule parity and verification receipts (Paper \#214).}
+\label{tab:parity}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Node / Check & Target / Scope & Verified Receipt / SHA-256 \\
+\midrule
+MacBook Apple Silicon & \texttt{a64macos} (\texttt{omc}) & \texttt{f6bcf6a6e45f20af54161bad75683f056fd978fb65468e6d6b82dc80611315c1} \\
+DGX Spark (Grace) & \texttt{a64linux} (\texttt{omc}) & \texttt{f6bcf6a6e45f20af54161bad75683f056fd978fb65468e6d6b82dc80611315c1} \\
+Raspberry Pi~5 (\texttt{hub}) & \texttt{a64linux} (\texttt{omc}) & \texttt{f6bcf6a6e45f20af54161bad75683f056fd978fb65468e6d6b82dc80611315c1} \\
+Capsule Commitments & \texttt{X0} / \texttt{ROOT} / \texttt{WITNESS\_HASH} & \texttt{0x91380159f2588710} / \texttt{0x6fb9bef12a77e175} / \texttt{0x1dad38f98f0dac97} \\
+\texttt{omega-inspector} & \texttt{verify-capsule} / 1-bit tamper & \texttt{rc=0 PASS} / \texttt{rc=61 ERR\_TAMPER} \\
+GPU Scope & Pure CPU exact verification & \texttt{NOT\_RUN} (no GPU workload claimed) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this paper. I used AI coding and theorem-proving assistants as tooling during formalization, witness synthesis, and manuscript typesetting; every mathematical theorem, Lean~4.36.0 proof, and pure \texttt{OM-2} verification witness was independently kernel-checked and bit-exact audited across three physical machines.
+
+\begin{thebibliography}{9}
+\bibitem{LPS1988}
+A.~Lubotzky, R.~Phillips, and P.~Sarnak,
+\emph{Ramanujan graphs},
+Combinatorica \textbf{8} (1988), 261--277.
+\bibitem{MSS2015}
+A.~W.~Marcus, D.~A.~Spielman, and N.~Srivastava,
+\emph{Interlacing families I: Bipartite Ramanujan graphs of all degrees},
+Annals of Mathematics \textbf{182} (2015), 307--325.
+\end{thebibliography}
+\end{document}

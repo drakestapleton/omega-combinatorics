@@ -1,0 +1,27 @@
+{
+  "n": 32,
+  "d": 12,
+  "w": 15,
+  "M": 642,
+  "brouwer_lb": 630,
+  "brouwer_ub": 2511,
+  "brouwer_label": "630Sta-2511L",
+  "external_best": 633,
+  "delta_brouwer": 12,
+  "delta_external": 9,
+  "pairs": 205761,
+  "min_d": 12,
+  "max_ov": 9,
+  "fnv64": "784d270cbea6ee86",
+  "affine_dim": 20,
+  "code_path": "experiments/brouwer_cwc_records/codes/A_32_12_15_M642.txt",
+  "code_sha256": "9d11df96027a36f2b131b3e490062cbf5859ac25e732f07b96d3de818bb2f06f",
+  "brouwer_hex_path": "experiments/brouwer_cwc_records/brouwer_export/a32.12.15.642H",
+  "brouwer_hex_sha256": "ae217dd108c178483e5f7886b21f70c54b50cf9236f2996cfb80c6a2897a2039",
+  "pure_om2_verify": "PURE_OM2_CWC_VERIFY: PASS n=32 d=12 w=15 M=642 pairs=205761 min_d=12 max_ov=9 bad=0 nc_bad_sum=61 fnv64=0x784d270cbea6ee86",
+  "bch_summary": {
+    "coset_e_hex": "0x7c679680",
+    "base_count": 558,
+    "ext_count": 84
+  }
+}

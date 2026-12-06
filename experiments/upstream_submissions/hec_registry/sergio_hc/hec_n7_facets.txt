@@ -1,0 +1,30 @@
+# Brand-New Genuine N=7 (8-Party, 127D) Holographic Entropy Cone Orbits
+# Count: 9 orbits | Total inequalities: 292,320
+# Canonical subset ordering: itertools.combinations(range(7), k) for k=1..7 (purifier O absent)
+
+# NEW7_1 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=2 | |Orb|=20,160 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_1.lean
+S_ABD + S_ACDE + S_ACEF + S_ADEF + S_BCDE + S_BCDG + S_BCEG >= S_AD + S_BD + S_CE + S_AEF + S_BCG + S_ABCDE + S_ACDEF + S_BCDEG
+
+# NEW7_2 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=1 | |Orb|=40,320 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_2.lean
+S_BCE + S_CEF + S_CEG + S_EFG + S_ABCF + S_ABEF + S_BCDG + S_CDEG >= S_BC + S_CE + S_EF + S_EG + S_ABF + S_CDG + S_CEFG + S_ABCEF + S_BCDEG
+
+# NEW7_3 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=4 | |Orb|=10,080 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_3.lean
+S_ABC + S_ABD + S_ABE + S_ABG + S_AEG + S_BCD + S_ACEF + S_BCEF >= S_AB + S_AE + S_AG + S_BC + S_BD + S_CEF + S_ABCD + S_ABEG + S_ABCEF
+
+# NEW7_4 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=1 | |Orb|=40,320 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_4.lean
+S_ADF + 2 S_ABCE + S_ABDE + S_ABDG + S_ABEG + S_ACDE + S_ACEF + S_BCEF + S_CDEF >= S_AD + S_DF + S_ABE + S_ABG + S_ACE + S_BCE + S_CEF + S_ABCDE + S_ABCEF + S_ABDEG + S_ACDEF
+
+# NEW7_5 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=1 | |Orb|=40,320 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_5.lean
+S_ABCD + S_ABDF + S_ADEF + S_ADEG + S_AEFG + 2 S_BCDF + S_BCFG + S_BDEF + S_BDFG + S_BEFG + S_DEFG >= S_AD + S_AEG + S_BCD + S_BCF + S_BDF + S_BFG + S_DEF + S_EFG + S_ABCDF + S_ABDEF + S_ADEFG + S_BCDFG + S_BDEFG
+
+# NEW7_6 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=1 | |Orb|=40,320 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_6.lean
+S_AF + S_ABC + S_ABD + S_ACD + S_ACG + 2 S_BCD + S_BCG + S_BDF + S_CDF + S_ACEF + S_ADEF >= S_A + S_F + S_AC + S_BC + 2 S_BD + S_CD + S_CG + S_ADF + S_AEF + S_ABCD + S_ABCG + S_BCDF + S_ACDEF
+
+# NEW7_7 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=2 | |Orb|=20,160 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_7.lean
+S_ACD + S_ACE + S_ADE + 2 S_CDE + S_ABCD + S_ABCF + S_ABEF + S_ACDG + S_BCDF + S_BCDG + S_BCEF >= 2 S_A + S_CD + S_CE + S_DE + S_BCD + S_BCF + S_BEF + S_CDG + 2 S_ACDE + S_ABCDF + S_ABCDG + S_ABCEF
+
+# NEW7_8 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=1 | |Orb|=40,320 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_8.lean
+S_ABE + S_ABF + S_ACE + S_ACG + S_AEF + S_AEG + S_BEF + 2 S_ABCD + S_ABFG + S_AEFG + S_BCDE + S_BCDF >= S_E + S_AB + S_AC + S_AE + S_AG + S_BF + S_EF + S_AFG + 2 S_BCD + S_ABEF + S_ACEG + S_ABCDE + S_ABCDF + S_ABEFG
+
+# NEW7_9 | Paper #74 | DOI: 10.5281/zenodo.24734549 | |Stab|=1 | |Orb|=40,320 | tier=lean4_full_rank_facet | Lean: proofs/HecN7NineFacets/NewHEC7Facet_9.lean
+S_ABD + S_BCF + 2 S_ABCG + S_ABEF + S_ABEG + 2 S_ACEG + S_AEFG + 2 S_BCEG + 3 S_BDEF + 3 S_BEFG + S_CEFG + 2 S_DEFG >= S_AB + S_BC + S_BD + S_BF + 2 S_ACG + S_AEG + S_BEF + S_BEG + S_CEG + 2 S_DEF + 2 S_EFG + 2 S_ABCEG + S_ABDEF + S_ABEFG + 2 S_BCEFG + 2 S_BDEFG

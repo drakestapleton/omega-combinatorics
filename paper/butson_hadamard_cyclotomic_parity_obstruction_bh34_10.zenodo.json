@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Universal 2-Circulant Butson Hadamard Cyclotomic Parity Selection and Forbidden-Residue Obstruction Theorems for BH(2m, 2p) with Independent Zero-Axiom Certification of Palindromic Cross-Parity BH(34, 10)",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Zero-dependency Lean 4.36.0 core proof (18 theorems, 6 zero-axiom theorems, 4 zero-axiom negative controls, 0 sorry, 0 native_decide) of universal cyclotomic parity selection and forbidden-residue obstruction theorems for 2-circulant Butson Hadamard matrices BH(2m, 2p) over Z[zeta_{2p}] for all odd primes p >= 3 (proving m mod p not in {0,1,2,4} forbids all pure-parity 2-circulant constructions), paired with an independent zero-axiom certification of palindromic cross-parity BH(34, 10) (crediting Czifra-Matolcsi-Szollosi arXiv:2511.11230 for first construction) and a 3-node bit-exact 672-byte OMSC01 capsule (MacBook a64macos, DGX Spark aarch64, Pi 5 aarch64).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Butson Hadamard matrices",
+      "cyclotomic rings",
+      "2-circulant matrices",
+      "parity obstruction",
+      "BH(34,10)",
+      "Lean 4",
+      "OMSC01",
+      "Omega"
+    ],
+    "notes": "Solo human author: M. Drake Stapleton. AI tooling disclosure included in manuscript. OMSC01 capsule SHA-256: f1e8757436e33b6f072d4512925861b63ae8b163054a68880bb59593ba4a9717 (X0=0x5cd4951ac6fa3e0f, ROOT=0x3a1610f2684206a9)."
+  }
+}

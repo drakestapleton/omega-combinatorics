@@ -1,0 +1,93 @@
+=== Lean 4.36.0 Round-2 Verification Receipt ===
+Host: spark-b87b (aarch64)
+Date UTC: 2026-12-06T16:09:22Z
+Version: Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+File: proofs/GoldbachProofMechanismsExactLaw.lean
+SHA256: 9f3966f815c992696477865e0b6180706f292e0132666b96a4b222c1d3642306
+Command: PATH=$HOME/.elan/bin:$PATH taskset -c 0,1 nice -n 10 lean -DwarningAsError=true proofs/GoldbachProofMechanismsExactLaw.lean
+=== Compiler & Axiom Audit Output ===
+'GoldbachProofMechanismsExactLaw.isPrimeB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachProofMechanismsExactLaw.isPrimeB_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachProofMechanismsExactLaw.isPrimeB_iff_isPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachProofMechanismsExactLaw.goldbachR2_pos_iff_exists_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.prime_supported_primeInd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachProofMechanismsExactLaw.prime_supported_of_mul_primeInd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.prime_supported_sq_mollifier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.weighted_goldbach_pos_implies_prime_pair' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.weighted_goldbach_pos_implies_r2_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.weightedConv_mono' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.weighted_mollifier_circle_method_certifies_goldbach' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.vaughan_sq_decomp' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.vaughan_complex_sq_decomp' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.sumInt_vaughan_sq_decomp' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.vaughan_destructive_cross_reduces_pos_diag' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.vaughan_destructive_cross_reduces_neg_diag' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.vaughan_cross_cancellation_certifies_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.vaughan_margin_savings_certifies_r2_pos' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.vaughan_cross_cancellation_beats_diagonal_wall' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.vaughan_n1048576_q32_anchor_certifies_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.buchstab_pointwise_step' depends on axioms: [propext]
+'GoldbachProofMechanismsExactLaw.buchstab_step_exact' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.buchstab_iterated_identity' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.buchstab_iterated_identity_int' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.buchstab_monotonicity_le' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.sifted_element_isPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachProofMechanismsExactLaw.goldbach_sift_pos_implies_prime_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.harman_role_reversal_certifies_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.harman_n1048576_theta070_anchor_certifies_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.buchstab_2step_n1048576_anchor' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.pow2k_eq_int_pow' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.markov_moment2k_bound' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.moment2k_exception_count_lt' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.moment2k_zero_exceptions_certified' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.moment2k_certifies_goldbach_on_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.higher_moment_subfloor_certifies_zero_exceptions' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.w21_all_raw_l6_l8_certify_zero_exceptions' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.w21_rough100_raw_l4_certifies_zero_exceptions' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.w21_all_norm_l4_certifies_zero_exceptions' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.w21_rough100_norm_l4_certifies_zero_exceptions' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.w21_all_raw_l2_l4_bounds' depends on axioms: [propext, Quot.sound]
+'GoldbachProofMechanismsExactLaw.sm121_r58_scaleb_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachProofMechanismsExactLaw.neg_ctrl_1_non_prime_support_breaks_weighted_goldbach' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.neg_ctrl_2_partial_prime_weight_misses_r2_at_10' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_3_constructive_vaughan_cross_increases_error' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_4_vaughan_over_cancellation_overshoots' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_5_vaughan_diagonal_alone_fails_wall' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_6_negative_buchstab_discard_invalid' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_7_insufficient_sift_threshold_admits_composite' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachProofMechanismsExactLaw.neg_ctrl_8_subcritical_theta_fails_harman' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_9_l2_boundary_equality_allows_exception' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_10_l2_fails_where_l4_certifies_zero_exceptions' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_11_odd_moment_cancellation_breaks_markov' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_12_zero_floor_breaks_markov' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_13_signed_mollifier_cancels_goldbach_pairs' does not depend on any axioms
+'GoldbachProofMechanismsExactLaw.neg_ctrl_14_sm121_r14_overlaps_b_frag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Exit Code: 0 (PASS, 0 warnings, 0 sorry, 0 native_decide) ===

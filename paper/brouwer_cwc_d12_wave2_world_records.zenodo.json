@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "New Lower Bounds on Binary Constant-Weight Codes at Minimum Distance d=12: A(32,12,15)>=642, A(32,12,13)>=441, A(30,12,15)>=309, A(30,12,14)>=290, A(32,12,11)>=217, A(29,12,14)>=176, A(29,12,13)>=155, A(29,12,12)>=129, A(28,12,11)>=71, A(27,12,11)>=58 via Pure-Omega Non-Linear Hypercube Harvesting and Live 48-SM Blackwell GB10 Verification",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-06",
+    "version": "1.0.7",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111",
+        "affiliation": "AIEN"
+      }
+    ],
+    "description": "Self-contained OMSC01 formal proof and witness deposit (Version 1.0.7) establishing 10 strictly improved lower bounds on binary constant-weight codes at minimum distance d=12: A(32,12,15)>=642, A(32,12,13)>=441, A(30,12,15)>=309, A(30,12,14)>=290, A(32,12,11)>=217, A(29,12,14)>=176, A(29,12,13)>=155, A(29,12,12)>=129, A(28,12,11)>=71, A(27,12,11)>=58, beating Andries E. Brouwer's December 3, 2026 Andw.html table by +47 total codewords, the external A(32,12,15)>=633 bound, AND the live December 5/6, 2026 Andw.html update (A(32,12,15)=640^Al beaten by +2 and A(32,12,13)=439^Al beaten by +2; +33 total vs live Dec 6 table). Discovered in 100% Pure Seeded OM-2 via Aut(BCH(31,10,12))=Z_31 rtimes Z_5 non-isomorphic orbit classification, full-hypercube non-linear harvesting, and adaptive Tomita-clique LNS (zero C, zero GCC, zero Wolfram). Verified across 2488 codewords and 455437 pairs by zero-Mathlib Lean 4.36.0 (BrouwerCwcD12Wave2WorldRecords.lean, 490 theorems, 0 sorry, 0 native_decide, 5/5 broken-model negative controls refuted), standalone Python 3 brute-force checking, omega-inspector scan --strict (8/8 CLEAN), and 3-node bit-exact 672-byte OMSC01 capsule parity (Apple Silicon macOS, DGX Spark AArch64, Raspberry Pi 5). Includes raw 0/1 codeword files, Brouwer $BASE=16 hex exports, JSON records, Pure-OM-2 sources, Lean 4 proof, standalone verifier, REPRODUCE.md, and 100%-coverage SHA256SUMS.txt.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "constant-weight codes",
+      "Brouwer tables",
+      "BCH codes",
+      "coding theory",
+      "Lean 4",
+      "formal verification",
+      "Omega language",
+      "OMSC01",
+      "extremal combinatorics"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit (Version 1.0.7). Capsule SHA-256: c4af83b04247d9c9b44a709bfff3e00d2a3dd56fc76469ee0c7d41a9c9690a02 (x0=7c5d0d82aa1f6a3a, root=37ea132f11ebaaab). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone Python 3, and 3-node bit-exact OMSC01 capsule parity."
+  }
+}

@@ -1,0 +1,71 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+
+\newtheorem{theorem}{Theorem}[section]
+
+\title{Constructive Universal Golay Complementary Pair Doubling, Aperiodic Autocorrelation Parity Obstruction, and Exact Certification of All Seven Barker Sequences and Primitive Golay Seeds in Zero-Mathlib Lean~4}
+\author{M. Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111} \quad\textbar\quad \texttt{drake@aienos.com}}
+\date{December 2, 2026}
+
+\sloppy
+\begin{document}
+\maketitle
+
+\begin{abstract}
+I prove in zero-dependency Lean~4.36.0 core (\texttt{Wave25GolayBarker\allowbreak MeritFactor.lean}, $289$ lines, $11$ audited declarations, all $5$ universal theorems constructive using only \texttt{[propext, Quot.sound]} without \texttt{Classical.choice}, $4$ literal \texttt{neg\_ctrl\_*} controls, \texttt{0 sorry}, \texttt{0 native\_decide}, zero Mathlib imports) the foundational extremal autocorrelation theorems of Littlewood--Barker--Golay binary sequence theory. First, I prove the universal aperiodic autocorrelation parity obstruction (\texttt{autocorr\_parity\_obstruction}, \texttt{autocorr\_odd\_lag\_nonzero}): for every binary sequence $a \in \{-1, +1\}^n$ and every lag $k \le n$, $C_k(a) \equiv n - k \pmod{2}$; hence every lag with $n - k$ odd has $C_k(a) \ne 0$ and $C_k(a)^2 \ge 1$, enforcing the universal sidelobe energy floor $E(a) \ge \lfloor n/2 \rfloor$. Second, I prove the universal Golay complementary pair doubling theorem (\texttt{golay\_doubling\_preserves\_complementary}) for all lengths $n \in \mathbb{N}$: concatenating $(a \mathbin{+\!+} b,\, a \mathbin{+\!+} (-b))$ satisfies $C_k(a') + C_k(b') = 2(C_k(a) + C_k(b))$ for $k < n$ and vanishes identically for $n \le k < 2n$, preserving Golay complementarity for every $n \to 2n$. Third, I certify all $7$ known Barker lengths $n \in \{2, 3, 4, 5, 7, 11, 13\}$ (including Barker-$13$ saturating $E = 6$, merit factor $F(13) = 169/12$) and all $3$ primitive Golay seeds $n \in \{2, 10, 26\}$ (plus doubled $n = 52$ in pure seeded \texttt{OM-2}). Independently, a pure seeded \texttt{OM-2} verifier audits all $11$ sequences and $4/4$ flip/parity negative controls, sealing a 3-node bit-exact 672-byte \texttt{OMSC01} capsule (\texttt{5a665892...}).
+\end{abstract}
+
+\section{Constructive Universal Theorems}
+Classical aperiodic binary sequence theory~\cite{Barker1953,Golay1961,TS1961,BF2003} connects Barker codes, Golay complementary pairs, and Littlewood merit factors. In \texttt{Wave25GolayBarkerMeritFactor.lean}, I mechanize both universal theorems constructively without \texttt{Classical.choice} or Mathlib.
+
+\begin{theorem}[{Universal Autocorrelation Parity Obstruction and Energy Floor}]
+For every binary sequence $a : \mathbb{N} \to \{-1, +1\}$ of length $n$ and every lag $0 \le k \le n$, the aperiodic autocorrelation $C_k(a) = \sum_{j=0}^{n-k-1} a_j a_{j+k}$ satisfies $C_k(a) \equiv n - k \pmod{2}$ (\texttt{autocorr\_parity\_obstruction}). Whenever $n - k$ is odd, $C_k(a) \ne 0$ (\texttt{autocorr\_odd\_lag\_nonzero}), yielding the universal sidelobe energy floor $E(a) = \sum_{k=1}^{n-1} C_k(a)^2 \ge \lfloor n/2 \rfloor$, saturated by Barker-$13$ ($E = 6$, $F(13) = 169/12$).
+\end{theorem}
+
+\begin{theorem}[{Constructive Universal Golay Doubling Theorem}]
+For all $n \in \mathbb{N}$ and all sequences $a, b : \mathbb{N} \to \mathbb{Z}$, let $a' = a \mathbin{+\!+} b$ and $b' = a \mathbin{+\!+} (-b)$ of length $2n$. Then $C_k(a') + C_k(b') = 0$ for all $n \le k < 2n$ (\texttt{golay\_doubling\_large\_lag}) and $C_k(a') + C_k(b') = 2(C_k(a) + C_k(b))$ for all $1 \le k < n$ (\texttt{golay\_doubling\_small\_lag}). Hence if $(a, b)$ is a Golay complementary pair of length $n$, then $(a', b')$ is a Golay complementary pair of length $2n$ (\texttt{golay\_doubling\_preserves\_complementary}).
+\end{theorem}
+
+\section{Pure Seeded OM-2 Verification and 3-Node Capsule Parity}
+Independently of Spark Lean~4.36.0 (\texttt{RC=0}, $11$ theorems, $4$ literal \texttt{neg\_ctrl\_*}), my pure seeded \texttt{OM-2} verifier (\texttt{src/omsci\_golay\_doubling\_barker\_\allowbreak autocorrelation\_parity\_lean4.om}, \texttt{omega-inspector --strict} \texttt{CLEAN}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}) verifies all $7$ Barker sequences, all $3$ primitive Golay seeds ($n = 2, 10, 26$), doubled Golay-$52$, and $4/4$ flip/parity negative controls, emitting a 3-node bit-exact 672-byte \texttt{OMSC01} capsule.
+
+\begin{table}[h]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} proof capsule parity and verification receipts (Paper \#229).}
+\label{tab:parity}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Node / Check & Target / Scope & Verified Receipt / SHA-256 \\
+\midrule
+MacBook Apple Silicon & \texttt{a64macos} (\texttt{omc}) & \texttt{5a6658921310c28a89c62c060569d525f73f96814d0a26d99b4b5fa9eec1c96a} \\
+DGX Spark (Grace) & \texttt{a64linux} (\texttt{omc}) & \texttt{5a6658921310c28a89c62c060569d525f73f96814d0a26d99b4b5fa9eec1c96a} \\
+Raspberry Pi~5 (\texttt{hub}) & \texttt{a64linux} (\texttt{omc}) & \texttt{5a6658921310c28a89c62c060569d525f73f96814d0a26d99b4b5fa9eec1c96a} \\
+Capsule Commitments & \texttt{X0} / \texttt{ROOT} / \texttt{WITNESS\_HASH} & \texttt{0x1cf972ee7fd7515a} / \texttt{0x0d397dbd117afab1} / \texttt{0x57c714da7185e9b8} \\
+\texttt{omega-inspector} & \texttt{verify-capsule} / 1-bit tamper & \texttt{rc=0 PASS} / \texttt{rc=61 ERR\_TAMPER} \\
+GPU Scope & Pure CPU exact verification & \texttt{NOT\_RUN} (no GPU workload claimed) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this paper. I used AI coding and theorem-proving assistants as tooling during formalization and manuscript typesetting; every mathematical theorem, Lean~4.36.0 proof, and pure \texttt{OM-2} verifier was independently kernel-checked and bit-exact audited across three physical machines.
+
+\begin{thebibliography}{9}
+\bibitem{Barker1953}
+R.~H.~Barker, \emph{Group synchronizing of binary digital systems}, Communication Theory (1953), 273--287.
+\bibitem{Golay1961}
+M.~J.~E.~Golay, \emph{Complementary series}, IRE Transactions on Information Theory \textbf{7} (1961), 82--87.
+\bibitem{TS1961}
+R.~Turyn and J.~Storer, \emph{On binary sequences}, Proc.\ Amer.\ Math.\ Soc.\ \textbf{12} (1961), 394--399.
+\bibitem{BF2003}
+P.~Borwein and R.~Ferguson, \emph{A complete description of Golay pairs for lengths up to 100}, Math.\ Comp.\ \textbf{73} (2004), 967--985.
+\end{thebibliography}
+\end{document}

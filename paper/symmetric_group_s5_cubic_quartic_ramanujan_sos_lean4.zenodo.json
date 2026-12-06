@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Symmetric Group S_5 ~= PGL_2(F_5) Two-Sided Ramanujan Cayley Graphs: Universal Sign-Character Bipartiteness Obstruction and Exact Z[S_5] Cubic and Quartic Sum-of-Squares Certificates in Zero-Mathlib Lean 4",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Zero-dependency Lean 4.36.0 formalization (0 sorry, 0 native_decide, 4 standard-axiom theorems + 4 strictly zero-axiom literal negative controls) proving the universal character-eigenvector and odd-generator bipartiteness obstruction for Cayley graphs alongside exact integer Z[S_5] sum-of-squares certificates for non-bipartite two-sided Ramanujan Cayley graphs on S_5 (n=120) at both cubic degree d=3 (8.57x above circulant ceiling 14, 2.19x SOS margin) and quartic degree d=4 (3.43x above 35, 3.43x SOS margin), paired with a 3-node bit-exact pure seeded OM-2 OMSC01 proof capsule. Sole author: M. Drake Stapleton (ORCID 0009-0002-6890-7111).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Ramanujan graphs",
+      "Symmetric group S_5",
+      "Cayley graphs",
+      "Sum of squares",
+      "Lean 4",
+      "Formal verification",
+      "OMSC01"
+    ],
+    "license": "cc-by-4.0",
+    "version": "1.0.0",
+    "access_right": "open"
+  }
+}

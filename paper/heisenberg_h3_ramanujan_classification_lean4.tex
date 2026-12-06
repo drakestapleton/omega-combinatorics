@@ -1,0 +1,77 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,xurl}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{Complete Classification of $4$-Regular Ramanujan Cayley Graphs on Finite Heisenberg Groups $H_3(\mathbb{F}_p)$ via a Zero-Trigonometry Alternating-Triangle-Wave Wall and Zero-Axiom $\mathbb{Z}[H_3(\mathbb{F}_p)]$ Sum-of-Squares Certificates}
+\author{M.\ Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}\sloppy
+I establish the complete classification of canonical $4$-regular Ramanujan Cayley graphs on finite Heisenberg groups $H_3(\mathbb{F}_p)$ ($|H_3(\mathbb{F}_p)| = p^3$, generating set $S = \{X^{\pm 1}, Y^{\pm 1}\}$) in zero-dependency Lean~4.36.0 core (\path{proofs/Wave13HeisenbergRamanujanClassification.lean}, \texttt{14} theorems, \texttt{7} zero-axiom theorems, \texttt{4} negative controls, \texttt{0 sorry}, \texttt{0 native\_decide}). First, by lifting an explicit pure-integer alternating triangle wave from the abelianization quotient $H_3(\mathbb{F}_p)/Z(H_3(\mathbb{F}_p)) \cong \mathbb{Z}_p \times \mathbb{Z}_p$, I prove without floating-point arithmetic or trigonometry (\path{heisenberg_4reg_odd_ge7_wall}) that $4(2k^2 + 3k - 2)^2 - 3(2k^2 + 3k + 1)^2 = (u - 22)u + 13 > 0$ (where $u = 2k^2 + 3k \ge 27$) for every $k \ge 3$, unconditionally proving that \emph{no} canonical $4$-regular Cayley graph on $H_3(\mathbb{F}_p)$ can be Ramanujan for any prime $p \ge 7$ (nor for any odd modulus $m \ge 7$). Second, I close the entire feasible spectrum below this wall with zero-axiom non-abelian group-ring $\mathbb{Z}[H_3(\mathbb{F}_p)]$ sum-of-squares (SOS) certificates using universal pairwise SOS diagonal dominance (\path{pairwise_sos_nonneg}): $H_3(\mathbb{F}_3)$ ($n = 27$, $d = 4$, $Q = 100$, $5.63\times$ margin) and the \emph{unique maximum} $4$-regular Heisenberg Ramanujan graph $H_3(\mathbb{F}_5)$ ($n = 125$, $d = 4$, $Q = 1000$, $6.97\times$ margin, $3.57\times$ above $R_{\mathrm{circ}}^{\mathrm{nb}}(4) = 35$), together with the $6$-regular hexagonal Cayley graph on $H_3(\mathbb{F}_5)$ ($S_6 = \{X^{\pm 1}, Y^{\pm 1}, (XY)^{\pm 1}\}$, $n = 125$, $7.00\times$ margin). All $277$ exact integer SOS coefficients, the $k = 3..25$ obstruction wall, and four adversarial tamper negative controls are verified inside a standalone pure seeded \texttt{OM-2} binary emitting a 672-byte \texttt{OMSC01} capsule with bit-exact 3-node parity across Apple Silicon macOS, NVIDIA DGX Spark \texttt{aarch64}, and Raspberry Pi~5 \texttt{aarch64}.
+\end{abstract}
+
+\section{Main Classification Theorems}
+\begin{theorem}[Sharp Zero-Trigonometry Alternating-Triangle-Wave Wall for $p \ge 7$]\label{thm:wall}
+For every odd integer $m = 2k + 1 \ge 7$ ($k \ge 3$), the alternating triangle wave lifted from the abelianization quotient of $H_3(\mathbb{Z}/m\mathbb{Z})$ has zero sum (\path{altTri_antisym}) and satisfies the exact integer Rayleigh inequality
+\[
+4(2k^2 + 3k - 2)^2 - 3(2k^2 + 3k + 1)^2 = (u - 22)u + 13 > 0, \qquad u = 2k^2 + 3k \ge 27
+\]
+(\path{sumSq_closed}, \path{sumAdj_closed}, \path{altTri_norm_sq_exact}, \path{altTri_cycle_quad_exact}, \path{heisenberg_4reg_odd_ge7_wall}), forcing a nontrivial eigenvalue strictly exceeding $2\sqrt{3}$. Hence no canonical $4$-regular Cayley graph on $H_3(\mathbb{F}_p)$ is Ramanujan for any prime $p \ge 7$.
+\end{theorem}
+
+\begin{theorem}[{Zero-Axiom $\mathbb{Z}[H_3(\mathbb{F}_p)]$ SOS Certificates and Unique Maximum $n = 125$}]\label{thm:sos}
+Using the universal pairwise integer SOS lemma $|c|(a^2 + b^2) + 2cab \ge 0$ (\path{pairwise_sos_nonneg}), each of the three non-abelian Heisenberg Cayley graphs in Table~\ref{tab:heis} is strictly Ramanujan, certified by an exact symmetric integer vector $b \in \mathbb{Z}^n$ in $\mathbb{Z}[H_3(\mathbb{F}_p)]$ whose residual $R$ is strictly diagonally dominant ($R(e) > \sum_{g \neq e} |R(g)|$). In particular, $H_3(\mathbb{F}_5)$ ($n = 125$) is the unique maximum canonical $4$-regular Heisenberg Ramanujan graph.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{Zero-axiom non-abelian $\mathbb{Z}[H_3(\mathbb{F}_p)]$ SOS Ramanujan certificates (Paper \#203).}
+\label{tab:heis}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrl@{}}
+\toprule
+Group & $n = p^3$ & $d$ & Scale $Q$ & $R(e)$ & $\sum_{g \neq e} |R(g)|$ & Margin & Lean Theorem (0 Axioms) \\
+\midrule
+$H_3(\mathbb{F}_3)$ & 27 & 4 & 100 & 19,778 & 3,510 & $5.63\times$ & \path{cert_H3_F3_d4} \\
+$H_3(\mathbb{F}_5)$ & \textbf{125} & 4 & 1000 & 996,823 & 143,008 & $6.97\times$ & \path{cert_H3_F5_d4} \\
+$H_3(\mathbb{F}_5)$ hex & 125 & 6 & 1000 & 1,998,100 & 285,296 & $7.00\times$ & \path{cert_H3_F5_d6_hex} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Lean~4.36.0 Hygiene and 3-Node \texttt{OMSC01} Capsule Parity}
+The proof file \path{proofs/Wave13HeisenbergRamanujanClassification.lean} passes raw Lean~4.36.0 (\texttt{EXIT=0}, \texttt{0 sorry}, \texttt{0 native\_decide}, \texttt{14} theorems, \texttt{7} zero-axiom theorems including all three SOS certificates and all four literal \path{neg_ctrl_*} negative controls). The standalone pure seeded \texttt{OM-2} binary \path{src/omsci_heisenberg_h3_ramanujan_classification_lean4.om} (\texttt{omega-inspector scan --strict --json}: \texttt{rc=0}, \texttt{verdict=CLEAN}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}) verifies the $k = 3..25$ alternating-triangle-wave obstruction, all $277$ exact integer SOS coefficients across $H_3(\mathbb{F}_3)$ ($d=4$) and $H_3(\mathbb{F}_5)$ ($d=4, 6$), all four adversarial negative controls, and all six \texttt{OMSC01} capsule guards before emitting \path{paper/heisenberg_h3_ramanujan_classification_lean4.omp}. Table~\ref{tab:parity} records bit-exact 3-node SHA-256 parity alongside \texttt{omega-inspector verify-capsule} (\texttt{rc=0 PASS}) and single-bit tamper rejection at byte~192 (\texttt{rc=61 FAIL}).
+
+\begin{table}[htbp]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} capsule parity and verification metadata (Paper \#203).}
+\label{tab:parity}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Field & Verified Value \\
+\midrule
+Capsule File & \path{paper/heisenberg_h3_ramanujan_classification_lean4.omp} (672 B) \\
+MacBook \texttt{a64macos} SHA-256 & \path{4cf8a92a1dd6f05f5cbf235b7566d55346bb9baed8b84361ec0848a8577be609} \\
+DGX Spark \texttt{aarch64} SHA-256 & \path{4cf8a92a1dd6f05f5cbf235b7566d55346bb9baed8b84361ec0848a8577be609} \\
+Raspberry Pi~5 \texttt{aarch64} SHA-256 & \path{4cf8a92a1dd6f05f5cbf235b7566d55346bb9baed8b84361ec0848a8577be609} \\
+Goldilocks $X_0$ / Root Digest & \path{0x8b9b6b64342947ff} / \path{0xad569548bfa5a68e} \\
+Witness Hash & \path{0x701e3b6e4113db31} (\texttt{SOS\_COEFFS\_VERIFIED=277}) \\
+Lean~4.36.0 Proof & \path{proofs/Wave13HeisenbergRamanujanClassification.lean} (14 thms, 4 neg ctrls, 0 sorry) \\
+GPU Scope & \texttt{NOT\_RUN} (CPU-only exact arithmetic \& formal proof) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this manuscript and its mathematical claims. I used AI coding and theorem-proving assistants during SOS certificate search, Lean~4 formalization, pure-\texttt{OM-2} verifier authoring, and manuscript formatting. All theorems, negative controls, exact group-ring SOS identities, and 3-node \texttt{OMSC01} capsule hashes were independently verified deterministically without relying on unverified AI output.
+
+\end{document}

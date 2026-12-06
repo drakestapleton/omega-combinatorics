@@ -1,0 +1,11 @@
+===CAT0_MAT_CONTRACTION_SM121_1PFLOP===
+2026-12-02T02:59:32Z
+OMSC01_CAT0_MAT_CONTRACTION_SM121_1PFLOP_COLLIDER (48 SMs, 384 warps, L0-I-cache 64x unrolled OMMA.SF.SP.168128)
+  vfio_persist_va=0x00000010025d0000 persist_mib=256 tiles=8192 payload_bytes=524288 sms=48 warps=384 threads=12288 flops_per_iter=805306368
+  stageB_silicon_ctrl PASS pos_f32_hex=0x45800000 neg_f32_hex=0xc5800000 zero_f32_hex=0x00000000 sentinel=0x04f4f403 fault=0x00000000
+  stageC_sm121 iters=4096 runs=10 total_tflops=32.985 min_tf=895.502 med_tf=946.361 peak_tf=951.445 best_dt_us=3466 fault=0x00000000
+  stageC_sm121 iters=8192 runs=10 total_tflops=65.970 min_tf=891.533 med_tf=972.543 peak_tf=982.448 best_dt_us=6714 fault=0x00000000
+  stageC_sm121 iters=16384 runs=10 total_tflops=131.941 min_tf=885.240 med_tf=886.334 peak_tf=888.556 best_dt_us=14848 fault=0x00000000
+  scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=524288 gemm_shape=8192x64B_NVFP4_E2M1_OMMA_SF_SP_168128 peak_sm121_tflops=982.448 peak_pflops=0.982 total_tflops_executed=230.897
+OMSC01_CAT0_MAT_CONTRACTION_SM121_1PFLOP_COLLIDER: PASS
+RC=0 DMESG_BASE=2973 DMESG_AFTER=2973 XID_BEFORE=0 XID_AFTER=0 XID_DELTA=0

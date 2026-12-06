@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Exact Non-Bipartite Circulant Ramanujan Maxima (R_circ^nb(4) = 35, R_circ^nb(5) = 38), Record d=6,7 Graphs, and Zero-Float Pure-Integer Sum-of-Squares Spectral Certification",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I establish the exact unconditional maximum orders of non-bipartite (two-sided, max_{k!=0} |lambda_k| <= 2*sqrt(d-1)) circulant Ramanujan graphs for d=4 (R_circ^nb(4)=35 via non-unit CRT torus C_5 box C_7) and d=5 (R_circ^nb(5)=38), explicitly distinguishing bipartite Ramanujan circulants where -d is a trivial eigenvalue, and construct record non-bipartite graphs at d=6 (n=73) and d=7 (n=80). All four graphs are certified with zero floating-point arithmetic via O(n) pure-integer circulant square-root SOS certificates in Lean 4.36.0 (Wave5CirculantRamanujan.lean, 17 decls, 4 negative controls), a pure-OM-2 exact integer verifier, and a 3-node bit-exact 672-byte OMSC01 capsule (SHA-256 226f72b39fed17579554b10f093a0ecf817bb49cfe029485fb3ff813fc6c3dc2).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Ramanujan graphs",
+      "circulant graphs",
+      "spectral graph theory",
+      "sum-of-squares certificates",
+      "Lean 4",
+      "Omega",
+      "OMSC01"
+    ],
+    "license": "apache-2.0",
+    "version": "1.0.0",
+    "notes": "Sole human author: M. Drake Stapleton (ORCID 0009-0002-6890-7111). Automated AI tools assisted with search, SOS factorization, verifier engineering, Lean 4 formalization, and formatting; every claim is independently verified by Lean 4.36.0, pure OM-2, and omega-inspector."
+  }
+}

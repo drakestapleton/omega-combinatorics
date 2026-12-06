@@ -1,0 +1,10 @@
+# Three-Node Bit-Exact Pure-OM-2 Capsule Parity Receipt
+# Target: hec_infinite_family_and_sym9 (672-byte OMSC01 capsule, CPU-only)
+# Timestamp: 2026-12-03 CST
+
+MACBOOK_A64MACOS_SHA256=f06d2069464f7cd7dc7884e627e3b08c5a14c974c7030a036a305c47d06d7c1c
+SPARK_AARCH64_SHA256=f06d2069464f7cd7dc7884e627e3b08c5a14c974c7030a036a305c47d06d7c1c
+PI5_HUB_AARCH64_SHA256=f06d2069464f7cd7dc7884e627e3b08c5a14c974c7030a036a305c47d06d7c1c
+X86LINUX_CROSS_COMPILE=PASS (bytes=184752, /tmp/omsci_hec_inf_sym9_x86: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, no section header)
+OMEGA_INSPECTOR_VERIFY_CAPSULE={"tool":"omega-inspector","command":"verify-capsule","rc":0,"verdict":"PASS","omh08_x0":"0x9372572c3ba68a73","root_digest":"0xe99ffdb6cada6e23"}
+THREE_NODE_BIT_EXACT_PARITY=PASS

@@ -1,0 +1,1009 @@
+{
+  "url": "https://aeb.win.tue.nl/codes/Andw.html",
+  "last_modified": "Thu, 03 Dec 2026 01:01:20 GMT",
+  "fetched_utc": "2026-12-05T01:22:24Z",
+  "snapshot_file": "brouwer_Andw_20261205.html",
+  "snapshot_sha256": "6cc817057f8f6a6df2ca846e002e0a1a22e499065a928f56724dcae8ceb80eb7",
+  "entries": {
+    "14_12_7": {
+      "n": 14,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 2,
+      "brouwer_ub": 2,
+      "brouwer_label": "2",
+      "external_best": 2,
+      "external_note": ""
+    },
+    "15_12_7": {
+      "n": 15,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 2,
+      "brouwer_ub": 2,
+      "brouwer_label": "2",
+      "external_best": 2,
+      "external_note": ""
+    },
+    "16_12_7": {
+      "n": 16,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 2,
+      "brouwer_ub": 2,
+      "brouwer_label": "2",
+      "external_best": 2,
+      "external_note": ""
+    },
+    "16_12_8": {
+      "n": 16,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 2,
+      "brouwer_ub": 2,
+      "brouwer_label": "2",
+      "external_best": 2,
+      "external_note": ""
+    },
+    "17_12_7": {
+      "n": 17,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 2,
+      "brouwer_ub": 2,
+      "brouwer_label": "2",
+      "external_best": 2,
+      "external_note": ""
+    },
+    "17_12_8": {
+      "n": 17,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 2,
+      "brouwer_ub": 2,
+      "brouwer_label": "2",
+      "external_best": 2,
+      "external_note": ""
+    },
+    "18_12_7": {
+      "n": 18,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 3,
+      "brouwer_ub": 3,
+      "brouwer_label": "3",
+      "external_best": 3,
+      "external_note": ""
+    },
+    "18_12_8": {
+      "n": 18,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 3,
+      "brouwer_ub": 3,
+      "brouwer_label": "3d",
+      "external_best": 3,
+      "external_note": ""
+    },
+    "18_12_9": {
+      "n": 18,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 4,
+      "brouwer_ub": 4,
+      "brouwer_label": "4j",
+      "external_best": 4,
+      "external_note": ""
+    },
+    "19_12_7": {
+      "n": 19,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 3,
+      "brouwer_ub": 3,
+      "brouwer_label": "3",
+      "external_best": 3,
+      "external_note": ""
+    },
+    "19_12_8": {
+      "n": 19,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 3,
+      "brouwer_ub": 3,
+      "brouwer_label": "3",
+      "external_best": 3,
+      "external_note": ""
+    },
+    "19_12_9": {
+      "n": 19,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 4,
+      "brouwer_ub": 4,
+      "brouwer_label": "4",
+      "external_best": 4,
+      "external_note": ""
+    },
+    "20_12_7": {
+      "n": 20,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 3,
+      "brouwer_ub": 3,
+      "brouwer_label": "3",
+      "external_best": 3,
+      "external_note": ""
+    },
+    "20_12_8": {
+      "n": 20,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 5,
+      "brouwer_ub": 5,
+      "brouwer_label": "5d",
+      "external_best": 5,
+      "external_note": ""
+    },
+    "20_12_9": {
+      "n": 20,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 5,
+      "brouwer_ub": 5,
+      "brouwer_label": "5j",
+      "external_best": 5,
+      "external_note": ""
+    },
+    "20_12_10": {
+      "n": 20,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 6,
+      "brouwer_ub": 6,
+      "brouwer_label": "6d",
+      "external_best": 6,
+      "external_note": ""
+    },
+    "21_12_7": {
+      "n": 21,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 3,
+      "brouwer_ub": 3,
+      "brouwer_label": "3",
+      "external_best": 3,
+      "external_note": ""
+    },
+    "21_12_8": {
+      "n": 21,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 5,
+      "brouwer_ub": 5,
+      "brouwer_label": "5",
+      "external_best": 5,
+      "external_note": ""
+    },
+    "21_12_9": {
+      "n": 21,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 7,
+      "brouwer_ub": 7,
+      "brouwer_label": "7j",
+      "external_best": 7,
+      "external_note": ""
+    },
+    "21_12_10": {
+      "n": 21,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 7,
+      "brouwer_ub": 7,
+      "brouwer_label": "7j",
+      "external_best": 7,
+      "external_note": ""
+    },
+    "22_12_7": {
+      "n": 22,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 4,
+      "brouwer_ub": 4,
+      "brouwer_label": "4",
+      "external_best": 4,
+      "external_note": ""
+    },
+    "22_12_8": {
+      "n": 22,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 6,
+      "brouwer_ub": 6,
+      "brouwer_label": "6d",
+      "external_best": 6,
+      "external_note": ""
+    },
+    "22_12_9": {
+      "n": 22,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 8,
+      "brouwer_ub": 8,
+      "brouwer_label": "8c",
+      "external_best": 8,
+      "external_note": ""
+    },
+    "22_12_10": {
+      "n": 22,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 11,
+      "brouwer_ub": 11,
+      "brouwer_label": "11d",
+      "external_best": 11,
+      "external_note": ""
+    },
+    "22_12_11": {
+      "n": 22,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 12,
+      "brouwer_ub": 12,
+      "brouwer_label": "12s",
+      "external_best": 12,
+      "external_note": ""
+    },
+    "23_12_7": {
+      "n": 23,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 4,
+      "brouwer_ub": 4,
+      "brouwer_label": "4",
+      "external_best": 4,
+      "external_note": ""
+    },
+    "23_12_8": {
+      "n": 23,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 6,
+      "brouwer_ub": 6,
+      "brouwer_label": "6",
+      "external_best": 6,
+      "external_note": ""
+    },
+    "23_12_9": {
+      "n": 23,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 10,
+      "brouwer_ub": 10,
+      "brouwer_label": "10s",
+      "external_best": 10,
+      "external_note": ""
+    },
+    "23_12_10": {
+      "n": 23,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 16,
+      "brouwer_ub": 16,
+      "brouwer_label": "16",
+      "external_best": 16,
+      "external_note": ""
+    },
+    "23_12_11": {
+      "n": 23,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 23,
+      "brouwer_ub": 23,
+      "brouwer_label": "23s",
+      "external_best": 23,
+      "external_note": ""
+    },
+    "24_12_7": {
+      "n": 24,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 4,
+      "brouwer_ub": 4,
+      "brouwer_label": "4",
+      "external_best": 4,
+      "external_note": ""
+    },
+    "24_12_8": {
+      "n": 24,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 9,
+      "brouwer_ub": 9,
+      "brouwer_label": "9d",
+      "external_best": 9,
+      "external_note": ""
+    },
+    "24_12_9": {
+      "n": 24,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 16,
+      "brouwer_ub": 16,
+      "brouwer_label": "16s",
+      "external_best": 16,
+      "external_note": ""
+    },
+    "24_12_10": {
+      "n": 24,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 24,
+      "brouwer_ub": 24,
+      "brouwer_label": "24c",
+      "external_best": 24,
+      "external_note": ""
+    },
+    "24_12_11": {
+      "n": 24,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 24,
+      "brouwer_ub": 24,
+      "brouwer_label": "24s",
+      "external_best": 24,
+      "external_note": ""
+    },
+    "24_12_12": {
+      "n": 24,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 46,
+      "brouwer_ub": 46,
+      "brouwer_label": "46H",
+      "external_best": 46,
+      "external_note": ""
+    },
+    "25_12_7": {
+      "n": 25,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 5,
+      "brouwer_ub": 5,
+      "brouwer_label": "5",
+      "external_best": 5,
+      "external_note": ""
+    },
+    "25_12_8": {
+      "n": 25,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 10,
+      "brouwer_ub": 10,
+      "brouwer_label": "10c",
+      "external_best": 10,
+      "external_note": ""
+    },
+    "25_12_9": {
+      "n": 25,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 25,
+      "brouwer_ub": 25,
+      "brouwer_label": "25g",
+      "external_best": 25,
+      "external_note": ""
+    },
+    "25_12_10": {
+      "n": 25,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 28,
+      "brouwer_ub": 36,
+      "brouwer_label": "28c-36KT",
+      "external_best": 28,
+      "external_note": ""
+    },
+    "25_12_11": {
+      "n": 25,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 36,
+      "brouwer_ub": 42,
+      "brouwer_label": "36c-42",
+      "external_best": 36,
+      "external_note": ""
+    },
+    "25_12_12": {
+      "n": 25,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 50,
+      "brouwer_ub": 50,
+      "brouwer_label": "50c",
+      "external_best": 50,
+      "external_note": ""
+    },
+    "26_12_7": {
+      "n": 26,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 5,
+      "brouwer_ub": 5,
+      "brouwer_label": "5",
+      "external_best": 5,
+      "external_note": ""
+    },
+    "26_12_8": {
+      "n": 26,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 13,
+      "brouwer_ub": 13,
+      "brouwer_label": "13d",
+      "external_best": 13,
+      "external_note": ""
+    },
+    "26_12_9": {
+      "n": 26,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 26,
+      "brouwer_ub": 26,
+      "brouwer_label": "26c",
+      "external_best": 26,
+      "external_note": ""
+    },
+    "26_12_10": {
+      "n": 26,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 33,
+      "brouwer_ub": 37,
+      "brouwer_label": "33Nu-37",
+      "external_best": 33,
+      "external_note": ""
+    },
+    "26_12_11": {
+      "n": 26,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 42,
+      "brouwer_ub": 66,
+      "brouwer_label": "42Mea-66S",
+      "external_best": 42,
+      "external_note": ""
+    },
+    "26_12_12": {
+      "n": 26,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 54,
+      "brouwer_ub": 83,
+      "brouwer_label": "54Ho-83",
+      "external_best": 54,
+      "external_note": ""
+    },
+    "26_12_13": {
+      "n": 26,
+      "d": 12,
+      "w": 13,
+      "brouwer_lb": 58,
+      "brouwer_ub": 91,
+      "brouwer_label": "58Ho-91S",
+      "external_best": 58,
+      "external_note": ""
+    },
+    "27_12_7": {
+      "n": 27,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 6,
+      "brouwer_ub": 6,
+      "brouwer_label": "6",
+      "external_best": 6,
+      "external_note": ""
+    },
+    "27_12_8": {
+      "n": 27,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 15,
+      "brouwer_ub": 15,
+      "brouwer_label": "15c",
+      "external_best": 15,
+      "external_note": ""
+    },
+    "27_12_9": {
+      "n": 27,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 39,
+      "brouwer_ub": 39,
+      "brouwer_label": "39c",
+      "external_best": 39,
+      "external_note": ""
+    },
+    "27_12_10": {
+      "n": 27,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 39,
+      "brouwer_ub": 58,
+      "brouwer_label": "39c-58",
+      "external_best": 39,
+      "external_note": ""
+    },
+    "27_12_11": {
+      "n": 27,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 54,
+      "brouwer_ub": 90,
+      "brouwer_label": "54c-90",
+      "external_best": 54,
+      "external_note": ""
+    },
+    "27_12_12": {
+      "n": 27,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 82,
+      "brouwer_ub": 139,
+      "brouwer_label": "82-139KKT",
+      "external_best": 82,
+      "external_note": ""
+    },
+    "27_12_13": {
+      "n": 27,
+      "d": 12,
+      "w": 13,
+      "brouwer_lb": 87,
+      "brouwer_ub": 155,
+      "brouwer_label": "87Bo-155KKT",
+      "external_best": 87,
+      "external_note": ""
+    },
+    "28_12_7": {
+      "n": 28,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 8,
+      "brouwer_ub": 8,
+      "brouwer_label": "8",
+      "external_best": 8,
+      "external_note": ""
+    },
+    "28_12_8": {
+      "n": 28,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 19,
+      "brouwer_ub": 19,
+      "brouwer_label": "19",
+      "external_best": 19,
+      "external_note": ""
+    },
+    "28_12_9": {
+      "n": 28,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 39,
+      "brouwer_ub": 45,
+      "brouwer_label": "39-45",
+      "external_best": 39,
+      "external_note": ""
+    },
+    "28_12_10": {
+      "n": 28,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 56,
+      "brouwer_ub": 87,
+      "brouwer_label": "56g-87",
+      "external_best": 56,
+      "external_note": ""
+    },
+    "28_12_11": {
+      "n": 28,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 65,
+      "brouwer_ub": 147,
+      "brouwer_label": "65Nu-147",
+      "external_best": 65,
+      "external_note": ""
+    },
+    "28_12_12": {
+      "n": 28,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 119,
+      "brouwer_ub": 198,
+      "brouwer_label": "119g-198KKT",
+      "external_best": 119,
+      "external_note": ""
+    },
+    "28_12_13": {
+      "n": 28,
+      "d": 12,
+      "w": 13,
+      "brouwer_lb": 112,
+      "brouwer_ub": 244,
+      "brouwer_label": "112g-244KKT",
+      "external_best": 112,
+      "external_note": ""
+    },
+    "28_12_14": {
+      "n": 28,
+      "d": 12,
+      "w": 14,
+      "brouwer_lb": 172,
+      "brouwer_ub": 264,
+      "brouwer_label": "172Nu-264KKT",
+      "external_best": 172,
+      "external_note": ""
+    },
+    "29_12_7": {
+      "n": 29,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 8,
+      "brouwer_ub": 8,
+      "brouwer_label": "8",
+      "external_best": 8,
+      "external_note": ""
+    },
+    "29_12_8": {
+      "n": 29,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 22,
+      "brouwer_ub": 26,
+      "brouwer_label": "22s-26",
+      "external_best": 22,
+      "external_note": ""
+    },
+    "29_12_9": {
+      "n": 29,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 42,
+      "brouwer_ub": 59,
+      "brouwer_label": "42g-59Po",
+      "external_best": 42,
+      "external_note": ""
+    },
+    "29_12_10": {
+      "n": 29,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 70,
+      "brouwer_ub": 126,
+      "brouwer_label": "70E-126Po",
+      "external_best": 70,
+      "external_note": ""
+    },
+    "29_12_11": {
+      "n": 29,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 87,
+      "brouwer_ub": 197,
+      "brouwer_label": "87c-197L",
+      "external_best": 87,
+      "external_note": ""
+    },
+    "29_12_12": {
+      "n": 29,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 121,
+      "brouwer_ub": 298,
+      "brouwer_label": "121Hu-298L",
+      "external_best": 121,
+      "external_note": ""
+    },
+    "29_12_13": {
+      "n": 29,
+      "d": 12,
+      "w": 13,
+      "brouwer_lb": 154,
+      "brouwer_ub": 441,
+      "brouwer_label": "154Mea-441",
+      "external_best": 154,
+      "external_note": ""
+    },
+    "29_12_14": {
+      "n": 29,
+      "d": 12,
+      "w": 14,
+      "brouwer_lb": 174,
+      "brouwer_ub": 492,
+      "brouwer_label": "174E-492Po",
+      "external_best": 174,
+      "external_note": ""
+    },
+    "30_12_7": {
+      "n": 30,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 9,
+      "brouwer_ub": 9,
+      "brouwer_label": "9",
+      "external_best": 9,
+      "external_note": ""
+    },
+    "30_12_8": {
+      "n": 30,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 30,
+      "brouwer_ub": 30,
+      "brouwer_label": "30c",
+      "external_best": 30,
+      "external_note": ""
+    },
+    "30_12_9": {
+      "n": 30,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 45,
+      "brouwer_ub": 74,
+      "brouwer_label": "45Mea-74Po",
+      "external_best": 45,
+      "external_note": ""
+    },
+    "30_12_10": {
+      "n": 30,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 101,
+      "brouwer_ub": 159,
+      "brouwer_label": "101E-159L",
+      "external_best": 101,
+      "external_note": ""
+    },
+    "30_12_11": {
+      "n": 30,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 120,
+      "brouwer_ub": 268,
+      "brouwer_label": "120s-268L",
+      "external_best": 120,
+      "external_note": ""
+    },
+    "30_12_12": {
+      "n": 30,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 190,
+      "brouwer_ub": 492,
+      "brouwer_label": "190s-492Po",
+      "external_best": 190,
+      "external_note": ""
+    },
+    "30_12_13": {
+      "n": 30,
+      "d": 12,
+      "w": 13,
+      "brouwer_lb": 239,
+      "brouwer_ub": 642,
+      "brouwer_label": "239E-642Po",
+      "external_best": 239,
+      "external_note": ""
+    },
+    "30_12_14": {
+      "n": 30,
+      "d": 12,
+      "w": 14,
+      "brouwer_lb": 289,
+      "brouwer_ub": 801,
+      "brouwer_label": "289-801Po",
+      "external_best": 289,
+      "external_note": ""
+    },
+    "30_12_15": {
+      "n": 30,
+      "d": 12,
+      "w": 15,
+      "brouwer_lb": 304,
+      "brouwer_ub": 894,
+      "brouwer_label": "304Sta-894Po",
+      "external_best": 304,
+      "external_note": ""
+    },
+    "31_12_7": {
+      "n": 31,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 9,
+      "brouwer_ub": 9,
+      "brouwer_label": "9",
+      "external_best": 9,
+      "external_note": ""
+    },
+    "31_12_8": {
+      "n": 31,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 31,
+      "brouwer_ub": 31,
+      "brouwer_label": "31.c",
+      "external_best": 31,
+      "external_note": ""
+    },
+    "31_12_9": {
+      "n": 31,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 50,
+      "brouwer_ub": 94,
+      "brouwer_label": "50c-94Po",
+      "external_best": 50,
+      "external_note": ""
+    },
+    "31_12_10": {
+      "n": 31,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 109,
+      "brouwer_ub": 197,
+      "brouwer_label": "109Ha-197L",
+      "external_best": 109,
+      "external_note": ""
+    },
+    "31_12_11": {
+      "n": 31,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 186,
+      "brouwer_ub": 380,
+      "brouwer_label": "186s-380L",
+      "external_best": 186,
+      "external_note": ""
+    },
+    "31_12_12": {
+      "n": 31,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 310,
+      "brouwer_ub": 679,
+      "brouwer_label": "310s-679Po",
+      "external_best": 310,
+      "external_note": ""
+    },
+    "31_12_13": {
+      "n": 31,
+      "d": 12,
+      "w": 13,
+      "brouwer_lb": 400,
+      "brouwer_ub": 958,
+      "brouwer_label": "400CXY-958Po",
+      "external_best": 400,
+      "external_note": ""
+    },
+    "31_12_14": {
+      "n": 31,
+      "d": 12,
+      "w": 14,
+      "brouwer_lb": 510,
+      "brouwer_ub": 1238,
+      "brouwer_label": "510CXY-1238Po",
+      "external_best": 510,
+      "external_note": ""
+    },
+    "31_12_15": {
+      "n": 31,
+      "d": 12,
+      "w": 15,
+      "brouwer_lb": 572,
+      "brouwer_ub": 1435,
+      "brouwer_label": "572s-1435Po",
+      "external_best": 572,
+      "external_note": ""
+    },
+    "32_12_7": {
+      "n": 32,
+      "d": 12,
+      "w": 7,
+      "brouwer_lb": 10,
+      "brouwer_ub": 10,
+      "brouwer_label": "10",
+      "external_best": 10,
+      "external_note": ""
+    },
+    "32_12_8": {
+      "n": 32,
+      "d": 12,
+      "w": 8,
+      "brouwer_lb": 36,
+      "brouwer_ub": 36,
+      "brouwer_label": "36.c",
+      "external_best": 36,
+      "external_note": ""
+    },
+    "32_12_9": {
+      "n": 32,
+      "d": 12,
+      "w": 9,
+      "brouwer_lb": 60,
+      "brouwer_ub": 110,
+      "brouwer_label": "60c-110",
+      "external_best": 60,
+      "external_note": ""
+    },
+    "32_12_10": {
+      "n": 32,
+      "d": 12,
+      "w": 10,
+      "brouwer_lb": 123,
+      "brouwer_ub": 245,
+      "brouwer_label": "123Bo-245L",
+      "external_best": 123,
+      "external_note": ""
+    },
+    "32_12_11": {
+      "n": 32,
+      "d": 12,
+      "w": 11,
+      "brouwer_lb": 215,
+      "brouwer_ub": 573,
+      "brouwer_label": "215Cha-573Po",
+      "external_best": 215,
+      "external_note": ""
+    },
+    "32_12_12": {
+      "n": 32,
+      "d": 12,
+      "w": 12,
+      "brouwer_lb": 496,
+      "brouwer_ub": 952,
+      "brouwer_label": "496BCH-952Po",
+      "external_best": 496,
+      "external_note": ""
+    },
+    "32_12_13": {
+      "n": 32,
+      "d": 12,
+      "w": 13,
+      "brouwer_lb": 435,
+      "brouwer_ub": 1497,
+      "brouwer_label": "435Sta-1497Po",
+      "external_best": 435,
+      "external_note": ""
+    },
+    "32_12_14": {
+      "n": 32,
+      "d": 12,
+      "w": 14,
+      "brouwer_lb": 900,
+      "brouwer_ub": 2140,
+      "brouwer_label": "900CXY-2140Po",
+      "external_best": 900,
+      "external_note": ""
+    },
+    "32_12_15": {
+      "n": 32,
+      "d": 12,
+      "w": 15,
+      "brouwer_lb": 630,
+      "brouwer_ub": 2511,
+      "brouwer_label": "630Sta-2511L",
+      "external_best": 633,
+      "external_note": "OpenAI Dot Dec 2026 (not yet in Brouwer table)"
+    },
+    "32_12_16": {
+      "n": 32,
+      "d": 12,
+      "w": 16,
+      "brouwer_lb": 1144,
+      "brouwer_ub": 2652,
+      "brouwer_label": "1144-2652L",
+      "external_best": 1144,
+      "external_note": ""
+    }
+  }
+}

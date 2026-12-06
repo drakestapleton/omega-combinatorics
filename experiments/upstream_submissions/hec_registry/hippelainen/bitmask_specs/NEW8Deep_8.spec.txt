@@ -1,0 +1,50 @@
+ORBIT_ID: NEW8Deep_8
+PAPER: #110
+DOI: 10.5281/zenodo.24738422
+N: 8  PARTIES: 9 (A..H + purifier O)
+HASH: 0x807c13ebb6389d3f
+VERIFICATION_TIER: lean4_full_rank_facet
+LEAN_CERT: proofs/HecN8DeepFrontier/NewHEC8DeepFacet_8.lean
+M_LHS: 11  N_RHS_SPLIT: 14  LHS_WEIGHT: 12  MAX_COEFF: 2
+STAB_SIZE: 1  ORBIT_SIZE: 362880  HYPERCUBE_EDGES: 11264
+MAP_BIN: hippelainen/maps_bin/NEW8Deep_8_map.bin  SHA256: de0928e6a190675578ea09c092239212159926f225ee17f499d7b7f141d234a1
+
+[LHS_TERMS] idx bitmask alpha subset
+   0  0x0053  1  ABEG
+   1  0x0036  1  BCEF
+   2  0x0056  1  BCEG
+   3  0x00d2  1  BEGH
+   4  0x0074  1  CEFG
+   5  0x009b  1  ABDEH
+   6  0x00cb  1  ABDGH
+   7  0x00ad  2  ACDFH
+   8  0x00e9  1  ADFGH
+   9  0x00ec  1  CDFGH
+  10  0x003f  1  ABCDEF
+
+[RHS_TERMS_SPLIT] idx bitmask beta subset
+   0  0x00c0  1  GH
+   1  0x0013  1  ABE
+   2  0x0016  1  BCE
+   3  0x0052  1  BEG
+   4  0x0052  1  BEG
+   5  0x0034  1  CEF
+   6  0x0064  1  CFG
+   7  0x008b  1  ABDH
+   8  0x002d  1  ACDF
+   9  0x00a9  1  ADFH
+  10  0x00c9  1  ADGH
+  11  0x00ac  1  CDFH
+  12  0x00ff  1  ABCDEFGH
+  13  0x00ff  1  ABCDEFGH
+
+[PARTY_BOUNDARY_ROWS] party x_p_hex y_p_hex
+  A  0x05e1  0x003782
+  B  0x046f  0x00309e
+  C  0x0696  0x003964
+  D  0x07e0  0x003f80
+  E  0x043f  0x00303e
+  F  0x0792  0x003b60
+  G  0x035d  0x003459
+  H  0x03e8  0x003e81
+  O  0x0000  0x000000

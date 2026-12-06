@@ -1,0 +1,78 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,xurl}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{Zero-Abelianization Non-Abelian Simple-Group Two-Sided Ramanujan Cayley Graphs on $A_5 \cong \mathrm{PSL}_2(\mathbb{F}_5)$ and the Klein Quartic Group $\mathrm{PSL}_2(\mathbb{F}_7)$ via Zero-Axiom $\mathbb{Z}[G]$ Sum-of-Squares Certificates in Lean~4}
+\author{M.\ Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}\sloppy
+Passing from abelian circulants, metacyclic Frobenius groups, and nilpotent Heisenberg groups to non-abelian \emph{simple} groups completely eliminates the abelianization quotient ($G/[G,G] = \{1\}$) and all lifted abelian spectral obstructions. In this paper I establish two complementary results in zero-dependency Lean~4.36.0 core (\path{proofs/Wave14SimpleGroupRamanujanSOS.lean}, \texttt{17} theorems, \texttt{8} zero-axiom theorems, \texttt{4} negative controls, \texttt{0 sorry}, \texttt{0 native\_decide}). First, I prove via a zero-trigonometry pure-integer parabolic-wave test function (\path{cubic_circulant_nb_ge32_wall}) that every M\"obius ladder $\mathrm{Cay}(\mathbb{Z}_{4m}, \{\pm 1, 2m\})$ with $m \ge 8$ ($n \ge 32$) violates the one-sided Ramanujan bound $\lambda_2 \le 2\sqrt{2}$ (establishing the sharp one-sided M\"obius-ladder ceiling $28$, while noting that the true two-sided cubic non-bipartite circulant ceiling across both M\"obius ladders and odd prisms $\mathrm{Cay}(\mathbb{Z}_{4k+2}, \{\pm 2, 2k+1\})$ is $R_{\mathrm{circ}}^{\mathrm{nb}}(3) = 14$, attained by $\mathrm{Cay}(\mathbb{Z}_{14}, \{\pm 2, 7\})$). Second, using authentic packed $2 \times 2$ modular matrix multiplication inside the Lean~4 kernel with zero axioms, I certify four exact two-sided non-abelian $\mathbb{Z}[G]$ group-ring sum-of-squares (SOS) Ramanujan Cayley graphs on $A_5 \cong \mathrm{PSL}_2(\mathbb{F}_5)$ ($n = 60$, $d = 3$ and $d = 4$) and the Klein quartic group $\mathrm{PSL}_2(\mathbb{F}_7)$ ($n = 168$, cubic $d = 3$ at \textbf{$12.00\times$ above $R_{\mathrm{circ}}^{\mathrm{nb}}(3) = 14$} and $6.00\times$ above the one-sided M\"obius ceiling $28$; and quartic $d = 4$ at $4.80\times$ above $R_{\mathrm{circ}}^{\mathrm{nb}}(4) = 35$). All $456$ exact integer SOS coefficients, the $m = 8..30$ parabolic-wave wall, and four adversarial tamper negative controls are verified inside a standalone pure seeded \texttt{OM-2} binary emitting a 672-byte \texttt{OMSC01} capsule with bit-exact 3-node parity across Apple Silicon macOS, NVIDIA DGX Spark \texttt{aarch64}, and Raspberry Pi~5 \texttt{aarch64}.
+\end{abstract}
+
+\section{Main Theorems}
+\begin{theorem}[Parabolic-Wave One-Sided M\"obius-Ladder Ceiling $28$ vs.\ Two-Sided $R_{\mathrm{circ}}^{\mathrm{nb}}(3) = 14$]\label{thm:wall}
+For every $m \ge 8$ ($n = 4m \ge 32$), the discrete parabolic wave on the M\"obius ladder $\mathrm{Cay}(\mathbb{Z}_{4m}, \{\pm 1, 2m\})$ satisfies the exact integer Rayleigh identity
+\[
+(3m^2 - 7)^2 - 8(m^2 + 1)^2 = (m^2 - 58)m^2 + 41 > 0
+\]
+(\path{parab_norm_closed}, \path{parab_dirichlet_closed}, \path{cubic_circulant_nb_ge32_wall}), proving $\lambda_2 > 2\sqrt{2}$ for all $m \ge 8$ and yielding the exact one-sided M\"obius-ladder ceiling $28$. Across both cubic non-bipartite circulant families (M\"obius ladders and odd prisms $C_{2k+1} \mathbin{\square} K_2$), the strict two-sided ceiling is $R_{\mathrm{circ}}^{\mathrm{nb}}(3) = 14$ ($\mathrm{Cay}(\mathbb{Z}_{14}, \{\pm 2, 7\})$, $\max |\lambda| \approx 2.8019 < 2\sqrt{2}$).
+\end{theorem}
+
+\begin{theorem}[{Zero-Axiom $\mathbb{Z}[\mathrm{PSL}_2(\mathbb{F}_5)]$ and $\mathbb{Z}[\mathrm{PSL}_2(\mathbb{F}_7)]$ Two-Sided Ramanujan SOS Certificates}]\label{thm:psl2}
+Each of the four zero-abelianization non-abelian simple-group Cayley graphs in Table~\ref{tab:psl2} is strictly two-sided Ramanujan, certified in Lean~4.36.0 with zero axioms via strict diagonal dominance $R(e) > \sum_{g \neq e} |R(g)|$ of the exact group-ring SOS residual $R$.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{Zero-axiom non-abelian simple-group $\mathbb{Z}[G]$ SOS two-sided Ramanujan certificates (Paper \#207).}
+\label{tab:psl2}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrrl@{}}
+\toprule
+Simple Group & $n$ & $d$ & Scale $Q$ & $R(e)$ & $\sum_{g \neq e} |R(g)|$ & Margin & Ratio vs.\ $R_{\mathrm{circ}}^{\mathrm{nb}}(d)$ & Lean Theorem (0 Axioms) \\
+\midrule
+$A_5 \cong \mathrm{PSL}_2(\mathbb{F}_5)$ & 60 & 3 & 500 & 201,586 & 93,210 & $2.16\times$ & $4.29\times$ & \path{cert_PSL2_F5_d3} \\
+$A_5 \cong \mathrm{PSL}_2(\mathbb{F}_5)$ & 60 & 4 & 500 & 250,011 & 31,836 & $7.85\times$ & $1.71\times$ & \path{cert_PSL2_F5_d4} \\
+$\mathrm{PSL}_2(\mathbb{F}_7)$ (Klein) & \textbf{168} & 3 & 1000 & 600,410 & 155,858 & $3.85\times$ & \textbf{$12.00\times$} & \path{cert_PSL2_F7_d3} \\
+$\mathrm{PSL}_2(\mathbb{F}_7)$ (Klein) & \textbf{168} & 4 & 1000 & 798,698 & 228,134 & $3.50\times$ & $4.80\times$ & \path{cert_PSL2_F7_d4} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Lean~4.36.0 Hygiene and 3-Node \texttt{OMSC01} Capsule Parity}
+The proof file \path{proofs/Wave14SimpleGroupRamanujanSOS.lean} passes raw Lean~4.36.0 (\texttt{EXIT=0}, \texttt{0 sorry}, \texttt{0 native\_decide}, \texttt{17} theorems, \texttt{8} zero-axiom theorems including all four $\mathrm{PSL}_2$ SOS certificates and all four literal \path{neg_ctrl_*} negative controls). The standalone pure seeded \texttt{OM-2} binary \path{src/omsci_simple_group_psl2_ramanujan_sos_klein_quartic_lean4.om} (\texttt{omega-inspector scan --strict --json}: \texttt{rc=0}, \texttt{verdict=CLEAN}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}) verifies the $m = 8..30$ parabolic-wave wall, all $456$ exact integer SOS coefficients across $\mathrm{PSL}_2(\mathbb{F}_5)$ and $\mathrm{PSL}_2(\mathbb{F}_7)$, four adversarial negative controls, and all six \texttt{OMSC01} capsule guards before emitting \path{paper/simple_group_psl2_ramanujan_sos_klein_quartic_lean4.omp}. Table~\ref{tab:parity} records bit-exact 3-node SHA-256 parity alongside \texttt{omega-inspector verify-capsule} (\texttt{rc=0 PASS}) and single-bit tamper rejection at byte~192 (\texttt{rc=61 FAIL}).
+
+\begin{table}[htbp]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} capsule parity and verification metadata (Paper \#207).}
+\label{tab:parity}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Field & Verified Value \\
+\midrule
+Capsule File & \path{paper/simple_group_psl2_ramanujan_sos_klein_quartic_lean4.omp} (672 B) \\
+MacBook \texttt{a64macos} SHA-256 & \path{005d2aa1a5870be904ac80526082eaf3c1fb80c30b01ee4298c322917a55c328} \\
+DGX Spark \texttt{aarch64} SHA-256 & \path{005d2aa1a5870be904ac80526082eaf3c1fb80c30b01ee4298c322917a55c328} \\
+Raspberry Pi~5 \texttt{aarch64} SHA-256 & \path{005d2aa1a5870be904ac80526082eaf3c1fb80c30b01ee4298c322917a55c328} \\
+Goldilocks $X_0$ / Root Digest & \path{0x11718a04ae064824} / \path{0x744a15aa8d3f4e7a} \\
+Witness Hash & \path{0x313a31235bbfaff0} (\texttt{SOS\_COEFFS\_VERIFIED=456}) \\
+Lean~4.36.0 Proof & \path{proofs/Wave14SimpleGroupRamanujanSOS.lean} (17 thms, 4 neg ctrls, 0 sorry) \\
+GPU Scope & \texttt{NOT\_RUN} (CPU-only exact arithmetic \& formal proof) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this manuscript and its mathematical claims. I used AI coding and theorem-proving assistants during SOS certificate search, Lean~4 formalization, pure-\texttt{OM-2} verifier authoring, and manuscript formatting. All theorems, negative controls, exact group-ring SOS identities, and 3-node \texttt{OMSC01} capsule hashes were independently verified deterministically without relying on unverified AI output.
+
+\end{document}

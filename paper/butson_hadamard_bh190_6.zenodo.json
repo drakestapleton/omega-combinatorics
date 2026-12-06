@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "First-Ever Explicit Construction of the Open Square-Free Composite Butson Hadamard Matrix BH(190, 6) and Induced QLS(190) Over Z[zeta_6] with Zero-Axiom Lean 4 Proofs and 948.2 TFLOP/s GB10 Telemetry",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting the first-ever explicit construction of the open square-free composite Butson Hadamard matrix BH(190, 6) (n = 2 x 5 x 19, zero Kronecker decompositions, absent from Czifra-Matolcsi-Szollosi 2026 Table 1, arXiv:2511.11230) and its induced Quantum Latin Square QLS(190) as a non-symmetric 2-circulant over Z_95 invariant under the 2-generator subgroup H_0 = <39, 61> <= Z_95* (9 orbits, genuine sixth roots {0,1,3,4}), discovered in 100% Pure Seeded Omega (OM-2). Exact unitarity H H^dagger = 190 I_190 is certified by standalone zero-float Z[zeta_6] verification, zero-Mathlib zero-axiom Lean 4.36.0 (QuantumWorldRecordsW6.lean, 17 theorems, 7 neg_ctrl, 0 axioms across all 26 declarations, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 HMMA exact Gram (re_diffs=0, im_diffs=0) + OMMA.SF.SP.168128 real-payload sweep (948.220 TFLOP/s, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["Butson Hadamard matrix", "BH(190, 6)", "QLS(190)", "square-free composite", "non-symmetric 2-circulant", "Eisenstein integers", "quantum information", "Lean 4", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 72c99bfbecb82d7c13426d7f518108cdcb75f16277772425fe59045bb5902e4d (x0=48ba05da68226802, root=a3eeb9b96d1e7e7e). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

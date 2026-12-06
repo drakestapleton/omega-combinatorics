@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use the N=225 or N=226 LABS world records or LabsWorldRecordsW11.lean, please cite this preprint."
+type: software
+title: "Two High-Merit-Factor LABS World Records (N=225 F=9.0402, N=226 -160 E) in Pure Seeded Omega (OM-2)"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

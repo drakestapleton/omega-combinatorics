@@ -1,0 +1,22 @@
+=== CWC WAVE 1 STATIC OMEGA-INSPECTOR + STANDALONE VERIFIER RECEIPT ===
+experiments/brouwer_cwc_records/cwc_direct_tabu.om           {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":37,"edges":52,"max_regs":13,"reg_warn":2,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":2,"unbounded_while":0,"witt_xor_guard":0,"call_cycles":0,"zeon_retry_trap":0}
+experiments/brouwer_cwc_records/cwc_gb10_bch_extender.om     {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":87,"edges":141,"max_regs":15,"reg_warn":5,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":5,"unbounded_while":0,"witt_xor_guard":1,"call_cycles":0,"zeon_retry_trap":0}
+experiments/brouwer_cwc_records/cwc_gb10_clique_collider.om  {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":77,"edges":123,"max_regs":15,"reg_warn":5,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":4,"unbounded_while":0,"witt_xor_guard":0,"call_cycles":0,"zeon_retry_trap":0}
+experiments/brouwer_cwc_records/cwc_gb10_condense_grower.om  {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":96,"edges":156,"max_regs":15,"reg_warn":5,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":4,"unbounded_while":0,"witt_xor_guard":0,"call_cycles":0,"zeon_retry_trap":0}
+experiments/brouwer_cwc_records/cwc_gb10_hmma_search.om      {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":47,"edges":89,"max_regs":13,"reg_warn":4,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":1,"unbounded_while":0,"witt_xor_guard":0,"call_cycles":0,"zeon_retry_trap":0}
+experiments/brouwer_cwc_records/cwc_gb10_tabu_collider.om    {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":66,"edges":106,"max_regs":12,"reg_warn":1,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":3,"unbounded_while":0,"witt_xor_guard":0,"call_cycles":0,"zeon_retry_trap":0}
+experiments/brouwer_cwc_records/cwc_orbit_search.om          {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":53,"edges":100,"max_regs":13,"reg_warn":7,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":6,"unbounded_while":0,"witt_xor_guard":1,"call_cycles":0,"zeon_retry_trap":0}
+experiments/brouwer_cwc_records/cwc_orbit_tabu.om            {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":57,"edges":85,"max_regs":15,"reg_warn":2,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":2,"unbounded_while":0,"witt_xor_guard":0,"call_cycles":0,"zeon_retry_trap":0}
+experiments/brouwer_cwc_records/cwc_sm121_1pflop_collider.om {"tool":"omega-inspector","command":"scan","engine":"pnp","rc":0,"verdict":"CLEAN","functions":53,"edges":103,"max_regs":14,"reg_warn":1,"reg_over":0,"param_over6":0,"decl_after_fn":0,"nested_new":0,"long_ident":0,"eager_bounds":3,"unbounded_while":0,"witt_xor_guard":0,"call_cycles":0,"zeon_retry_trap":0}
+--- Lean 4 Forbidden-Token Grep ---
+FORBIDDEN_TOKEN_HITS=0
+--- Standalone Python Brute-Force Verifier ---
+NEG_CTRL_PASS dup_codeword: rejected (line 1: duplicate codeword 1100)
+NEG_CTRL_PASS wrong_weight: rejected (line 1: weight 3 != w=2)
+NEG_CTRL_PASS distance_violation: rejected (pair (0,1): Hamming distance 2 < d=4 (overlap=1 > 0))
+NEG_CTRL_PASS wrong_length: rejected (line 1: length 3 != n=4)
+NEGATIVE_CONTROLS_SUMMARY: PASS 4/4
+PASS A(30,12,15): M=304 > Brouwer(302) [+2] pairs=46056 min_d=12 max_ov=9 sha256=03ec336eac1574d4
+PASS A(32,12,13): M=435 > Brouwer(434) [+1] pairs=94395 min_d=12 max_ov=7 sha256=4eb79c70b4c6adaa
+PASS A(32,12,15): M=630 > Brouwer(629) [+1] pairs=198135 min_d=12 max_ov=9 sha256=c0cad12cf80dc59e
+VERIFY_ALL_RECORDS: PASS count=3

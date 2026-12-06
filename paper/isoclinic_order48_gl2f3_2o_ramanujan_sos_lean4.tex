@@ -1,0 +1,76 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+
+\newtheorem{theorem}{Theorem}[section]
+
+\title{Isoclinic Order-48 Double Covers of $S_4$ ($\mathrm{GL}_2(\mathbb{F}_3)$ vs.\ Binary Octahedral $2O \le \mathrm{SL}_2(\mathbb{F}_7)$): Determinant-Character Bipartiteness Obstruction, 13-vs-1 Involution Dichotomy, and Three Exact Non-Abelian Ramanujan SOS Certificates in Zero-Mathlib Lean~4}
+\author{M. Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111} \quad\textbar\quad \texttt{drake@aienos.com}}
+\date{December 2, 2026}
+
+\sloppy
+\begin{document}
+\maketitle
+
+\begin{abstract}
+I prove in zero-dependency Lean~4.36.0 core (\texttt{Wave24IsoclinicOrder48\allowbreak RamanujanSOS.lean}, $212$ lines, $9$ audited declarations including $5$ strictly zero-axiom theorems and $4$ zero-axiom literal \texttt{neg\_ctrl\_*} controls, \texttt{0 sorry}, \texttt{0 native\_decide}, zero Mathlib imports) a complete structural and spectral comparison between the two non-isomorphic isoclinic order-$48$ double covers of the symmetric group $S_4$: $\mathrm{GL}_2(\mathbb{F}_3)$ and the binary octahedral group $2O \le \mathrm{SL}_2(\mathbb{F}_7)$. First, I prove the universal determinant-character bipartiteness obstruction (\texttt{det\_nonres\_cayley\_bipartite}): for any matrix group $G$, if every generator in a symmetric set $S$ has quadratic non-residue determinant ($\chi(s) = -1$), then $A_S \chi = -d\chi$, obstructing non-bipartite Ramanujan expansion. Second, I exhaustively certify with strictly zero axioms (\texttt{cert\_order48\_involution\_dichotomy}) that $\mathrm{GL}_2(\mathbb{F}_3)$ contains exactly $13$ involutions whereas isoclinic $2O$ contains a unique central involution ($-I$), explaining why $\mathrm{GL}_2(\mathbb{F}_3)$ admits connected cubic Ramanujan Cayley graphs while $2O$ does not. Third, I construct three explicit exact integer group-ring sum-of-squares (SOS) certificates ($48$ coefficients each): (1) $\mathrm{GL}_2(\mathbb{F}_3)$ cubic $d=3$ ($\lambda = 1+\sqrt{3} \approx 2.7321 < 2\sqrt{2}$, $3.43\times$ above $R_{\mathrm{circ}}^{\mathrm{nb}}(3)=14$, $4.23\times$ SOS margin); (2) $\mathrm{GL}_2(\mathbb{F}_3)$ quartic $d=4$ ($\lambda \approx 3.2774 < 2\sqrt{3}$, $7.87\times$ margin); and (3) $2O$ quartic $d=4$ achieving the exact integer spectral radius $\lambda = 3.0000 < 2\sqrt{3}$ with a $26.93\times$ SOS margin. Independently, a pure seeded \texttt{OM-2} verifier audits all $144$ SOS coefficients and $4/4$ negative controls, sealing a 3-node bit-exact 672-byte \texttt{OMSC01} capsule (\texttt{477d5c14...}).
+\end{abstract}
+
+\section{Main Theorems and Exact Order-48 SOS Certificates}
+The two isoclinic stem extensions of $S_4$ of order $48$---$\mathrm{GL}_2(\mathbb{F}_3)$ and $2O \le \mathrm{SL}_2(\mathbb{F}_7)$---share identical commutator quotients and center orders yet exhibit opposite involution counts and distinct Ramanujan Cayley spectra~\cite{LPS1988}.
+
+\begin{theorem}[{Determinant-Character Obstruction and 13-vs-1 Involution Dichotomy}]
+\begin{enumerate}
+  \item (\texttt{det\_nonres\_cayley\_bipartite}) For any finite group $G$ and sign character $\chi : G \to \{\pm 1\}$, if $\chi(s) = -1$ for all $s \in S$ then $A_S \chi = -|S|\,\chi$.
+  \item (\texttt{cert\_order48\_involution\_dichotomy}, zero axioms) Direct enumeration over all $48$ elements proves that $\mathrm{GL}_2(\mathbb{F}_3)$ has exactly $13$ involutions while $2O \le \mathrm{SL}_2(\mathbb{F}_7)$ has exactly $1$ involution ($-I$).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[{Three Exact Order-48 Non-Abelian Ramanujan SOS Certificates}]
+Explicit integer group-ring witnesses $B_{\mathrm{GL},3}, B_{\mathrm{GL},4} \in \mathbb{Z}[\mathrm{GL}_2(\mathbb{F}_3)]$ and $B_{2O,4} \in \mathbb{Z}[2O]$ certify strict Gershgorin diagonal dominance for the Ramanujan threshold $\lambda^2 \le 4(d-1)$:
+\begin{itemize}
+  \item \texttt{cert\_GL2\_F3\_cubic\_d3} ($d=3, n=48$): $\mathrm{diag} = 12{,}070{,}992 > 2{,}852{,}160 = \mathrm{off}_{\ell_1}$ ($4.23\times$ margin).
+  \item \texttt{cert\_GL2\_F3\_quartic\_d4} ($d=4, n=48$): $\mathrm{diag} = 28{,}874{,}176 > 3{,}667{,}072 = \mathrm{off}_{\ell_1}$ ($7.87\times$ margin).
+  \item \texttt{cert\_2O\_quartic\_d4} ($d=4, n=48$, exact integer $\lambda = 3$): $\mathrm{diag} = 71{,}974{,}432 > 2{,}672{,}864 = \mathrm{off}_{\ell_1}$ ($26.93\times$ margin).
+\end{itemize}
+Four zero-axiom negative controls confirm non-commutativity of both groups and refute sub-Ramanujan thresholds ($6$ for cubic $\mathrm{GL}_2(\mathbb{F}_3)$ and $8$ for quartic $2O$).
+\end{theorem}
+
+\section{Pure Seeded OM-2 Audit and 3-Node Capsule Parity}
+Independently of Spark Lean~4.36.0 (\texttt{RC=0}, $9$ theorems, $5$ strictly zero-axiom), my pure seeded \texttt{OM-2} verifier (\texttt{src/omsci\_isoclinic\_order48\_gl2f3\_2o\_\allowbreak ramanujan\_sos\_lean4.om}, \texttt{omega-inspector --strict} \texttt{CLEAN}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}) verifies the 13-vs-1 involution counts, all three $48$-element convolutions ($144$ SOS coefficients), and $4/4$ negative controls, emitting a 3-node bit-exact 672-byte \texttt{OMSC01} capsule.
+
+\begin{table}[h]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} proof capsule parity and verification receipts (Paper \#226).}
+\label{tab:parity}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Node / Check & Target / Scope & Verified Receipt / SHA-256 \\
+\midrule
+MacBook Apple Silicon & \texttt{a64macos} (\texttt{omc}) & \texttt{477d5c14f66bf37fbf1cea3e9ea0f681bf3d85bc9d6f5017e1ee6cdd968bc51b} \\
+DGX Spark (Grace) & \texttt{a64linux} (\texttt{omc}) & \texttt{477d5c14f66bf37fbf1cea3e9ea0f681bf3d85bc9d6f5017e1ee6cdd968bc51b} \\
+Raspberry Pi~5 (\texttt{hub}) & \texttt{a64linux} (\texttt{omc}) & \texttt{477d5c14f66bf37fbf1cea3e9ea0f681bf3d85bc9d6f5017e1ee6cdd968bc51b} \\
+Capsule Commitments & \texttt{X0} / \texttt{ROOT} / \texttt{WITNESS\_HASH} & \texttt{0x4e0afaa076ea0237} / \texttt{0x735900c01e7f59f4} / \texttt{0x5fb2bbfea0cd3327} \\
+\texttt{omega-inspector} & \texttt{verify-capsule} / 1-bit tamper & \texttt{rc=0 PASS} / \texttt{rc=61 ERR\_TAMPER} \\
+GPU Scope & Pure CPU exact verification & \texttt{NOT\_RUN} (no GPU workload claimed) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this paper. I used AI coding and theorem-proving assistants as tooling during witness search, formalization, and manuscript typesetting; every mathematical theorem, Lean~4.36.0 proof, and pure \texttt{OM-2} verifier was independently kernel-checked and bit-exact audited across three physical machines.
+
+\begin{thebibliography}{9}
+\bibitem{LPS1988}
+A.~Lubotzky, R.~Phillips, and P.~Sarnak,
+\emph{Ramanujan graphs},
+Combinatorica \textbf{8} (1988), 261--277.
+\end{thebibliography}
+\end{document}

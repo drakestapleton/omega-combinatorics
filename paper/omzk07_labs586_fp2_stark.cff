@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use OMZK07 or OmzkLabs586StarkLaw.lean, please cite this preprint."
+type: software
+title: "OMZK07: Cross-Frontier 128-Bit Goldilocks F_{p^2} FRI ZK-STARK for LABS N = 586"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

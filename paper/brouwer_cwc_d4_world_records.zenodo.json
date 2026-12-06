@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "title": "Seventeen New Lower Bounds on Binary Constant-Weight Codes at Minimum Distance d=4 via Pure-Omega Johnson-Graph Partitioning and Zero-Mathlib Lean 4.36.0 Formal Proofs",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-06",
+    "version": "1.0.0",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111",
+        "affiliation": "AIEN"
+      }
+    ],
+    "description": "Self-contained OMSC01 formal proof and witness deposit (Version 1.0.0) establishing 17 strictly improved lower bounds on binary constant-weight codes at minimum distance d=4 across 25<=n<=28 and 7<=w<=13 (7,149,269 total codewords, +1,823 cumulative improvement over live December 6, 2026 Brouwer Andw.html effective lower bounds), constructed via Brouwer-Etzion partitioning and 11 new Pure Seeded OM-2 Johnson-graph .pk partitions (zero C, zero GCC, zero CUDA, zero Wolfram; CPU_PURE_OM2_VERIFIED). Every single component partition (40 .pk files + 8 builtins), complement theorem, and Brouwer-Etzion product cardinality is formally proved in zero-Mathlib Lean 4.36.0 (BrouwerCwcD4WorldRecords.lean, 167 theorems across 14 modules, 0 sorry, 0 native_decide, standard core axioms only, 6/6 broken-model negative controls refuted) and re-verified by a Pure Seeded OM-2 shadow-owner witness sealing a 3-node bit-exact 672-byte OMSC01 capsule (SHA-256 f2d4f9a2ba3711936ed51b26aaeab8f2ff0ce92d70096cb066cc97245c087895, x0=0x64b98cac68f9a33d, root=0x186108088fcb832e).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "constant-weight codes",
+      "Brouwer tables",
+      "Johnson graph partitions",
+      "Brouwer-Etzion construction",
+      "coding theory",
+      "Lean 4",
+      "formal verification",
+      "Omega language",
+      "OMSC01",
+      "extremal combinatorics"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit (Version 1.0.0). Capsule SHA-256: f2d4f9a2ba3711936ed51b26aaeab8f2ff0ce92d70096cb066cc97245c087895 (x0=64b98cac68f9a33d, root=186108088fcb832e). Zero Wolfram; CPU_PURE_OM2_VERIFIED; verified via Lean 4.36.0, omega-inspector, and 3-node bit-exact OMSC01 capsule parity."
+  }
+}

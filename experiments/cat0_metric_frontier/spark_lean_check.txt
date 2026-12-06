@@ -1,0 +1,21 @@
+Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'VpVnpCat0ContractionLaw.bruhat_tits_unimodular_block' depends on axioms: [propext, Quot.sound]
+'VpVnpCat0ContractionLaw.bruhat_tits_cartan_norm_sq' depends on axioms: [propext, Quot.sound]
+'VpVnpCat0ContractionLaw.snowflake_berg_nikolaev_universal' depends on axioms: [propext, Quot.sound]
+'VpVnpCat0ContractionLaw.mat2_clique_structure_exact' depends on axioms: [propext]
+'VpVnpCat0ContractionLaw.mat3_rank_counts_and_chi2_witness' depends on axioms: [propext]
+'VpVnpCat0ContractionLaw.mat3_neg_type_violation_cert' does not depend on any axioms
+'VpVnpCat0ContractionLaw.universal_hilbert_ceiling_lt_2' depends on axioms: [propext, Quot.sound]
+'VpVnpCat0ContractionLaw.gl_mu_higher_mode_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VpVnpCat0ContractionLaw.cat_neg_kappa_series_strictly_positive' depends on axioms: [propext, Quot.sound]
+'VpVnpCat0ContractionLaw.mat2_star_tree_p_plus_n_sos_all_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VpVnpCat0ContractionLaw.mat3_star_tree_p_plus_n_eigs' does not depend on any axioms
+'VpVnpCat0ContractionLaw.two_hub_rtree_mat2_exact_124_over_77' depends on axioms: [propext]
+'VpVnpCat0ContractionLaw.neg_ctrl_bt_rank_metric_escapes_contracting' does not depend on any axioms
+'VpVnpCat0ContractionLaw.neg_ctrl_rank_metric_mat2_is_neg_type' does not depend on any axioms
+'VpVnpCat0ContractionLaw.neg_ctrl_rank_metric_mat3_fails_neg_type' does not depend on any axioms
+'VpVnpCat0ContractionLaw.neg_ctrl_two_hub_tree_escapes_hilbert_3_2' does not depend on any axioms
+'VpVnpCat0ContractionLaw.neg_ctrl_flat_square_fails_zero_hyperbolic' does not depend on any axioms
+'VpVnpCat0ContractionLaw.neg_ctrl_cat_neg_kappa_refutes_flat_square' does not depend on any axioms
+'VpVnpCat0ContractionLaw.neg_ctrl_star_tree_cannot_exceed_3_2_mat2' does not depend on any axioms
+'VpVnpCat0ContractionLaw.neg_ctrl_wrong_bt_sign_fails_diagonalization' does not depend on any axioms

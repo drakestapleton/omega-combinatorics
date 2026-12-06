@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Nine Brand-New Genuine 8-Party (N=7) Holographic Entropy Cone Facet Orbits (292,320 New Facet Inequalities): Pure-Omega Discovery and Zero-Gap Standalone Lean 4.36.0 Formalization",
+    "version": "1.0.0",
+    "publication_date": "2026-12-01",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Holographic Entropy Cone", "Ryu-Takayanagi", "Quantum Information", "Polyhedral Geometry", "Lean 4", "Pure Omega", "OM-2", "OMSC01"],
+    "description": "<p>I discover and formally certify nine pairwise-S_8-distinct, genuine 8-party (N=7, 127D) non-lift facet orbits of the Holographic Entropy Cone (6 completely asymmetric |Stab|=1, 2 involution-symmetric |Stab|=2, 1 order-4 symmetric |Stab|=4), totaling 292,320 brand-new individual facet inequalities strictly beyond all checked published tables, preprints, and repositories as of December 1, 2026 (disjoint from C_7, I_{3,5}, I_{RP^2}, all 23 N=7 entries in ahippelainen/unscaled-contraction-public including F_7 from hexagon:2611.00252v1/2611.00946v1, and all N&lt;=6 lifts). Discovered and contraction-proved in 100% pure seeded OM-2 (zero C/gcc/CUDA), kernel-proved in official standalone Lean 4.36.0 (zero Mathlib, 11/11 files, 2,978,660 B, 4,767 public theorem declarations, 0 private, 0 lemma, 36 headline theorems, 27/27 broken-model negative controls, 0 sorry, 0 native_decide, standard core axioms only, 0 warnings), live-verified across all 87,744 hypercube edges and 40,320 S_8 permutations by a 97,467 B pure-OM-2 verifier (98,660 B Linux AArch64 ELF), and sealed in a 3-node bit-exact 672-byte OMSC01 capsule (x0=0x6b52928a6d161245, root=0xf957e43c527d5e40).</p>"
+  }
+}

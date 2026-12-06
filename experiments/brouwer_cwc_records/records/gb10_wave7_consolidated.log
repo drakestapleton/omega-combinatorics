@@ -1,0 +1,28 @@
+=== LIVE 48-SM BLACKWELL GB10 GRAM-MATRIX VERIFICATION RECEIPT (PHASE 3 WAVE 7 v1.0.7 — ALL 10 WORLD RECORDS) ===
+hardware=NVIDIA_Blackwell_GB10_SM121_48SM_384warps_vfio_v5_PID135635_137194_135408 nvidia_mods=0 xid_delta=0
+# Live 48-SM Blackwell GB10 Gram-Matrix Verification Receipt — Phase 3 Flagship WR A(32,12,15)>=642 & WR A(32,12,13)>=441 (Board #200)
+GB10_GRAM_VERIFY_PASS n=32 d=12 w=13 M=441 min_d=12 max_ov=7 max_ov_limit=7 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=175 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=802816 gemm_shape=448x448x32
+BURST_RECEIPT lane=phase3-gb10-gram-641-441 rc=0 pre_tv=0 post_tv=0 PID_PRE=135408 PID_POST=135408 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1507 DMESG_AFTER=1507
+GB10_GRAM_VERIFY_PASS n=32 d=12 w=15 M=642 min_d=12 max_ov=9 max_ov_limit=9 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=5919 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=1806336 gemm_shape=672x672x32
+GB10_GRAM_VERIFY_PASS n=32 d=12 w=15 M=642 min_d=12 max_ov=9 max_ov_limit=9 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=7794 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=1806336 gemm_shape=672x672x32
+BURST_RECEIPT lane=phase3-gb10-gram-642 rc=0 pre_tv=0 post_tv=0 PID_PRE=135408 PID_POST=135408 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1507 DMESG_AFTER=1507
+GB10_GRAM_VERIFY_PASS n=29 d=12 w=12 M=129 min_d=12 max_ov=6 max_ov_limit=6 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=1147 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=102400 gemm_shape=160x160x32
+GB10_GRAM_VERIFY_PASS n=30 d=12 w=15 M=309 min_d=12 max_ov=9 max_ov_limit=9 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=345 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=409600 gemm_shape=320x320x32
+BURST_RECEIPT lane=cwc-gb10-gram-and-smash-w17 rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1529 DMESG_AFTER=1529
+GB10_GRAM_VERIFY_PASS n=29 d=12 w=13 M=155 min_d=12 max_ov=7 max_ov_limit=7 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=1253 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=102400 gemm_shape=160x160x32
+BURST_RECEIPT lane=cwc-gb10-gram-verify-wr7 rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1536 DMESG_AFTER=1536
+GB10_GRAM_VERIFY_PASS n=28 d=12 w=11 M=71 min_d=12 max_ov=5 max_ov_limit=5 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=289 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=36864 gemm_shape=96x96x32
+GB10_GRAM_VERIFY_PASS n=27 d=12 w=11 M=58 min_d=12 max_ov=5 max_ov_limit=5 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=59 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+BURST_RECEIPT lane=cwc-gb10-gram-w4-and-pbridge rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1531 DMESG_AFTER=1532
+# Live 48-SM Blackwell GB10 Gram-Matrix Verification Receipt — WR #8 A(29,12,14)>=176 (Board #139)
+GB10_GRAM_VERIFY_PASS n=29 d=12 w=14 M=176 min_d=12 max_ov=8 max_ov_limit=8 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=6737 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=147456 gemm_shape=192x192x32
+BURST_RECEIPT lane=cwc-gb10-gram-verify-wr8-29-14-176 rc=0 pre_tv=0 post_tv=0 PID_PRE=137194 PID_POST=137194 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1520 DMESG_AFTER=1520
+SHA256=81c4982a0460ac799f359d4b93dab3ce6e1bd09def88809222db9b93ee7eb1f5
+# Live 48-SM Blackwell GB10 Gram-Matrix Verification Receipt — WR #9 Upgrade A(32,12,11)>=217 (Board #154)
+GB10_GRAM_VERIFY_PASS n=32 d=12 w=11 M=217 min_d=12 max_ov=5 max_ov_limit=5 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=488 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=200704 gemm_shape=224x224x32
+BURST_RECEIPT lane=cwc-gb10-gram-verify-wr9-32-11-217 rc=0 pre_tv=0 post_tv=0 PID_PRE=137194 PID_POST=137194 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1523 DMESG_AFTER=1523
+SHA256=39105f3d4db218f75a556c6ecaf1ad9623aac5e5ad05801aac5dd805017e717b
+# Live 48-SM Blackwell GB10 Gram-Matrix Verification Receipt — WR #10 A(30,12,14)>=290 (Board #181)
+GB10_GRAM_VERIFY_PASS n=30 d=12 w=14 M=290 min_d=12 max_ov=8 max_ov_limit=8 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=13269 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=409600 gemm_shape=320x320x32
+BURST_RECEIPT lane=phase2-gb10-burst24-wr290-verify-and-push rc=0 pre_tv=0 post_tv=0 PID_PRE=137194 PID_POST=137194 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1609 DMESG_AFTER=1609
+SHA256=a18193393183ae8d35c786cb517b83cba76319a83fd12fbe2cee81dd8cd5da71

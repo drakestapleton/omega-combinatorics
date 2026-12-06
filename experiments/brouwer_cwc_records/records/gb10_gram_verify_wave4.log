@@ -1,0 +1,65 @@
+=== LIVE 48-SM GB10 GRAM-VERIFY WR #5 (M71) & WR #6 (M58) ===
+GB10_GRAM_VERIFY_PASS n=28 d=12 w=11 M=71 min_d=12 max_ov=5 max_ov_limit=5 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=289 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=36864 gemm_shape=96x96x32
+GB10_GRAM_VERIFY_PASS n=27 d=12 w=11 M=58 min_d=12 max_ov=5 max_ov_limit=5 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=59 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32
+=== [1] PBRIDGE-CRATER A(28,12,11) M71 -> 74+ WR! ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=28 d=12 w=11 affine_dim=20 pool=205962 ext=39718 M=71
+GB10_GIANT_STAT rd=25 best_M=71 jumps=0 plateau=14 free_n=2048 ms=6771
+GB10_GIANT_STAT rd=50 best_M=71 jumps=0 plateau=30 free_n=673 ms=12794
+GB10_GIANT_STAT rd=75 best_M=71 jumps=0 plateau=48 free_n=507 ms=17902
+GB10_GIANT_STAT rd=100 best_M=71 jumps=0 plateau=65 free_n=410 ms=22387
+GB10_GIANT_FINAL n=28 d=12 w=11 best_M=71 jumps=0 plateau=76 gpu_launches=117 gpu_us=200413 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=1327104 gemm_shape=576x576x32 ms=24534
+=== [2] PBRIDGE-CRATER A(27,12,11) M58 -> 62+ WR! ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=27 d=12 w=11 affine_dim=11 pool=13939 ext=13139 M=58
+GB10_GIANT_STAT rd=25 best_M=58 jumps=0 plateau=3 free_n=746 ms=714
+GB10_GIANT_STAT rd=50 best_M=58 jumps=0 plateau=11 free_n=9 ms=1061
+GB10_GIANT_STAT rd=75 best_M=58 jumps=0 plateau=20 free_n=936 ms=2152
+GB10_GIANT_STAT rd=100 best_M=58 jumps=0 plateau=25 free_n=722 ms=3031
+GB10_GIANT_FINAL n=27 d=12 w=11 best_M=58 jumps=0 plateau=32 gpu_launches=115 gpu_us=31104 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=2166784 gemm_shape=736x736x32 ms=3702
+=== [3] PBRIDGE-CRATER A(29,12,13) M153 -> 156+ WR! (1 shy of Br 154!) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=29 d=12 w=13 affine_dim=19 pool=136830 ext=8535 M=153
+GB10_GIANT_STAT rd=25 best_M=153 jumps=0 plateau=0 free_n=219 ms=1126
+GB10_GIANT_STAT rd=50 best_M=153 jumps=0 plateau=0 free_n=12 ms=2931
+GB10_GIANT_STAT rd=75 best_M=153 jumps=0 plateau=0 free_n=280 ms=3934
+GB10_GIANT_STAT rd=100 best_M=153 jumps=0 plateau=0 free_n=279 ms=4871
+GB10_GIANT_STAT rd=125 best_M=153 jumps=0 plateau=0 free_n=204 ms=5691
+GB10_GIANT_STAT rd=150 best_M=153 jumps=0 plateau=0 free_n=209 ms=6936
+GB10_GIANT_FINAL n=29 d=12 w=13 best_M=153 jumps=0 plateau=0 gpu_launches=143 gpu_us=28260 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=200704 gemm_shape=224x224x32 ms=6937
+=== [4] PBRIDGE-CRATER A(27,12,13) M86 -> 89+ WR! (1 shy of Br 87!) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=27 d=12 w=13 affine_dim=12 pool=349495 ext=346951 M=86
+GB10_GIANT_STAT rd=25 best_M=86 jumps=0 plateau=17 free_n=36 ms=2888
+GB10_GIANT_STAT rd=50 best_M=86 jumps=0 plateau=33 free_n=17 ms=3939
+GB10_GIANT_STAT rd=75 best_M=86 jumps=0 plateau=52 free_n=11 ms=5596
+GB10_GIANT_STAT rd=100 best_M=86 jumps=0 plateau=67 free_n=223 ms=6833
+GB10_GIANT_FINAL n=27 d=12 w=13 best_M=86 jumps=0 plateau=84 gpu_launches=116 gpu_us=22566 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=16384 gemm_shape=64x64x32 ms=8326
+=== [5] PBRIDGE-CRATER A(26,12,13) M57 -> 60+ WR! (1 shy of Br 58!) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=26 d=12 w=13 affine_dim=14 pool=374704 ext=368216 M=57
+GB10_GIANT_STAT rd=25 best_M=57 jumps=0 plateau=18 free_n=118 ms=3474
+GB10_GIANT_STAT rd=50 best_M=57 jumps=0 plateau=36 free_n=33 ms=9701
+GB10_GIANT_STAT rd=75 best_M=57 jumps=0 plateau=55 free_n=335 ms=11877
+GB10_GIANT_STAT rd=100 best_M=57 jumps=0 plateau=75 free_n=2006 ms=16418
+GB10_GIANT_FINAL n=26 d=12 w=13 best_M=57 jumps=0 plateau=92 gpu_launches=118 gpu_us=59421 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=5914624 gemm_shape=1216x1216x32 ms=19473
+=== [6] PBRIDGE-CRATER A(27,12,12) M82 -> 85+ WR! (TIED Br 82!) ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=27 d=12 w=12 affine_dim=7 pool=67552 ext=67470 M=82
+GB10_GIANT_STAT rd=25 best_M=82 jumps=0 plateau=0 free_n=16 ms=5580
+GB10_GIANT_STAT rd=50 best_M=82 jumps=0 plateau=0 free_n=107 ms=8208
+GB10_GIANT_STAT rd=75 best_M=82 jumps=0 plateau=0 free_n=2048 ms=13542
+GB10_GIANT_STAT rd=100 best_M=82 jumps=0 plateau=0 free_n=35 ms=16581
+GB10_GIANT_FINAL n=27 d=12 w=12 best_M=82 jumps=0 plateau=1 gpu_launches=119 gpu_us=118368 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=147456 gemm_shape=192x192x32 ms=17941
+=== [7] PBRIDGE-CRATER A(28,12,13) M106 -> 114+ WR! ===
+GB10_HMMA_PARITY_PASS diffs=0 shape=256x64x32 fault=0x0
+GB10_GIANT_INIT n=28 d=12 w=13 affine_dim=18 pool=122349 ext=51757 M=106
+GB10_GIANT_STAT rd=25 best_M=106 jumps=0 plateau=19 free_n=967 ms=2981
+GB10_GIANT_STAT rd=50 best_M=106 jumps=0 plateau=34 free_n=44 ms=4755
+GB10_GIANT_STAT rd=75 best_M=106 jumps=0 plateau=52 free_n=27 ms=8685
+GB10_GIANT_STAT rd=100 best_M=106 jumps=0 plateau=70 free_n=1420 ms=13590
+GB10_GIANT_STAT rd=125 best_M=106 jumps=0 plateau=84 free_n=114 ms=15923
+GB10_GIANT_STAT rd=150 best_M=106 jumps=0 plateau=104 free_n=120 ms=19382
+GB10_GIANT_FINAL n=28 d=12 w=13 best_M=106 jumps=0 plateau=104 gpu_launches=150 gpu_us=126308 fault=0x00000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=65536 gemm_shape=128x128x32 ms=19382
+=== PBRIDGE HITS ===
+BURST_RECEIPT lane=cwc-gb10-gram-w4-and-pbridge rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1531 DMESG_AFTER=1532

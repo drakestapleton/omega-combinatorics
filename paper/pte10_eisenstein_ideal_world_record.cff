@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use the Size-10 Eisenstein Ideal PTE solution or Wave1Pte10Eisenstein.lean, please cite this preprint."
+type: software
+title: "First Primitive Size-10 Ideal PTE Solution in the Eisenstein Integers Z[omega]"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-03"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

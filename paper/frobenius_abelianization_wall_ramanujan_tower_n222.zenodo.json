@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "The Abelianization Spectral Wall and a Complete Non-Abelian Z[G] Sum-of-Squares Ramanujan Tower for Canonical Frobenius Metacyclic Cayley Graphs through n=222",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Sharp pure-integer Lean 4.36.0 proof (0 sorry, 0 native_decide, 4 negative controls) that canonical 4-regular Frobenius metacyclic Cayley graphs G_{p,r,a} cannot be Ramanujan for any rank r >= 9 via lifted triangle-wave abelianization Rayleigh quotients, together with exact non-abelian Z[G] sum-of-squares Ramanujan certificates closing the complete feasible spectrum r in {4,5,6,7,8} up to n=222 (6.34x above R_circ^nb(4)=35) plus a 5-regular champion at n=110 (2.89x above R_circ^nb(5)=38). Includes 3-node bit-exact 672-byte OMSC01 capsule (MacBook a64macos, DGX Spark aarch64, Pi 5 aarch64).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Ramanujan graphs",
+      "Frobenius groups",
+      "metacyclic Cayley graphs",
+      "sum-of-squares",
+      "spectral graph theory",
+      "Lean 4",
+      "OMSC01",
+      "Omega"
+    ],
+    "notes": "Solo human author: M. Drake Stapleton. AI tooling disclosure included in manuscript. OMSC01 capsule SHA-256: cdbe98a13eb5c14996d55df9c34d844e70e8120222b7258c6871f1ccff716f06 (X0=0xcafbaba98d9edb05, ROOT=0xdcbd7b822f87ad05)."
+  }
+}

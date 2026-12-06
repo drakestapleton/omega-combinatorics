@@ -1,0 +1,33 @@
+===MACBOOK_A64MACOS===
+OMSC01_CAT0_MAT_CONTRACTION
+  stage0_bruhat_tits_mat2 PASS bt_blocks=65 g1_k4=24 g2_k4=8 bn_quads=1820
+  stage1_mat3_negtype_witness PASS mats=512 chi2_bal=0 sums=(1,1,-10,8) cert_49_lt_768=1
+  stage2_glmu_and_catneg PASS mu_checked=15 catneg_terms=31 mu4_l1_15_lt_16=1
+  stage3_startree_and_2hub_rtree PASS p2_sos=256 p3_eigs=(0,640,64,0) rtree_124_77_gt_3_2=1 quads=1820
+  neg_ctrl_capsule_1bit_tamper PASS rc=61
+  neg_ctrl_lean_sorry_injected PASS rc=64
+  omsc01_cat0_contraction_capsule PASS bytes=672 omh08_x0=0x3cc99e769e71cd44 root_digest=0x7d8f240f6cc19c48
+OMSC01_CAT0_MAT_CONTRACTION: PASS
+2b371efd5637eb64811e9b77dca1850dbc68e8683d99eb58a6421f39ca0b7e4a  paper/cat0_metric_frontier.omp
+===SPARK_AARCH64===
+OMSC01_CAT0_MAT_CONTRACTION
+  stage0_bruhat_tits_mat2 PASS bt_blocks=65 g1_k4=24 g2_k4=8 bn_quads=1820
+  stage1_mat3_negtype_witness PASS mats=512 chi2_bal=0 sums=(1,1,-10,8) cert_49_lt_768=1
+  stage2_glmu_and_catneg PASS mu_checked=15 catneg_terms=31 mu4_l1_15_lt_16=1
+  stage3_startree_and_2hub_rtree PASS p2_sos=256 p3_eigs=(0,640,64,0) rtree_124_77_gt_3_2=1 quads=1820
+  neg_ctrl_capsule_1bit_tamper PASS rc=61
+  neg_ctrl_lean_sorry_injected PASS rc=64
+  omsc01_cat0_contraction_capsule PASS bytes=672 omh08_x0=0x3cc99e769e71cd44 root_digest=0x7d8f240f6cc19c48
+OMSC01_CAT0_MAT_CONTRACTION: PASS
+2b371efd5637eb64811e9b77dca1850dbc68e8683d99eb58a6421f39ca0b7e4a  /tmp/cat0_metric_frontier.omp
+===PI5_HUB_AARCH64===
+OMSC01_CAT0_MAT_CONTRACTION
+  stage0_bruhat_tits_mat2 PASS bt_blocks=65 g1_k4=24 g2_k4=8 bn_quads=1820
+  stage1_mat3_negtype_witness PASS mats=512 chi2_bal=0 sums=(1,1,-10,8) cert_49_lt_768=1
+  stage2_glmu_and_catneg PASS mu_checked=15 catneg_terms=31 mu4_l1_15_lt_16=1
+  stage3_startree_and_2hub_rtree PASS p2_sos=256 p3_eigs=(0,640,64,0) rtree_124_77_gt_3_2=1 quads=1820
+  neg_ctrl_capsule_1bit_tamper PASS rc=61
+  neg_ctrl_lean_sorry_injected PASS rc=64
+  omsc01_cat0_contraction_capsule PASS bytes=672 omh08_x0=0x3cc99e769e71cd44 root_digest=0x7d8f240f6cc19c48
+OMSC01_CAT0_MAT_CONTRACTION: PASS
+2b371efd5637eb64811e9b77dca1850dbc68e8683d99eb58a6421f39ca0b7e4a  /tmp/cat0_metric_frontier.omp

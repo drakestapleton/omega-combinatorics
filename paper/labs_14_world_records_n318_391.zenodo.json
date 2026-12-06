@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Fourteen New Odd and Even General LABS World Records Across N = 318-391 (-3,402 Cumulative Energy, Including Skew-Symmetric Odd N = 361, E = 8356, F = 7.7980) Certified with Axiom-Free Lean 4 Proofs",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint establishing 14 strictly beaten live December 2, 2026 General LABS world records across odd and even lengths N = 318..391, saving 3,402 cumulative integer energy units. Headline skew-symmetric odd N=361 achieves E=8356 and F=7.7980 (-728 energy vs live 9084 / 7.1731), alongside N=334 (E=7523, -368), N=360 (E=8768, -324), N=328 (E=7148, -296), and odd N=337 (E=7528, F=7.5432, -192). Discovered and verified in 100% Pure Seeded Omega (OM-2, zero C/C++/CUDA/nvidia.ko) over 20-core Grace ARM64 and live 48-SM Blackwell GB10 HMMA.16816.F32.BF16 parity (diffs=0, payload_bytes up to 788,480 B, fault=0x00000000, XID_DELTA=0). Certified across four zero-Wolfram oracles: standalone axiom-free zero-Mathlib Lean 4.36.0 proof (LabsWorldRecordsW3.lean, 20 theorems, 6/6 negative controls refuted, 0 sorry, 0 native_decide, 0 axioms), fresh Python 3 brute-force verifier (70/70 negative controls), omega-inspector --strict CLEAN (5/5 .om files), and a 3-node bit-exact 672-byte OMSC01 capsule across MacBook, Spark, and Raspberry Pi 5.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "LABS",
+      "Bernasconi model",
+      "low autocorrelation binary sequences",
+      "skew-symmetric sequences",
+      "merit factor",
+      "Lean 4",
+      "formal verification",
+      "Omega language",
+      "OMSC01",
+      "Blackwell GB10"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: c4b049a918ebfc0f6160b8b389801e2c25bcd82e5948da85fdbc94a0cf1a6cdd (x0=754d12b947361484, root=a53e1968b88d8c01). Zero Wolfram; verified via axiom-free Lean 4.36.0 (20 theorems, 6 neg_ctrl), omega-inspector, standalone Python 3, and live 48-SM GB10 silicon."
+  }
+}

@@ -1,0 +1,21 @@
+To: Andries E. Brouwer <aeb@cwi.nl> (win.tue.nl/~aeb/codes/Andw.html)
+Subject: New Constant-Weight Code Lower Bounds: Three at d=12 and Nine at d=4
+
+Dear Professor Brouwer,
+
+I am submitting three new binary constant-weight code lower bounds at d=12 for Andw.html:
+- A(30, 12, 15) >= 304 (improves 302 by +2)
+- A(32, 12, 13) >= 435 (improves 434 by +1)
+- A(32, 12, 15) >= 630 (improves 629 by +1)
+Archive and Lean 4.36.0 proof: https://zenodo.org/records/24739033 (DOI 10.5281/zenodo.24739033).
+
+For your convenience in one email, my companion archive at https://zenodo.org/records/24735862 (DOI 10.5281/zenodo.24735862) also certifies nine d=4 lower bounds: A(25,4,12)>=231654, A(26,4,12)>=402372, A(27,4,10)>=334992, A(27,4,12)>=686332, A(27,4,13)>=791677, A(28,4,9)>=263089, A(28,4,10)>=509014, A(28,4,12)>=1167971, and A(28,4,13)>=1421001.
+
+Attached are the three d=12 codeword files, a zero-dependency Python 3 verifier (verify.py), and SHA256SUMS.txt.
+Verify locally in 0.02 s:
+  shasum -a 256 -c SHA256SUMS.txt && python3 verify.py
+
+Best regards,
+M. Drake Stapleton
+ORCID: 0009-0002-6890-7111
+drake@aienos.com

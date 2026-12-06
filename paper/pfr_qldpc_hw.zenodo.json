@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Hardware-Aware 2D Quantum LDPC Codes for Superconducting Biplanar and Neutral-Atom AOD Arrays: Pure-OM-2 Discovery, Lean 4 Proofs, and Blackwell GB10 Syndrome Verification",
+    "version": "1.0.0",
+    "publication_date": "2026-12-02",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Quantum LDPC", "qLDPC", "Bivariate Bicycle Codes", "Thickness-2 Biplanar", "Neutral-Atom AOD", "Stim", "Matrix Market", "Lean 4", "Pure Omega", "OM-2", "OMSC01", "Blackwell GB10"],
+    "description": "<p>I construct, formally prove, and export an 8-code catalog of hardware-constrained weight-6, degree-6 Bivariate Bicycle (BB) quantum LDPC codes (n in [72, 288]) obeying exact CSS commutation H_X H_Z^T = 0 (mod 2), Thickness-2 biplanar edge partitions (degree &lt;= 3 per planar layer), and constant depth-7 neutral-atom AOD CNOT schedules. Alongside all 5 Bravyi et al. (Nature 2024) benchmarks ([[72,12,6]], [[90,8,10]], [[108,8,10]], Gross [[144,12,12]], Two-Gross [[288,12,18]]), I report 3 novel hardware-constrained codes: BB(15x6) [[180,8,16]] (11.38x surface-code qubit reduction), BB(18x6) [[216,12,12]] (8.00x), and BB(12x9) [[216,8,14]] (7.26x), with distance d certified as a tight upper bound via 2,000-round QDistRnd and explicit non-trivial logical witnesses v in ker(H_X) minus rowsp(H_Z) (exhaustive C(180,15) branch-and-bound not executed). Verified by 16/16 Lean 4.36.0 theorems (0 sorry, 0 native_decide, 6/6 broken-model refutations, 13/16 axiom-free), live 48-SM driverless Blackwell GB10 HMMA.16816.F32.BF16 syndrome verification (9/9 launches PASS, FULL_WORKLOAD_GPU_PASS, diffs=0, XID_DELTA=0), standard Matrix Market (.mtx) and Stim (.stim) exports, an attached 14.47 ms zero-dependency skeptic verifier, and a 3-node bit-exact 672-byte OMSC01 capsule (x0=0x4a7d4e5c70cc21b2, root=0x8ff618d54b1d9649).</p>"
+  }
+}

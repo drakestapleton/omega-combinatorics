@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "First-Ever Constructions of the Open Butson Hadamard Matrices BH(46, 6) and BH(74, 6) Over Z[zeta_6] Certified in Zero-Mathlib Lean 4 and Live 48-SM Blackwell GB10 Silicon",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint constructively resolving two of the only four undecided even orders of BH(n, 6) < 100 in Czifra-Matolcsi-Szollosi (J. Algebraic Combinatorics 2026, arXiv:2511.11230): BH(46, 6) (smallest undecided even order < 100, symmetric 2-circulant m=23) and BH(74, 6) (index-9 cyclotomic-coset symmetric 2-circulant m=37) over Z[zeta_6]. Discovered and verified in 100% Pure Seeded Omega (OM-2, zero C/C++/CUDA/nvidia.ko), passing live 48-SM Blackwell GB10 HMMA.16816.F32.BF16 exact unitary Gram checks (re_diffs=0, im_diffs=0, live negative-control diffs 1,012 and 2,664) and real-payload OMMA.SF.SP.168128 sweeps (838.617 TFLOP/s dual / 901.603 TFLOP/s single, 494.780 TFLOP, 524,288 B, fault=0x00000000, XID_DELTA=0). Independently certified across four zero-Wolfram oracles: standalone zero-Mathlib Lean 4.36.0 proof (QuantumWorldRecordsW1.lean, 39 theorems, 8/8 broken-model negative controls refuted, 0 sorry, 0 native_decide), zero-float Python 3 full-matrix cyclotomic verifier (10/10 negative controls), omega-inspector --strict CLEAN (6/6 .om files), and a 3-node bit-exact 672-byte OMSC01 capsule across MacBook, Spark, and Raspberry Pi 5.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Butson Hadamard matrices",
+      "complex Hadamard matrices",
+      "BH(46, 6)",
+      "BH(74, 6)",
+      "Eisenstein integers",
+      "quantum information",
+      "Lean 4",
+      "formal verification",
+      "Omega language",
+      "OMSC01",
+      "Blackwell GB10"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 4f8fda5944ed7a6270976c1ecb33d1f090bd3f94c4e01620209731f6e7ae113e (x0=110c56ffe2374a24, root=568c9b46e4c0218a). Zero Wolfram; verified via Lean 4.36.0 (39 theorems, 8 neg_ctrl), zero-float Python 3, omega-inspector, and live 48-SM GB10 silicon."
+  }
+}

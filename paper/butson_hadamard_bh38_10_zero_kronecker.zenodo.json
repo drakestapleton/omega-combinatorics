@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "An Explicit Open Prime-Doubled Zero-Kronecker Butson Hadamard Matrix BH(38, 10) over Z[zeta_10] and General 2-Circulant Lifting Laws",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I construct and machine-certify an explicit open prime-doubled, zero-Kronecker Butson Hadamard matrix BH(38, 10) of order n = 2*19 = 38 over the exact cyclotomic ring Z[zeta_10] = Z[z]/(z^4 - z^3 + z^2 - z + 1), absent from Table 1 of Czifra, Matolcsi, and Szollosi (arXiv:2511.11230), together with three general arbitrary-(m, q) structural lifting theorems in Lean 4.36.0 (ButsonBH38Q10W8.lean: 12 declarations, 0 sorry, 0 native_decide, zero-axiom kernel proof of all 1,444 row inner products, 4 literal broken-model negative controls) and a deterministic 672-byte pure seeded OM-2 OMSC01 proof-carrying capsule (X0=0xd962204705040a7f, ROOT=0x404a7ac7ff9bc864, SHA-256 2a14e81ac009e4ff1f7398c30c0016f6fc05ae733214d4fe653d87d19951ed8e). AI Tooling Disclosure: I am the sole human author; I used an AI research assistant for pure seeded OM-2 engine authoring, Lean 4.36.0 proof scripting, and verification automation, and independently machine-verified every mathematical claim.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Butson Hadamard matrix",
+      "BH(38, 10)",
+      "cyclotomic ring",
+      "two-circulant matrix",
+      "Lean 4",
+      "Omega Principia",
+      "OMSC01"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "version": "1.0.0"
+  }
+}

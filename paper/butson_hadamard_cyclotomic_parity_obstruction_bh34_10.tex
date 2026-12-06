@@ -1,0 +1,63 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,xurl}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{Universal $2$-Circulant Butson Hadamard Cyclotomic Parity Selection and Forbidden-Residue Obstruction Theorems for $\mathrm{BH}(2m, 2p)$ with Independent Zero-Axiom Certification of Palindromic Cross-Parity $\mathrm{BH}(34, 10)$}
+\author{M.\ Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}\sloppy
+I establish universal cyclotomic parity selection and forbidden-residue obstruction theorems for $2$-circulant Butson Hadamard matrices $\mathrm{BH}(2m, 2p)$ over $\mathbb{Z}[\zeta_{2p}]$ for every odd prime $p \ge 3$ in zero-dependency Lean~4.36.0 core (\path{proofs/ButsonBH34Q10ParityObstructionW16.lean}, \texttt{18} theorems, \texttt{6} zero-axiom theorems, \texttt{4} zero-axiom negative controls, \texttt{0 sorry}, \texttt{0 native\_decide}, zero Mathlib imports). Using the canonical ring homomorphism $\varphi : \mathbb{Z}[\zeta_{2p}] \to \mathbb{Z}/p\mathbb{Z}$ sending $\zeta_{2p} \mapsto -1$ (\path{cyclotomic_mod_p_eval_neg_one}), I prove that pure-parity $2$-circulant blocks satisfy exact quadratic residue selection laws modulo $p$: even--even blocks force $m \equiv 0, 1 \pmod p$ (\path{bh_2c_even_even_selection}), odd--odd blocks force $m \equiv 1, 4 \pmod p$ (\path{bh_2c_odd_odd_selection}), and cross-parity blocks force $m \equiv 1, 2 \pmod p$ (\path{bh_2c_cross_parity_selection}). Consequently, for every odd prime $p \ge 5$ and every $m \ge 4$ with $m \bmod p \notin \{0, 1, 2, 4\}$ (asymptotic density $(p-4)/p$), \emph{all three} pure-parity $2$-circulant families are simultaneously impossible (\path{bh_2c_universal_forbidden_residue_obstruction}), instantiated for $q = 10$ to rule out pure-parity $\mathrm{BH}(26, 10), \mathrm{BH}(46, 10), \mathrm{BH}(86, 10), \dots$ (\path{bh_q10_mod5_eq3_all_pure_parities_impossible}) alongside forced divisibility for $q = 6$ and $q = 14$. To saturate the $m \equiv 2 \pmod 5$ cross-parity branch, I provide an independent zero-axiom Lean~4.36.0 and pure seeded \texttt{OM-2} certification (\path{bh34_q10_exact_hadamard}, $1{,}156/1{,}156$ exact $\mathbb{Z}[\zeta_{10}]$ inner products) of a palindromic $2$-circulant $\mathrm{BH}(34, 10)$ ($m = 17 \equiv 2 \pmod 5$), explicitly crediting Czifra, Matolcsi, and Sz\"oll\H{o}si (\href{https://arxiv.org/abs/2511.11230}{\texttt{arXiv:2511.11230}}) for the first construction of $\mathrm{BH}(34, 10)$. The standalone pure seeded \texttt{OM-2} binary emits a 672-byte \texttt{OMSC01} capsule with bit-exact 3-node parity across Apple Silicon macOS, NVIDIA DGX Spark \texttt{aarch64}, and Raspberry Pi~5 \texttt{aarch64}.
+\end{abstract}
+
+\section{Main Universal Selection and Obstruction Theorems}
+\begin{theorem}[Universal Cyclotomic Parity Selection and Forbidden-Residue Obstruction]\label{thm:parity}
+Let $p \ge 3$ be an odd prime and let $H = \begin{pmatrix} X & Y \\ Y^* & -X^* \end{pmatrix}$ be a $2$-circulant $\mathrm{BH}(2m, 2p)$ over $\mathbb{Z}[\zeta_{2p}]$. Under the canonical reduction $\varphi(\zeta_{2p}) = -1 \in \mathbb{Z}/p\mathbb{Z}$ (\path{cyclotomic_mod_p_eval_neg_one}):
+\begin{enumerate}
+  \item Even--even blocks require $m \equiv 0, 1 \pmod p$ (\path{bh_2c_even_even_selection}).
+  \item Odd--odd blocks require $m \equiv 1, 4 \pmod p$ (\path{bh_2c_odd_odd_selection}).
+  \item Cross-parity blocks require $m \equiv 1, 2 \pmod p$ (\path{bh_2c_cross_parity_selection}).
+  \item For every odd prime $p \ge 5$ and every $m \ge 4$ with $m \bmod p \notin \{0, 1, 2, 4\}$, no pure-parity $2$-circulant $\mathrm{BH}(2m, 2p)$ exists (\path{bh_2c_universal_forbidden_residue_obstruction}). In particular, for $q = 10$, $m \equiv 3 \pmod 5$ forbids all pure-parity $2$-circulant constructions (\path{bh_q10_mod5_eq3_all_pure_parities_impossible}), and for $q \in \{6, 14\}$, $p \mid (s_A^2 + s_B^2)$ forces $p \mid s_A$ and $p \mid s_B$ (\path{bh_q6_mod3_forced_divisibility}, \path{bh_q14_mod7_forced_divisibility}).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Independent Zero-Axiom Certification of Cross-Parity $\mathrm{BH}(34, 10)$]\label{thm:bh34}
+With $m = 17 \equiv 2 \pmod 5$, the palindromic cross-parity exponent vectors\begin{align*}A &= (0,7,9,9,3,1,3,7,1,1,7,3,1,3,9,9,7),\\B &= (0,2,4,4,8,6,8,2,6,6,2,8,6,8,4,4,2)\end{align*}generate an exact $\mathrm{BH}(34, 10)$ satisfying $H H^* = 34 I_{34}$ across all $1{,}156$ inner products in $\mathbb{Z}[\zeta_{10}]$ (\path{bh34_q10_exact_hadamard}, zero axioms). I credit Czifra, Matolcsi, and Sz\"oll\H{o}si (\href{https://arxiv.org/abs/2511.11230}{\texttt{arXiv:2511.11230}}) for the first construction of $\mathrm{BH}(34, 10)$.
+\end{theorem}
+
+\section{Lean~4.36.0 Hygiene and 3-Node \texttt{OMSC01} Capsule Parity}
+The proof file \path{proofs/ButsonBH34Q10ParityObstructionW16.lean} compiles cleanly under raw Lean~4.36.0 (\texttt{EXIT=0}, \texttt{0 sorry}, \texttt{0 native\_decide}, \texttt{18} theorems, \texttt{6} zero-axiom theorems including \path{bh34_q10_exact_hadamard} and all \texttt{4} literal \path{neg_ctrl_*} controls). The standalone pure seeded \texttt{OM-2} binary \path{src/omsci_butson_hadamard_cyclotomic_parity_obstruction_bh34_10.om} (\texttt{omega-inspector scan --strict --json}: \texttt{rc=0}, \texttt{verdict=CLEAN}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}) verifies exact symmetry, all $1{,}156$ $\mathbb{Z}[\zeta_{10}]$ inner products in the $4$-element cyclotomic basis, four adversarial tamper controls, and all six \texttt{OMSC01} capsule guards before emitting \path{paper/butson_hadamard_cyclotomic_parity_obstruction_bh34_10.omp}. Table~\ref{tab:parity} records bit-exact 3-node SHA-256 parity alongside \texttt{omega-inspector verify-capsule} (\texttt{rc=0 PASS}) and single-bit tamper rejection at byte~192 (\texttt{rc=61 FAIL}).
+
+\begin{table}[htbp]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} capsule parity and verification metadata (Paper \#211).}
+\label{tab:parity}
+\tiny\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Field & Verified Value \\
+\midrule
+Capsule File & \path{paper/butson_hadamard_cyclotomic_parity_obstruction_bh34_10.omp} (672 B) \\
+MacBook \texttt{a64macos} SHA-256 & \path{f1e8757436e33b6f072d4512925861b63ae8b163054a68880bb59593ba4a9717} \\
+DGX Spark \texttt{aarch64} SHA-256 & \path{f1e8757436e33b6f072d4512925861b63ae8b163054a68880bb59593ba4a9717} \\
+Raspberry Pi~5 \texttt{aarch64} SHA-256 & \path{f1e8757436e33b6f072d4512925861b63ae8b163054a68880bb59593ba4a9717} \\
+Goldilocks $X_0$ / Root Digest & \path{0x5cd4951ac6fa3e0f} / \path{0x3a1610f2684206a9} \\
+Witness Hash & \path{0x72e8e25c5a555979} (\texttt{INNER\_PRODUCTS\_VERIFIED=1156}) \\
+Lean~4.36.0 Proof & \path{proofs/ButsonBH34Q10ParityObstructionW16.lean} (18 thms, 4 neg ctrls, 0 sorry) \\
+GPU Scope & \texttt{NOT\_RUN} (CPU-only exact cyclotomic arithmetic \& formal proof) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this manuscript and its mathematical claims. I used AI coding and theorem-proving assistants during exploratory search, Lean~4 formalization, pure-\texttt{OM-2} verifier authoring, and manuscript formatting. All theorems, negative controls, exact cyclotomic inner products, and 3-node \texttt{OMSC01} capsule hashes were independently verified deterministically without relying on unverified AI output.
+
+\end{document}

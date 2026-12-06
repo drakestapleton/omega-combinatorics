@@ -1,0 +1,41 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\title{\textbf{Universal Hoffman--Singleton Diameter-2 Moore Graph Classification ($d \in \{2, 3, 7, 57\}$), Unconditional Strict Ramanujan Bound, and Zero-Axiom Constructive Certification of $C_5$, Petersen, and Robertson's 50-Vertex Hoffman--Singleton Graph in Lean 4.36.0}}
+\author{M. Drake Stapleton\\ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+I present a standalone, zero-Mathlib Lean 4.36.0 formalization and pure seeded Omega (\texttt{OM-2}) proof-carrying capsule (\texttt{OMSC01}) unifying the spectral classification, Ramanujan optimality, and explicit constructive verification of diameter-2 Moore graphs. In \texttt{proofs/Wave30HoffmanSingletonMooreGraphs.lean} ($10$ theorems/lemmas, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, zero custom axioms), I prove the pure-integer Hoffman--Singleton degree classification \texttt{moore\_diam2\_degree\_classification} forcing every diameter-2 Moore graph degree $d \ge 2$ into $\{2, 3, 7, 57\}$, the unconditional strict two-sided Ramanujan bound \texttt{moore\_diam2\_unconditionally\_ramanujan} showing $L^2 < 4(d-1)S^2$ for all $d \ge 2$ (including the hypothetical $d = 57$, $n = 3{,}250$ graph), three strictly zero-axiom (\texttt{rfl}) constructive certifications of all three known diameter-2 Moore graphs---$C_5$ ($n = 5, d = 2$), the Petersen graph ($n = 10, d = 3$), and Robertson's 50-vertex Hoffman--Singleton graph ($n = 50, d = 7$, $175$ edges, all $2{,}500$ vertex pairs satisfying $A^2 + A - 6I = J$)---and four adversarial negative controls. The companion pure \texttt{OM-2} verifier reproduces a bit-exact 672-byte capsule (\texttt{X0=0xffddca9c8bbed55b}, \texttt{ROOT=0xffcb4f6283813fc2}) across Apple Silicon macOS, NVIDIA DGX Spark Grace \texttt{aarch64}, and Raspberry Pi 5 \texttt{aarch64}.
+\end{abstract}
+
+\noindent\textbf{AI Tooling Disclosure.} I am the sole human author of this manuscript and its mathematical program. I used AI-assisted tooling for Lean 4 tactic drafting, pure-Omega verifier engineering, and literature cross-checking; every theorem, negative control, and binary capsule was independently machine-checked by the Lean 4.36.0 kernel and native \texttt{omc} compilers, and no AI system is listed as a co-author.
+
+\section{Classical Attribution and Main Theorems}
+Hoffman and Singleton (1960) proved that every diameter-2 Moore graph has degree $d \in \{2, 3, 7, 57\}$ and constructed the unique $50$-vertex graph for $d = 7$, and Robertson (1969) gave its concise pentagon--pentagram construction; Traverso Gianini (October 2026, \texttt{PALOMAR-2026-10-17-000018}) formalized the degree classification in Mathlib. My contribution is the standalone zero-Mathlib Lean 4.36.0 unification of the pure-integer degree classification, the unconditional strict Ramanujan theorem, three strictly zero-axiom explicit matrix certifications ($C_5$, Petersen, and $50$-vertex Hoffman--Singleton), and four broken-model negative controls in \texttt{proofs/Wave30Hoffman\allowbreak SingletonMooreGraphs.lean}:
+\begin{table}[h]
+\centering
+\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{4.6cm}p{2.6cm}p{5.0cm}p{1.9cm}}
+\toprule
+Declaration & Scope & Certified Property & Axioms \\
+\midrule
+\texttt{moore\_diam2\_degree\_classification} & $\forall d \ge 2$ & $(m_1-m_2)^2(4d-3)=(d^2-2d)^2 \implies d\in\{2,3,7,57\}$ & Standard core \\
+\texttt{moore\_diam2\_unconditionally\_\allowbreak ramanujan} & $\forall d \ge 2, L, S>0$ & $(2L+S)^2=(4d-3)S^2 \implies L^2 < 4(d-1)S^2$ & Standard core \\
+\texttt{cert\_moore\_C5} & $n=5, d=2$ & Exact $A^2 + A - I = J$ on all $25$ pairs & Zero axioms \\
+\texttt{cert\_moore\_Petersen} & $n=10, d=3$ & Exact $A^2 + A - 2I = J$ on all $100$ pairs & Zero axioms \\
+\texttt{cert\_moore\_HoffmanSingleton} & $n=50, d=7$ & Exact $A^2 + A - 6I = J$ on all $2{,}500$ pairs & Zero axioms \\
+$4$ \texttt{neg\_ctrl\_*} declarations & Broken models & Refutes $d=4$, $d=5$, $K_{3,3}$, and chorded $C_5$ & Zero / std \\
+\bottomrule
+\end{tabular}
+\caption{Zero-Mathlib Lean 4.36.0 theorems and zero-axiom constructions in \texttt{Wave30HoffmanSingletonMooreGraphs.lean}.}
+\end{table}
+
+\section{Pure Seeded OM-2 Capsule and 3-Node Bit-Exact Parity}
+The pure seeded \texttt{OM-2} verifier \texttt{src/omsci\_hoffman\_singleton\_\allowbreak moore\_graphs\_ramanujan\_lean4.om} passes \texttt{omega-inspector scan --strict --json} with verdict \texttt{CLEAN} (\texttt{rc=0}, \texttt{max\_regs=14}, \texttt{reg\_over=0}), verifies all $2{,}625$ vertex pairs across $C_5$, Petersen, and Hoffman--Singleton, sweeps $d = 2..100$ returning solely $\{2, 3, 7, 57\}$, and passes all $4/4$ negative controls (\texttt{WITNESS\_HASH=0xac44a3835b329dd1}). Native compilation across Apple Silicon macOS (\texttt{a64macos}), DGX Spark Grace (\texttt{aarch64}), and Raspberry Pi 5 (\texttt{aarch64}) emits the bit-exact 672-byte capsule \texttt{paper/hoffman\_singleton\_moore\_\allowbreak graphs\_ramanujan\_lean4.omp} with SHA-256 \texttt{7b4c79af508359c4\allowbreak 9c9b63fa47e1bace\allowbreak d2d775f323dfcd52\allowbreak 120963553fdfec6f}, \texttt{OMH08 X0=0xffddca9c8bbed55b}, and \texttt{ROOT=0xffcb4f6283813fc2}. \texttt{omega-inspector verify-capsule} returns \texttt{rc=0} on the authentic capsule and \texttt{rc=61} under a 1-bit flip at byte 192. Scope: CPU-only verification (\texttt{GPU Scope: NOT\_RUN}).
+
+\end{document}

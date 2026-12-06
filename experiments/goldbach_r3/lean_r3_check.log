@@ -1,0 +1,96 @@
+=== Lean 4.36.0 Round-3 Verification Receipt ===
+Host: spark-b87b (aarch64)
+Date UTC: 2026-12-06T16:30:29Z
+Version: Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+File: proofs/GoldbachR3ExplicitShortIntervalLaw.lean
+SHA256: ebe71bc61da0be21a833adab4b478065e220992647c7d873eee708ffd37f2f01
+Command: PATH=$HOME/.elan/bin:$PATH taskset -c 0,1 nice -n 10 lean -DwarningAsError=true proofs/GoldbachR3ExplicitShortIntervalLaw.lean
+=== Compiler & Axiom Audit Output ===
+'GoldbachR3ExplicitShortIntervalLaw.isPrimeB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.goldbachR2_pos_implies_exists_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.shortIntervalSum_mono_H' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.shortIntervalSum_pos_exists' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.short_interval_averaged_goldbach_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.shortIntervalSum_h1_eq_r2' depends on axioms: [propext]
+'GoldbachR3ExplicitShortIntervalLaw.short_interval_h1_collapses_to_binary_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.r3_n1048576_fejer_h8_certifies_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.r3_n1048576_boxcar_h15_certifies_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.heath_brown_k3_sq_decomp' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.heath_brown_k3_complex_sq_decomp' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.sumInt_heath_brown_k3_decomp' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.heath_brown_k3_destructive_cross_reduces_pos_diag' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.heath_brown_k3_destructive_cross_reduces_neg_diag' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.heath_brown_k3_cross_cancellation_certifies_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.r3_hb3_n1048576_anchor_certifies_goldbach' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.buchstab_pointwise_step' depends on axioms: [propext]
+'GoldbachR3ExplicitShortIntervalLaw.buchstab_step_exact' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.buchstab_interval_exact' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.buchstab_k_recurrence' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.buchstab_k_step_exact_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.buchstab_even_step_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.buchstab_odd_step_upper_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.bfi_well_factorable_threshold_improvement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.parity_barrier_gap_closed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.r3_buchstab4_n1048576_exact_anchor' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.markov_moment2k_bound' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.moment2k_zero_exceptions_certified' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.zero_subtracted_pointwise_domination' depends on axioms: [propext, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.zero_subtracted_moment2k_certifies_zero_exceptions' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.zero_subtracted_moment2k_certifies_goldbach_on_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.w22_all_10z_raw_l4_certifies_zero_exceptions' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.w22_all_10z_norm_l4_certifies_zero_exceptions' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.w22_rough100_10z_raw_l4_certifies_zero_exceptions' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.w22_rough100_10z_norm_l4_certifies_zero_exceptions' depends on axioms: [propext,
+ Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.sm121_r58_scaleb_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_1_empty_short_interval_H0_zero' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_2_short_interval_H2_allows_one_gap' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_3_zero_kernel_misses_goldbach' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_4_hb3_dropping_pairwise_cross_fails' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_5_hb3_constructive_cross_worsens_error' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_6_hb3_overshoot_cross_fails_reduction' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_7_odd_step_buchstab_not_lower_bound' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_8_even_step_buchstab_not_upper_bound' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_9_wrong_buchstab_sign_breaks_identity' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_10_subcritical_bfi_gap_remains_open' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_11_zero_wave_at_floor_collapses_margin' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_12_unbounded_zero_wave_hides_exception' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_13_raw_l2_fails_where_zero_subtracted_certifies' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_14_phase_inverted_zero_wave_blows_up_l2' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_15_zero_subtracted_boundary_allows_exception' does not depend on any axioms
+'GoldbachR3ExplicitShortIntervalLaw.neg_ctrl_16_sm121_r20_overlaps_accum_frag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+=== Exit Code: 0 (PASS, 0 warnings, 0 sorry, 0 native_decide) ===

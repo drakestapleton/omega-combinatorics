@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Sub-Megabyte Drop-In Zero-CUDA OpenAI Inference on Blackwell GB10: Fair 4-Arm Head-to-Head vs. llama.cpp and vLLM",
+    "version": "1.0.0",
+    "publication_date": "2026-12-02",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Zero-CUDA", "OpenAI Inference", "Sub-Megabyte ELF", "Blackwell GB10", "llama.cpp", "vLLM", "Qwen3.6-35B-A3B", "Lean 4", "Pure Omega", "OM-2", "OMSC01"],
+    "description": "<p>I package, formally verify, and benchmark q36-serve, a 960,308-byte (0.916 MiB, strictly &lt; 1 MiB) static AArch64 ELF binary compiled from pure seeded OM-2 with zero CUDA toolkit, zero nvcc, zero libcudart, zero libcublas, and zero libc, communicating directly with NVIDIA open kernel module nvidia.ko 580.173.02 and signed GSP firmware via /dev/nvidia* ioctl (honest disclosure: No CUDA != no driver). Verified live with official openai Python SDK v3.62.2, I execute a sequential exclusive-window 4-arm head-to-head benchmark on DGX Spark GB10 SM121 serving identical Qwen/Qwen3.6-35B-A3B (40 layers, 34.7 GB, deterministic temperature=0.0, top_k=1, max_tokens=256, FULL_WORKLOAD_GPU_PASS, XID_DELTA=0 across all 4 windows). Arm A1 (q36-serve --mtp4, 0.916 MiB) achieves 58.55-66.64 tok/s E2E (60.10-68.68 tok/s decode, 71.75 peak, 5/5 coherence u4 &gt;= 0.979), beating vLLM 0.34.0 (8.73 GiB, 9,762.1x larger) by +17.4% to +28.3% E2E on 4/5 cases (3.5x faster load, 3.6x less memory) and matching llama.cpp CUDA 13 SM121 (865.24 MiB, 944.8x larger) within 1.3%-10% at 34% lower incremental energy (5,349 J vs 8,076 J), while honestly reporting llama.cpp faster mmap GGUF cold load (25.28s vs 66.69s) and Arm A2 (--fp8) 2K prefill (45.4s) and short_prose u4=0.686. Verified by 15/15 Lean 4.36.0 theorems (0 sorry, 0 native_decide, 6/6 broken-model refutations), omega-inspector --strict CLEAN, an attached 2.66 ms zero-dependency skeptic verifier, and a 3-node bit-exact 672-byte OMSC01 capsule (x0=0xa290380df58e6cb3, root=0x4c6efaee5307cedb).</p>"
+  }
+}

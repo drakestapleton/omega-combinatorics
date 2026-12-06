@@ -1,0 +1,24 @@
+# Brand-New Genuine N=6 (7-Party, 63D) Holographic Entropy Cone Orbits
+# Count: 7 orbits | Total inequalities: 30,240
+# Canonical subset ordering: itertools.combinations(range(6), k) for k=1..6 (purifier O absent)
+
+# NEW6_1 | Paper #69 | DOI: 10.5281/zenodo.24732554 | |Stab|=1 | |Orb|=5,040 | tier=lean4_full_rank_facet | Lean: proofs/HecN6SevenFacets/NewHEC6Facet_1.lean
+S_ABC + 2 S_ACE + S_ACF + S_BCD + S_BCE + S_BDE + 2 S_CDF + 2 S_CEF + S_DEF + S_ABDF + S_ABEF + S_BCEF >= 2 S_A + S_BC + S_BD + S_BE + S_CD + 2 S_CE + 2 S_CF + S_DF + S_EF + S_ABCE + S_ACEF + S_BDEF + S_CDEF + S_ABCDF + S_ABCEF
+
+# NEW6_2 | Paper #69 | DOI: 10.5281/zenodo.24732554 | |Stab|=2 | |Orb|=2,520 | tier=lean4_full_rank_facet | Lean: proofs/HecN6SevenFacets/NewHEC6Facet_2.lean
+S_ABC + 2 S_ABD + 2 S_ABE + S_ABF + S_ACD + S_ADE + S_ADF + S_BCD + S_BCF + 4 S_BDE + S_BDF + S_CDEF >= 2 S_A + S_AB + S_BC + 2 S_BD + 2 S_BE + S_BF + S_CD + 2 S_DE + S_DF + S_ACF + S_ABCD + 3 S_ABDE + S_ABDF + S_BCDEF
+
+# NEW6_3 | Paper #69 | DOI: 10.5281/zenodo.24732554 | |Stab|=1 | |Orb|=5,040 | tier=lean4_full_rank_facet | Lean: proofs/HecN6SevenFacets/NewHEC6Facet_3.lean
+S_AC + S_BCD + S_BCE + S_BDE + 2 S_CEF + S_ABCD + 2 S_ABCF + 3 S_ABDF + 3 S_ABEF + S_ACDF + S_ADEF + S_BCDF >= S_A + S_C + S_BC + S_BD + S_BE + S_CD + S_CE + S_CF + S_EF + S_ABD + 2 S_ABF + S_ADF + S_AEF + S_BDEF + 3 S_ABCDF + 2 S_ABCEF + S_ABDEF
+
+# NEW6_4 | Paper #69 | DOI: 10.5281/zenodo.24732554 | |Stab|=1 | |Orb|=5,040 | tier=lean4_full_rank_facet | Lean: proofs/HecN6SevenFacets/NewHEC6Facet_4.lean
+S_ABE + S_ACD + S_AEF + S_BCE + S_BCF + 2 S_BDE + S_BEF + 2 S_CDF + 2 S_CEF + 3 S_DEF + S_ABCD + 2 S_ABDF >= S_A + S_AB + S_BC + S_BD + S_BE + S_CD + S_CE + S_CF + S_DE + 2 S_DF + 3 S_EF + S_ABDE + S_ACDF + S_BCEF + S_BDEF + S_CDEF + S_ABCDF + S_ABDEF
+
+# NEW6_5 | Paper #69 | DOI: 10.5281/zenodo.24732554 | |Stab|=1 | |Orb|=5,040 | tier=lean4_full_rank_facet | Lean: proofs/HecN6SevenFacets/NewHEC6Facet_5.lean
+S_ADF + 2 S_BCD + S_BCF + S_BEF + S_CDF + S_CEF + S_DEF + S_ABCE + S_ABCF + S_ABDE + 2 S_ABEF + S_ACDE + S_BCDE >= S_A + S_B + S_BC + S_BE + 2 S_CD + S_CF + S_DE + S_DF + S_EF + S_ABF + S_AEF + S_BCDF + S_BCEF + 2 S_ABCDE + S_ABCEF + S_ABDEF
+
+# NEW6_6 | Paper #69 | DOI: 10.5281/zenodo.24732554 | |Stab|=2 | |Orb|=2,520 | tier=lean4_full_rank_facet | Lean: proofs/HecN6SevenFacets/NewHEC6Facet_6.lean
+S_ACD + S_ACE + S_ADE + 2 S_BCD + 2 S_BCE + S_BDE + S_BEF + 2 S_CDE + S_CEF + S_ABCF + S_ABDF + S_ABEF + S_BCDF >= S_AD + S_AE + S_BC + S_BD + S_BE + 2 S_CD + 2 S_CE + S_EF + S_ABF + S_BCF + S_ACDE + 2 S_BCDE + S_BDEF + S_ABCDF + S_ABCEF
+
+# NEW6_7 | Paper #69 | DOI: 10.5281/zenodo.24732554 | |Stab|=1 | |Orb|=5,040 | tier=lean4_full_rank_facet | Lean: proofs/HecN6SevenFacets/NewHEC6Facet_7.lean
+S_ABC + 2 S_ABD + S_ABE + S_ACD + S_ACE + S_ADE + S_BCD + S_BDE + S_CDE + S_ABCF + S_ABDF + S_ACDF + 2 S_ACEF + S_ADEF + S_BCEF >= S_AB + S_AC + S_AD + S_AE + S_BC + 2 S_BD + S_CE + S_DE + S_ACF + S_ADF + S_CEF + S_ABCD + S_ABDE + S_ABEF + S_ACDE + S_ABCDF + S_ABCEF + S_ACDEF

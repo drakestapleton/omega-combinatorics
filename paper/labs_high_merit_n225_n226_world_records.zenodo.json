@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "Two High-Merit-Factor LABS World Records: Skew-Symmetric N = 225 (E = 2800 < 2808, F = 9.0402) and N = 226 (E = 2849 < 3009, -160 E) with Zero-Axiom Lean 4 Proofs and 970.9 TFLOP/s GB10 Telemetry",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting two strictly improved high-merit-factor Low Autocorrelation Binary Sequences (LABS) world records discovered in 100% Pure Seeded Omega (OM-2): skew-symmetric N = 225 achieving E = 2800 < 2808 (-8 E, F = 9.0402 > 9.0144, beating Brest & Boskovic 2020 arXiv:2011.00068) and general N = 226 achieving E = 2849 < 3009 (-160 E, F = 8.9638 > 8.4872, beating Dimitrov 2022 arXiv:2206.12070). Certified by standalone exact-integer Python 3 verification, zero-Mathlib zero-axiom Lean 4.36.0 (LabsWorldRecordsW11.lean, 8 theorems, 6 neg_ctrl, 0 axioms across all 10 declarations, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 OMMA.SF.SP.168128 real-payload sweep (970.938 TFLOP/s, 1,108.307 TFLOP executed, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["LABS", "low autocorrelation binary sequences", "merit factor", "skew-symmetric", "combinatorial optimization", "Lean 4", "formal verification", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 28ba60a243917e3727ca9b041bed9e9608b30bae1e7f6e3e665881a4a76ce17e (x0=1c336a9393e12558, root=8532f6d4f1b55608). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

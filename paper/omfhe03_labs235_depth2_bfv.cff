@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use OMFHE03 or OmfheLabs235Law.lean, please cite this preprint."
+type: software
+title: "OMFHE03: Blind Encrypted LABS N=235 Depth-2 RLWE/BFV Engine"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

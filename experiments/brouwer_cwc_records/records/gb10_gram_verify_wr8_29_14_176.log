@@ -1,0 +1,4 @@
+# Live 48-SM Blackwell GB10 Gram-Matrix Verification Receipt — WR #8 A(29,12,14)>=176 (Board #139)
+GB10_GRAM_VERIFY_PASS n=29 d=12 w=14 M=176 min_d=12 max_ov=8 max_ov_limit=8 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=6737 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=147456 gemm_shape=192x192x32
+BURST_RECEIPT lane=cwc-gb10-gram-verify-wr8-29-14-176 rc=0 pre_tv=0 post_tv=0 PID_PRE=137194 PID_POST=137194 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1520 DMESG_AFTER=1520
+SHA256=81c4982a0460ac799f359d4b93dab3ce6e1bd09def88809222db9b93ee7eb1f5

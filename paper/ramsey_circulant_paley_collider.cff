@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this Omega Principia paper as below."
+title: "The Circulant Ramsey & Paley-Orbit Spectrum Collider: Exact Exhaustive Classification of R_circ(4,4), R_circ(4,5), R_circ(3,9), R_circ(4,6), and the Erdos Frontier R_circ(5,5) = 42 via Pure-OM-2 Bit-Parallel Search"
+type: article
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+    affiliation: "AIEN"
+version: "1.0.1"
+date-released: "2026-12-01"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/drakestapleton/omega-principia"

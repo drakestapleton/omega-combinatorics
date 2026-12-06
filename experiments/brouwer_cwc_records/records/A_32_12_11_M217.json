@@ -1,0 +1,23 @@
+{
+  "n": 32,
+  "d": 12,
+  "w": 11,
+  "M": 217,
+  "brouwer_lb": 215,
+  "brouwer_ub": 573,
+  "brouwer_label": "215Cha-573Po",
+  "external_best": 215,
+  "delta_brouwer": 2,
+  "delta_external": 2,
+  "pairs": 23436,
+  "min_d": 12,
+  "max_ov": 5,
+  "fnv64": "9c80b3bd053cbc16",
+  "affine_dim": 31,
+  "code_path": "experiments/brouwer_cwc_records/codes/A_32_12_11_M217.txt",
+  "code_sha256": "39105f3d4db218f75a556c6ecaf1ad9623aac5e5ad05801aac5dd805017e717b",
+  "brouwer_hex_path": "experiments/brouwer_cwc_records/brouwer_export/a32.12.11.217H",
+  "brouwer_hex_sha256": "d35c67f70f14b7bf470e213bd8dda14fafdf48fe787c3b74a61fa3327e3be1e9",
+  "pure_om2_verify": "PURE_OM2_CWC_VERIFY: PASS n=32 d=12 w=11 M=217 pairs=23436 min_d=12 max_ov=5 bad=0 nc_bad_sum=25 fnv64=0x9c80b3bd053cbc16",
+  "bch_summary": null
+}

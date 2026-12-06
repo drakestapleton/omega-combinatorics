@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Three New Lower Bounds on Binary Constant-Weight Codes at Minimum Distance d=12: A(30,12,15)>=304, A(32,12,13)>=435, and A(32,12,15)>=630 via Half-Space BCH Coset Extensions and a Pure-Omega 48-SM Tensor Collider",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained formal proof and witness deposit establishing three strictly improved lower bounds on binary constant-weight codes at minimum distance d=12 beating Andries E. Brouwer's live December 2, 2026 Andw.html table: A(30,12,15)>=304 (+2 vs 302sb), A(32,12,13)>=435 (+1 vs 434), and A(32,12,15)>=630 (+1 vs 629). Built via extended dual [32,11,12] BCH coset shortening and pinned half-space non-linear clique extensions discovered by Pure Seeded OM-2 engines over live 48-SM Blackwell GB10 HMMA.16816.F32.BF16 Gram verification and OMMA.SF.SP.168128 sparse-tensor sweeps (peak 947.486 TFLOP/s = 0.947 PFLOP/s, 230.897 TFLOP executed, XID_DELTA=0). Independently verified across four zero-Wolfram oracles: standalone Python 3 brute-force pair verification (1,369 codewords, 338,586 pairs), zero-Mathlib Lean 4.36.0 (BrouwerCwcWorldRecords.lean, 69 declarations, 0 sorry, 0 native_decide, 5/5 broken-model negative controls refuted), omega-inspector scan --strict (11/11 .om files CLEAN), and 3-node bit-exact 672-byte OMSC01 capsule parity across Apple Silicon macOS, NVIDIA DGX Spark AArch64, and Raspberry Pi 5. Includes all raw Brouwer 0/1 codeword submission files, JSON records, Pure-OM-2 source engines, Lean 4 proof, standalone Python verifier, receipts, and 100%-coverage SHA256SUMS.txt.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "constant-weight codes",
+      "Brouwer tables",
+      "BCH codes",
+      "coding theory",
+      "Lean 4",
+      "formal verification",
+      "Omega language",
+      "OMSC01",
+      "Blackwell GB10",
+      "extremal combinatorics"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 4fefcac996552b39ec70d2fae1c31a21f73357b5cb9b595ca82e87130dfba9e3 (x0=3d12be3d4b4ad673, root=280e80b8ac5ca504). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone Python 3, and live 48-SM GB10 silicon."
+  }
+}

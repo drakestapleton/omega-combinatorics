@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "First Four Certified Non-Lift Facet Orbits of the 11-Party (N=10, 1,023-Dimensional) Holographic Entropy Cone: 26,611,200 New Facets Proved in Pure Seeded Omega and Standalone Lean 4.36.0",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-03",
+    "version": "1.0.0",
+    "prereserve_doi": true,
+    "description": "Autonomous pure seeded Omega (OM-2) discovery and standalone zero-Mathlib Lean 4.36.0 formal verification of the first four certified, pairwise-S11-distinct, genuine 11-party (N=10, 1,023-dimensional) non-lift Holographic Entropy Cone (HEC_10) extreme facet orbits (NEW10_1..NEW10_4, |Stab_{S_11}|=6 S_3-symmetric, 26,611,200 new genuine 11-party facets, 1,126,400 verified hypercube contraction edges, including all-unit-coefficient NEW10_2). Proved in 41 standalone Lean 4.36.0 files (21,521 theorems, 12 broken-model negative controls, 0 warnings, 0 sorry, 0 native_decide, standard core axioms only) with exact realized rank 1,022/1,022 over Q, 3-node bit-exact 672-byte OMSC01 capsule parity, honest CPU-only execution, and zero Wolfram tools.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "affiliation": "AIEN",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "license": "apache-2.0",
+    "keywords": [
+      "Holographic Entropy Cone",
+      "N=10 Eleven-Party Facets",
+      "Contraction Map Proof",
+      "Lean 4",
+      "Pure Omega OM-2",
+      "Proof-Carrying Science"
+    ],
+    "notes": "Zero-Wolfram open oracles (Lean 4.36.0, omega-inspector, pure OM-2). Honest CPU-only (DGX Spark Grace, Apple Silicon, Raspberry Pi 5). AI tooling disclosed in manuscript."
+  }
+}

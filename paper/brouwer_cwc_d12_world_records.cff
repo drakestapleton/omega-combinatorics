@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these binary constant-weight code witnesses, Lean 4 proofs, or Pure-Omega collider sources, please cite this preprint."
+type: software
+title: "Three New Lower Bounds on Binary Constant-Weight Codes at Minimum Distance d=12: A(30,12,15)>=304, A(32,12,13)>=435, and A(32,12,15)>=630"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

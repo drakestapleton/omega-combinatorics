@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "The Extended Binary Golay Code G_24 ([24, 12, 8]) and Witt Steiner System S(5, 8, 24) in Zero-Mathlib, Zero-Classical.choice Constructive Lean 4.36.0 and Pure Seeded Omega",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Standalone zero-Mathlib, strictly constructive (zero Classical.choice) Lean 4.36.0 formalization and pure seeded OM-2 OMSC01 proof-carrying capsule certifying the Extended Binary Golay Code G_24 [24, 12, 8] across all 4,096 codewords (1 + 759 x^8 + 2576 x^12 + 759 x^16 + x^24), Witt Steiner System S(5, 8, 24) across all 287,661 octad pairs, exact G_23 Hamming perfection (4096 * 2048 = 2^23), 4 adversarial negative controls, and 3-node bit-exact capsule parity.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "license": "Apache-2.0",
+    "keywords": [
+      "Golay code",
+      "G_24",
+      "Steiner system S(5,8,24)",
+      "coding theory",
+      "perfect code",
+      "constructive mathematics",
+      "Lean 4",
+      "OMSC01",
+      "Omega"
+    ],
+    "notes": "AI Tooling Disclosure: M. Drake Stapleton is the sole human author. AI-assisted tooling was used for Lean 4 tactic drafting, pure-Omega verifier engineering, and literature cross-checking; all proofs and capsules were independently machine-checked by Lean 4.36.0 and native omc compilers."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "article",
+    "title": "The Optimal Golomb Ruler & Modular Singer Sidon Collider: Exact Exhaustive Classification of G(2)..G(11) and Cyclic q=6 (N=43) Projective-Plane Non-Existence via Pure-OM-2 Bit-Parallel Search",
+    "version": "1.0.1",
+    "publication_date": "2026-12-01",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Pure Omega", "OM-2", "Golomb Rulers", "Sidon Sets", "Singer Difference Sets", "Projective Planes", "Lean 4", "OMSC01"],
+    "description": "<p>Omega Principia Optimal Golomb Ruler &amp; Modular Singer Sidon Collider (100% pure seeded OM-2; zero Wolfram, zero C, zero libc, zero Python, zero floats). Exhaustively classifies optimal Golomb rulers G(2)=1, G(3)=3, G(4)=6, G(5)=11, G(6)=17, G(7)=25, G(8)=34, G(9)=44, G(10)=55 (counts 1,1,1,2,4,5,1,1,1 in 33 ms single-core ARM64 with 14/14 zero-pruning naive parity checks and loop_ovf=0) and G(11)=72 (0 at L=71, exact 2 canonical rulers at L=72 across 37,887,148 nodes in 62 ms on 20-core DGX Spark Grace, 611.1 Mnodes/s, with 20-way sharded k=10 parity), and exhaustively classifies modular Singer perfect difference sets normalized to {0,1} in Z/(q^2+q+1)Z for q=2..7 (counts 2,4,2,10,0,12 matching phi(N)/(3r) for prime powers, proving 0 solutions at q=6, N=43: cyclic projective plane of order 6 does not exist). Paired with an 184-instruction SM121 HMMA.16816.F32.BF16 kernel running genuine PG(2,7) Singer and G(8..11) incidence matrices (0/16,384 diffs in 32-lane warp simulator; live GB10 NOT_RUN) and 25/25 structural theorems in Lean 4.36.0 (proofs/GolombSidonRulerLaw.lean, 0 sorry, 0 native_decide, 6/6 broken-model negative controls). Sealed in bit-identical 672-byte OMSC01 capsule golomb_sidon_ruler_collider.omp (x0=0x675d6bb65c73d515, root=0xc6fd74d95cd5bced).</p>"
+  }
+}

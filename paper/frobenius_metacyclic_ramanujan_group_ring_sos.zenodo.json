@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "title": "Non-Abelian Group-Ring Z[G] Square-Root Sum-of-Squares Spectral Certification for a Four-Graph Frobenius Metacyclic Ramanujan Tower",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I introduce an O(|G|)-size zero-float Non-Abelian Group-Ring Z[G] Square-Root Sum-of-Squares (SOS) spectral certification framework and certify a 4-graph Frobenius metacyclic 4-regular non-bipartite Ramanujan tower F_p |x_a Z_3 (p in {13, 19, 31, 37}, orders n = 39, 57, 93, 111, up to 3.17x above the exact Abelian circulant ceiling R_circ^nb(4) = 35; SOS margins 3.59x, 3.15x, 2.84x, 2.16x). Formally proved in standalone zero-Mathlib Lean 4.36.0 (Wave7FrobeniusRamanujan.lean: 13 decls, 0 sorry, 0 native_decide, 4 neg_ctrl_*) and sealed into a 3-node bit-exact 672B pure seeded OM-2 OMSC01 capsule (X0=0xf509de47f09dde1d, ROOT=0xdb5ddb0000f16a24, SHA-256 28aa0fc151e18cb98c3a3ebcea8ed1e27786aaa88b475b97d74c08bf5fe9ce0d). AI Tooling Disclosure: I am the sole human author; I used an AI research assistant for pure seeded OM-2 solver/verifier authoring, Lean 4.36.0 proof scripting, and verification automation, and independently machine-verified every mathematical claim.",
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111"}],
+    "keywords": ["Ramanujan graphs", "Frobenius groups", "group ring", "sum-of-squares certificates", "spectral graph theory", "Lean 4", "Omega Principia", "OMSC01"],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+# `omega-inspector` Audit Receipt — `closed_tour_first_dbtsp_64v_v28`
+
+- **Witness Engine:** `src/omsci_closed_tour_first_dbtsp_64v_v28.om` — `omega-inspector scan --strict --json`: `rc=0`, `verdict=CLEAN`, `functions=51`, `edges=84`, `max_regs=14`, `reg_over=0`, `param_over6=0`, `decl_after_fn=0`, `nested_new=0`, `unbounded_while=0`, `witt_xor_guard=0`, `call_cycles=0`.
+- **Fail-Closed Publisher:** `src/omsci_closed_tour_first_dbtsp_64v_v28_publish.om` — `omega-inspector scan --strict --json`: `rc=0`, `verdict=CLEAN`, `functions=16`, `edges=23`, `max_regs=14`, `reg_over=0`, `param_over6=0`, `decl_after_fn=0`, `nested_new=0`, `unbounded_while=0`, `witt_xor_guard=0`, `call_cycles=0`.
+- **672-Byte `OMSC01` Capsule:** `paper/closed_tour_first_dbtsp_64v_v28.omp`
+  - `omh08_x0`: `0x7f74b876cfaf6a8e`
+  - `root_digest`: `0xc4f9b3c7ed7bf2d6`
+  - `omega-inspector verify-capsule`: `rc=0 PASS`
+  - 1-bit tamper at byte 192: `rc=61 FAIL` (`omsci_closed_tour_first_dbtsp_64v_v28_publish` emits `0` bytes, `rc=61`)
+  - 3-Node Bit-Exact SHA-256 (Apple Silicon MacBook `a64macos` == DGX Spark Grace `aarch64` == Raspberry Pi 5 `hub` `aarch64`; witness `.out` `b15fb489c715ba99da26459f4d8fcb76a66e9b295f351fb231d690a2a50136c3`):
+    `6a7b26f89b3169872f68308a50b562257b5a351472dea5ab5b0ee2afc17a874d`
+- **Lean 4.36.0 Verification:** `proofs/ClosedTourFirstDbtsp64Law.lean` (`2be2d635defa20a2584b34837ab0fc7f2cd4a35ac9e002e876cf3d288b96bb4d`)
+  - Standalone zero-Mathlib build: `elan run leanprover/lean4:v4.36.0 lean proofs/ClosedTourFirstDbtsp64Law.lean` & `lake env lean` (Lean 4.32.2) (`rc=0`, `2,748` lines, `103` unique theorems incl. `20` negative controls, `sorry_count: 0`, `native_decide_count: 0`, `0` custom axioms)
+  - #print axioms: [propext, Classical.choice, Quot.sound] (all 103/103 audited declarations strictly subsets of `[propext, Classical.choice, Quot.sound]`, `48` axiom-free under Lean 4.36.0 / `49` under 4.32.2, zero custom axioms)
+  - `broken_model_controls`: `20/20` refuted (`neg_ctrl_unverified_closed_tour_first_breaks_soundness`, `neg_ctrl_dropping_arc_branch_fallthrough_causes_fn`, `neg_ctrl_closed_tf_cost_exceeding_dmin_branches_no_savings`, `neg_ctrl_zero_dmin_infeasible_no_closed_tf_savings`, `neg_ctrl_unsound_phase1_screen_breaks_two_phase_exactness`, `neg_ctrl_min_inout_branching_missing_incoming_arc_causes_fn`, `neg_ctrl_outgoing_only_branching_suboptimal_vs_min_inout`, `neg_ctrl_n64_naive_vertex_split_overflows_u64`, `neg_ctrl_symbreak_unsound_on_asymmetric_digraph`, `neg_ctrl_b6_cannot_supersede_b7_any_suite`, `neg_ctrl_b7_h120_pooled_1013x_residual_vs_incomplete_b2`, `neg_ctrl_b7_h120_sixteen_timeouts_ten_at_n64`, `neg_ctrl_b7_r26_seven_timeouts_and_idx78_common_n64_tmo`, `neg_ctrl_b7_higher_infeas_and_nodes_from_harder_solves`, `neg_ctrl_b2_incomplete_all_three_suites`, `neg_ctrl_b6_r26_slower_than_b2_and_h120_n64_below_b2`, `neg_ctrl_v28_boundary_raw_turing_negative_and_65_misses`, `neg_ctrl_ref_v17_loses_6t_mdl_to_v20star_v28`, `neg_ctrl_lemma2_memorizer_nonpositive_v28`, `neg_ctrl_shuffled_null_world_nonpositive_v28`)
+- **PDF Layout:** `tectonic` build of `paper/closed_tour_first_dbtsp_64v_v28.tex` -> `paper/closed_tour_first_dbtsp_64v_v28.pdf` (`OVERFULL_HBOX: 0`, `PRONOUN_CHECK_TEX: 0`, `PRONOUN_CHECK_ZND: 0`).

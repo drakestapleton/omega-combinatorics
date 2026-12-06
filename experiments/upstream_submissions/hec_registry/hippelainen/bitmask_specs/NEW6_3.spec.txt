@@ -1,0 +1,56 @@
+ORBIT_ID: NEW6_3
+PAPER: #69
+DOI: 10.5281/zenodo.24732554
+N: 6  PARTIES: 7 (A..F + purifier O)
+HASH: 0x9819de945bdca5aa
+VERIFICATION_TIER: lean4_full_rank_facet
+LEAN_CERT: proofs/HecN6SevenFacets/NewHEC6Facet_3.lean
+M_LHS: 12  N_RHS_SPLIT: 21  LHS_WEIGHT: 18  MAX_COEFF: 3
+STAB_SIZE: 1  ORBIT_SIZE: 5040  HYPERCUBE_EDGES: 24576
+MAP_BIN: hippelainen/maps_bin/NEW6_3_map.bin  SHA256: 337a863f86b798e44c9b181139b9e0e99d9247ac981af4e41fa99563d0435401
+
+[LHS_TERMS] idx bitmask alpha subset
+   0  0x0005  1  AC
+   1  0x000e  1  BCD
+   2  0x0016  1  BCE
+   3  0x001a  1  BDE
+   4  0x0034  2  CEF
+   5  0x000f  1  ABCD
+   6  0x0027  2  ABCF
+   7  0x002b  3  ABDF
+   8  0x0033  3  ABEF
+   9  0x002d  1  ACDF
+  10  0x0039  1  ADEF
+  11  0x002e  1  BCDF
+
+[RHS_TERMS_SPLIT] idx bitmask beta subset
+   0  0x0001  1  A
+   1  0x0004  1  C
+   2  0x0006  1  BC
+   3  0x000a  1  BD
+   4  0x0012  1  BE
+   5  0x000c  1  CD
+   6  0x0014  1  CE
+   7  0x0024  1  CF
+   8  0x0030  1  EF
+   9  0x000b  1  ABD
+  10  0x0023  1  ABF
+  11  0x0023  1  ABF
+  12  0x0029  1  ADF
+  13  0x0031  1  AEF
+  14  0x003a  1  BDEF
+  15  0x002f  1  ABCDF
+  16  0x002f  1  ABCDF
+  17  0x002f  1  ABCDF
+  18  0x0037  1  ABCEF
+  19  0x0037  1  ABCEF
+  20  0x003b  1  ABDEF
+
+[PARTY_BOUNDARY_ROWS] party x_p_hex y_p_hex
+  A  0x07e1  0x1fbe01
+  B  0x09ee  0x1fce1c
+  C  0x0a77  0x0f80e6
+  D  0x0eaa  0x13d228
+  E  0x051c  0x1c6150
+  F  0x0fd0  0x1ffd80
+  O  0x0000  0x000000

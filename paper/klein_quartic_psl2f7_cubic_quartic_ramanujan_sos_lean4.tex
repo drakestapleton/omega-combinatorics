@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\title{\textbf{Klein Quartic Simple Group $\mathrm{PSL}_2(\mathbb{F}_7)$ ($n = 168$): Universal Non-Bipartiteness of Simple-Group Cayley Graphs and Strictly Zero-Axiom $\mathbb{Z}[\mathrm{PSL}_2(\mathbb{F}_7)]$ Cubic ($12.0\times$ Circulant Barrier) and Quartic ($4.8\times$ Circulant Barrier) Ramanujan SOS Certificates in Lean 4.36.0}}
+\author{M. Drake Stapleton\\ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+I establish the largest non-abelian simple-group $\mathbb{Z}[G]$ sum-of-squares (SOS) Ramanujan spectral-gap certificates in my program: exact integer group-ring SOS certificates for both cubic ($d = 3$) and quartic ($d = 4$) Cayley graphs on the Klein quartic simple group $\mathrm{PSL}_2(\mathbb{F}_7)$ of order $n = 168$---exceeding the non-bipartite circulant Ramanujan barriers $R_{\mathrm{circ}}^{\mathrm{nb}}(3) = 14$ by $12.0\times$ and $R_{\mathrm{circ}}^{\mathrm{nb}}(4) = 35$ by $4.8\times$. In \texttt{proofs/Wave38KleinQuarticPSL2F7RamanujanSOS.lean} ($10$ theorems/lemmas, $7$ strictly zero-axiom declarations, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, zero custom axioms, zero Mathlib), I prove \texttt{simple\_group\_cayley\_never\_bipartite} showing that every Cayley graph on any finite group with no nontrivial homomorphism to $\mathbb{Z}_2$ (every finite non-abelian simple group) is strictly non-bipartite, prove the universal Gershgorin / pairwise AM-GM positivity bridge, certify with zero axioms the cubic Ramanujan SOS margin $R_3[\mathrm{id}] = 2{,}003{,}774 > 878{,}294$ ($2.281\times$ margin at $K=2000, B=8$, $\lambda_{\max} \approx 2.655442 < 2\sqrt{2}$) and the quartic Ramanujan SOS margin $R_4[\mathrm{id}] = 2{,}403{,}743 > 547{,}928$ ($4.387\times$ margin at $K=2000, B=12$, $\lambda_{\max} \approx 3.288246 < 2\sqrt{3}$), and prove four strictly zero-axiom negative controls. The companion pure \texttt{OM-2} verifier reproduces a bit-exact 672-byte \texttt{OMSC01} capsule across Apple Silicon macOS, NVIDIA DGX Spark Grace \texttt{aarch64}, and Raspberry Pi 5 \texttt{aarch64}.
+\end{abstract}
+
+\noindent\textbf{AI Tooling Disclosure.} I am the sole human author of this manuscript and its mathematical program. I used AI-assisted tooling for group-ring SOS certificate search, Lean 4 tactic drafting, and pure-Omega verifier engineering; every theorem, negative control, and binary capsule was independently machine-checked by the Lean 4.36.0 kernel and native \texttt{omc} compilers, and no AI system is listed as a co-author.
+
+\section{Main Theorems Proved in Zero-Mathlib Lean 4.36.0}
+All $10$ declarations live in \texttt{proofs/Wave38KleinQuartic\allowbreak PSL2F7RamanujanSOS.lean} ($7$ strictly zero-axiom):
+\begin{table}[h]
+\centering
+\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{4.6cm}p{2.5cm}p{5.1cm}p{1.9cm}}
+\toprule
+Declaration & Scope & Certified Property & Axioms \\
+\midrule
+\texttt{simple\_group\_cayley\_never\_\allowbreak bipartite} & $\forall$ simple $G, S$ & No nontrivial $G \to \mathbb{Z}_2 \implies \mathrm{Cay}(G, S)$ is never bipartite & \texttt{[propext]} \\
+\texttt{gershgorin\_pair\_amgm} & Universal & Pairwise AM-GM diagonal dominance $\implies$ PSD positivity & Standard core \\
+\texttt{cert\_psl2f7\_cubic\_ramanujan\_sos} & $n=168, d=3$ & $12.0\times$ circulant barrier; $R_3[\mathrm{id}]=2{,}003{,}774 > 878{,}294$ ($2.281\times$) & Zero axioms \\
+\texttt{cert\_psl2f7\_quartic\_ramanujan\_sos} & $n=168, d=4$ & $4.8\times$ circulant barrier; $R_4[\mathrm{id}]=2{,}403{,}743 > 547{,}928$ ($4.387\times$) & Zero axioms \\
+$4$ \texttt{neg\_ctrl\_*} declarations & Broken models & Non-abelian check, $B=7$ cubic fail, $B=10$ quartic fail, $\mathbb{Z}_2$ bipartite & Zero axioms \\
+\bottomrule
+\end{tabular}
+\caption{Zero-Mathlib Lean 4.36.0 theorems and zero-axiom SOS certificates in \texttt{Wave38KleinQuarticPSL2F7RamanujanSOS.lean}.}
+\end{table}
+
+\section{Pure Seeded OM-2 Capsule and 3-Node Bit-Exact Parity}
+The pure seeded \texttt{OM-2} verifier \texttt{src/omsci\_klein\_quartic\_\allowbreak psl2f7\_cubic\_quartic\_ramanujan\_sos\_lean4.om} passes \texttt{omega-inspector scan --strict --json} with verdict \texttt{CLEAN} (\texttt{rc=0}, \texttt{max\_regs=14}, \texttt{reg\_over=0}), constructs $\mathrm{PSL}_2(\mathbb{F}_7)$ ($168$ elements) and its multiplication/inverse tables from scratch, verifies both $168 \times 168$ group-ring SOS convolutions, and passes all $4/4$ negative controls. Native compilation across Apple Silicon macOS (\texttt{a64macos}), DGX Spark Grace (\texttt{aarch64}), and Raspberry Pi 5 (\texttt{aarch64}) emits the bit-exact 672-byte capsule \texttt{paper/klein\_quartic\_psl2f7\_cubic\_\allowbreak quartic\_ramanujan\_sos\_lean4.omp}. \texttt{omega-inspector verify-capsule} returns \texttt{rc=0} on the authentic capsule and \texttt{rc=61} under a 1-bit flip at byte 192. Scope: CPU-only verification (\texttt{GPU Scope: NOT\_RUN}).
+
+\end{document}

@@ -1,0 +1,10 @@
+# Three-Node Bit-Exact Pure-OM-2 Capsule Parity Receipt
+# Target: hec_n10_first_orbits (672-byte OMSC01 capsule, CPU-only)
+# Timestamp: 2026-12-03 CST
+
+MACBOOK_A64MACOS_SHA256=af0a8ceb6ef87d156f1a96935e46ea2a6c5ca372a9c2188dbbbc8fdca2899017
+SPARK_AARCH64_SHA256=af0a8ceb6ef87d156f1a96935e46ea2a6c5ca372a9c2188dbbbc8fdca2899017
+PI5_HUB_AARCH64_SHA256=af0a8ceb6ef87d156f1a96935e46ea2a6c5ca372a9c2188dbbbc8fdca2899017
+X86LINUX_CROSS_COMPILE=PASS (bytes=185189, /tmp/omsci_hec_n10_x86: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, no section header)
+OMEGA_INSPECTOR_VERIFY_CAPSULE={"tool":"omega-inspector","command":"verify-capsule","rc":0,"verdict":"PASS","omh08_x0":"0x0eee04ec0ece9987","root_digest":"0x2c62b3c37985866e"}
+THREE_NODE_BIT_EXACT_PARITY=PASS

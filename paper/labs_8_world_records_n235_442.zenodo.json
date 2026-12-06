@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "Eight New World Records for the Low Autocorrelation Binary Sequences (LABS) Problem Across N in [235, 442], Highlighted by a Skew-Symmetric N = 235 Witness Achieving Merit Factor F = 9.1889 > 9.18",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting 8 strictly improved General LABS world records across N in {235, 376, 377, 378, 380, 404, 416, 442} (cumulative energy reduction -1,260), highlighted by a skew-symmetric odd N=235 witness achieving E=3005 < 3101 (F=9.1889 > 9.18, beating Brest-Boskovic arXiv:2011.00068), a -416 energy drop at N=378 (E=9621 < 10037), and a skew-symmetric -280 drop at odd N=377 (E=9388 < 9668). Discovered in 100% Pure Seeded Omega (OM-2), certified by zero-Mathlib zero-axiom Lean 4.36.0 (LabsWorldRecordsW5.lean, 14 theorems, 6 neg_ctrl, 0 axioms, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 HMMA verification (diffs=0, 884,736 B payload, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["LABS", "low autocorrelation binary sequences", "merit factor", "skew-symmetric", "combinatorial optimization", "Lean 4", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 987f854fb0fa520ffa0fc23cf79189a47243a9d53a5d88aa1dbfb4721d3368b0 (x0=d29119747bf449a3, root=5d007e560ef9bc00). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

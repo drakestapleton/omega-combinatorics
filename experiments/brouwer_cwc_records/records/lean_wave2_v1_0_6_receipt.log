@@ -1,0 +1,24 @@
+Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'BrouwerCwcD12Wave2WorldRecords.hammingDist_add_two_overlap' depends on axioms: [propext, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.xor_coset_isometry' depends on axioms: [propext, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.bch32_min_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.bch_extension_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.direct_chunk_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_32_12_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_32_12_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_30_12_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_30_12_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_32_12_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_29_12_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_29_12_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_29_12_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_28_12_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.world_record_A_27_12_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.neg_ctrl_duplicate_word' depends on axioms: [propext]
+'BrouwerCwcD12Wave2WorldRecords.neg_ctrl_wrong_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.neg_ctrl_distance_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.neg_ctrl_out_of_range_bit' depends on axioms: [propext, Quot.sound]
+'BrouwerCwcD12Wave2WorldRecords.neg_ctrl_corrupted_champion_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT_CODE=0

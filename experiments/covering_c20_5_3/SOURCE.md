@@ -1,0 +1,25 @@
+# `C(20,5,3)` Published Bound & Provenance
+
+- **Date Checked:** `2026-12-04`
+- **Problem:** Covering design `C(20,5,3)` — 20 people numbered `0..19`, 5 distinct people per meeting, every one of the $\binom{20}{3} = 1{,}140$ trios must appear together in at least one meeting.
+- **Best Verified Published Upper Bound:** **`133` meetings**
+  - **Source:** La Jolla Coverings Repository (LJCR), Dan Gordon's permanent Zenodo archive:
+    - Concept DOI: `https://doi.org/10.5281/zenodo.10779736`
+    - Version checked: `1.2.1` (Zenodo record `24119701`, updated `2026-11-10`, database frozen March 2026)
+    - Files: `coverdata.json` and `covers.json` (`https://zenodo.org/api/records/24119701/files/covers.json/content`)
+    - GitHub mirror checked: `https://github.com/dmgordo/LJCR` (`coverings/coverdata.json`)
+  - **Attribution & Date in LJCR:** `"Nurmela-Ostergard symmetric covering"`, `1997-10-31`
+  - **Prior LJCR Upper-Bound History:**
+    - `145` — JCD article (`1996-11-14`)
+    - `137` — Floyd L. Oats, simulated evolution (`1997-07-10`)
+    - `135` — Rade Belic (`1997-08-06`)
+    - `133` — Nurmela-Östergård symmetric covering (`1997-10-31`)
+- **Recorded Lower Bound in LJCR:** **`124`**
+  - Derived covering bound: $C(20,5,3) \ge \lceil \frac{20}{5} C(19,4,2) \rceil = 4 \cdot 31 = 124$.
+  - Schönheim lower bound: $\lceil \frac{20}{5}\lceil \frac{19}{4}\lceil \frac{18}{3}\rceil\rceil\rceil = 116$.
+- **Secondary Repository Check Note:**
+  - `https://dmgordon.org/covering-designs/` (updated `2026-11-13`) notes that Giovanni Acerbi's `https://coveringrepository.com` may carry newer improvements beyond the March 2026 LJCR freeze. Direct automated HTTP access to `https://coveringrepository.com` returned a Cloudflare WAF block (`Ray ID: a64f19cf7db11b3f`), which was not bypassed. Open web, arXiv, GitHub, and Zenodo literature searches on `2026-12-04` found no substantiated published schedule below `133`.
+- **Re-indexing Note:**
+  - LJCR `covers.json` indexes points `1..20` (`published_ljcr_133_raw.json`).
+  - `published_ljcr_133.txt` subtracts `1` from each point to match the `0..19` convention, with each 5-person meeting sorted ascending.
+- **Target:** `132` meetings (1 below verified `133`).

@@ -1,0 +1,91 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.68in,columnsep=0.22in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,xcolor,tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\definecolor{omNavy}{HTML}{1B365D}
+\definecolor{omTeal}{HTML}{0F766E}
+\definecolor{omTint}{HTML}{F4F7FA}
+\hypersetup{colorlinks=true,linkcolor=omNavy,citecolor=omTeal,urlcolor=omNavy}
+\emergencystretch=3em
+\sloppy
+\newtheorem{theorem}{Theorem}
+\newcommand{\skepticbox}[2]{\noindent\begin{tikzpicture}\node[draw=omNavy,fill=omTint,line width=0.8pt,rounded corners=3pt,inner sep=6pt,text width=\dimexpr\columnwidth-14pt\relax]{{\small\bfseries\color{omNavy}#1}\par\vspace{3pt}{\footnotesize #2}};\end{tikzpicture}\par\vspace{4pt}}
+\title{\textbf{\color{omNavy}Verifiable Private AI \& Agent Cryptographic Flight Recorders: HES-128 BFV, Goldilocks $F_{p^2}$ FRI ZK-STARKs, and Sub-105~KiB Zero-C Execution}}
+\author{M. Drake Stapleton\\AIEN (Omega Principia) \texttt{<drake@aienos.com>} \quad ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Regulated enterprises, hospitals, and financial institutions need to execute AI risk models and autonomous agents over sensitive records without disclosing private inputs, while still delivering compact, regulator-auditable cryptographic proof of which exact authorized model and safety firewall ran. I build, formally prove, and release \texttt{omega-blackbox-zk}, a zero-dependency pure seeded \texttt{OM-2} cryptographic flight recorder compiling to a single $106{,}600$~B ($104.1$~KiB) static ARM64 ELF binary (zero C, zero \texttt{libc}, zero OpenSSL, zero CUDA, zero Python). The pipeline unites three audited layers: (1)~a wire-speed \texttt{omega-blackbox} agent policy firewall enforcing \texttt{ALLOW}/\texttt{BLOCK} rules with a FIPS~180-4 SHA-256 chain from genesis ($\texttt{0x00}^{32}$) and authorized model/policy hash commitments; (2)~an exact \textbf{HES~v1.1 128-bit RLWE BFV} blind private-scoring engine ($N=4096$, $\log_2 Q = 108 \le 109$, $\text{Depth}=2$, $t=257$, full RNS CRT + NTT + relinearization, $0$ decryption mismatches across all $4{,}096$ slots, $51$-bit Depth-2 noise budget); and (3)~a post-quantum \textbf{Goldilocks $F_{p^2}$ FRI ZK-STARK} prover and standalone verifier producing a $279{,}360$~B \texttt{OMFR01} flight-recorder receipt (\texttt{conjectured\_soundness\_bits}=128, \texttt{proven\_johnson\_bits}=104 $\ge 100$, standalone verification in $97.5$~ms on DGX Spark and $112.5$--$114.7$~ms on Apple Silicon) with $5/5$ end-to-end 1-bit tamper controls rejected. I explicitly separate bit-exact 3-node CPU cryptographic execution (Apple Silicon, DGX Spark Grace, Raspberry Pi~5) from live 48-SM driverless Blackwell GB10 SM121 VFIO silicon, where \texttt{OMMA.SF.SP.168128} NVFP4 2:4-sparse verification tiles packed from the real $294{,}912$~B BFV witness achieve $944.688$~TFLOP/s ($0.944$~PFLOP/s, \texttt{FULL\_WORKLOAD\_GPU\_PASS}, \texttt{XID\_DELTA=0}, \texttt{nvidia\_mods=0}). Every core soundness bound is machine-checked in Lean~4.36.0 ($12/12$ theorems, $6/6$ broken-model refutations, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, axioms \texttt{[propext, Quot.sound]}), and an independent zero-dependency skeptic verifier re-checks all receipts and tamper controls in $2.28$~ms.
+\end{abstract}
+
+\section{Architecture and Cryptographic Guarantees}
+Figure~\ref{fig:arch} illustrates the four-stage \texttt{omega-blackbox-zk} flight-recorder pipeline implemented in \texttt{src/\allowbreak omsci\_pfr\_private\_ai\_zk.om} (164 functions, \texttt{omega-inspector} \texttt{CLEAN}, \texttt{max\_regs=15}, \texttt{reg\_over=0}).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.34cm and 0.28cm,
+  box/.style={rectangle,rounded corners=2.5pt,draw=omNavy,fill=omTint,minimum height=0.62cm,minimum width=1.65cm,align=center,font=\scriptsize\bfseries,text=omNavy},
+  arr/.style={-{Stealth[length=4pt]},thick,omTeal}
+]
+  \node[box] (fw) {\texttt{omega-blackbox}\\Policy + SHA-256};
+  \node[box,right=of fw] (fhe) {\texttt{OMFHE} BFV\\$N{=}4096$, Depth 2};
+  \node[box,below=of fhe] (zk) {\texttt{OMZK} STARK\\$F_{p^2}$, 279~KB};
+  \node[box,below=of fw] (gpu) {GB10 SM121\\944.7~TFLOP/s};
+  \draw[arr] (fw) -- node[above,font=\tiny]{commit} (fhe);
+  \draw[arr] (fhe) -- node[right,font=\tiny]{witness} (zk);
+  \draw[arr] (fhe) -- node[left,font=\tiny,xshift=-2pt]{294~KB} (gpu);
+  \draw[arr] (zk) -- node[below,font=\tiny]{audit} (gpu);
+\end{tikzpicture}
+\caption{Pure-\texttt{OM-2} Verifiable Private AI Flight Recorder architecture. CPU exact BFV+STARK is bit-exact across 3 ARM64 nodes; GB10 SM121 runs NVFP4 witness-tile verification.}
+\label{fig:arch}
+\end{figure}
+
+\textbf{Layer 1 (Agent Policy Firewall).} Every agent action is evaluated against deterministic \texttt{ALLOW}/\texttt{BLOCK} rules (for example, benign clinical scoring returns \texttt{ALLOW} with \texttt{rc=0}, while secret exfiltration returns \texttt{BLOCK} \texttt{SECRET\_EXFIL} with \texttt{rc=2}). Decisions are chained by FIPS~180-4 SHA-256 from genesis $\texttt{0x00}^{32}$ alongside immutable \texttt{model\_hash} and \texttt{policy\_hash} commitments.
+
+\textbf{Layer 2 (HES v1.1 128-bit RLWE BFV).} Following Albrecht et al.~(2018) Homomorphic Encryption Standard v1.1 Table~1 ($\sigma=3.2$, ternary secret), I instantiate $N=4096$ (strictly clearing the $N\ge 4096$ floor for $\text{Depth}\ge 2$), $\log_2 Q = 108 \le 109$, plaintext modulus $t=257$, full RNS CRT + NTT + relinearization. On CPU, Depth-1 evaluation runs in $247$~ms ($69$-bit noise budget) and Depth-2 polynomial risk scoring runs in $124$~ms ($51$-bit remaining noise budget) with $0$ decryption mismatches across all $4{,}096$ SIMD slots, emitting the $294{,}912$~B witness \texttt{private\_ai\_fhe\_witness.bin}.
+
+\textbf{Layer 3 (Goldilocks $F_{p^2}$ FRI ZK-STARK).} Over the Goldilocks base field $p = 2^{64} - 2^{32} + 1$ with quadratic extension $F_{p^2} = F_p[u]/(u^2-7)$ (128-bit verifier challenges), Poseidon2 sponge, \texttt{trace\_n}=256, \texttt{lde\_n}=8192, blowup factor $B=16$, $9$ FRI rounds, $q=44$ queries, and $g=16$ PoW grinding bits, I report both soundness floors explicitly:
+\[
+\text{conjectured} = \min(128,\; 44\cdot 4 + 16) = 128\text{ bits},
+\]
+\[
+\text{proven Johnson} = \min(128,\; 44\cdot 2 + 16) = 104\text{ bits} \ge 100.
+\]
+The sealed \texttt{OMFR01} receipt is $279{,}360$~B ($192$~B header + $279{,}168$~B \texttt{OMZK01} STARK proof), proved in $2.17$~s and verified standalone in $97.5$~ms (DGX Spark), $112.5$--$114.7$~ms (Apple Silicon), and $212.7$~ms (Raspberry Pi~5).
+
+\section{Standing Baseline vs.\ This Work \& CPU/GPU Scope}
+Table~\ref{tab:cmp} contrasts conventional multi-megabyte C++/CUDA private-AI stacks against my single-binary pure-\texttt{OM-2} flight recorder. To maintain strict scientific honesty, I separate CPU and GPU execution scopes explicitly: exact HES-128 $N=4096$ Depth-2 BFV RNS+NTT+relinearization and Goldilocks $F_{p^2}$ FRI STARK proving/verification execute bit-identically on CPU across all three ARM64 nodes (identical SHA-256 across witness, \texttt{OMFR01} receipt, STARK proof, and 672~B \texttt{.omp} capsule), whereas the live 48-SM driverless Blackwell GB10 SM121 VFIO collider (\texttt{src/\allowbreak omsci\_pfr\_private\_ai\_zk\_gb10.om}, \texttt{omega-inspector} \texttt{CLEAN}) packs the real $294{,}912$~B BFV witness into \texttt{OMMA.SF.SP.168128} NVFP4 2:4-sparse tensor-core verification tiles (\texttt{payload\_bytes=524288}, $944.688$~TFLOP/s peak, \texttt{fault=0x0}, \texttt{nvidia\_mods=0}, \texttt{gpu\_vs\_cpu\_parity\_diffs=0}, \texttt{XID\_DELTA=0}, \texttt{FULL\_WORKLOAD\_GPU\_PASS}). I do not conflate this NVFP4 tensor-core witness collider with GPU-native RNS NTT arithmetic.
+
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+\textbf{Dimension} & \textbf{Standing 2026} & \textbf{This Work} & \textbf{Status} \\
+\midrule
+Binary & Multi-MB C++ & $106{,}600$~B ELF & Zero C \\
+BFV & HES $N{\ge}4096$ & $N{=}4096,\log_2 Q{=}108$ & 128b PASS \\
+STARK & $F_{p^2},\text{John.}{\ge}100$b & 128b / 104b John. & 279.4~KB \\
+Tamper & Ad-hoc tests & $5/5$ 1-bit check & 100\% rej. \\
+Proof & Unverified C++ & Lean~4.36 (12 thms) & 0 sorry \\
+GB10 & CUDA driver & VFIO 944.7~TF/s & XID 0 \\
+\bottomrule
+\end{tabular}
+\caption{Standing 2026 baselines (Albrecht et al.\ HES v1.1; FRI STARK) vs.\ \texttt{omega-blackbox-zk}.}
+\label{tab:cmp}
+\end{table}
+
+\section{Formal Lean 4.36.0 Proofs \& Tamper Controls}
+In \texttt{proofs/\allowbreak PfrPrivateAiZk.lean} (independently checked by Spark Lean~4.36.0 with $0$ warnings, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, axioms strictly subset of \texttt{[propext, Quot.sound]}), I prove $12/12$ theorems including universal semantic invariants (\texttt{bfv\_exact\_rounding\_recovery}, \texttt{stark\_soundness\_monotone\_queries}, \texttt{firewall\_block\_on\_nonzero\_rule}, \texttt{flight\_binding\_soundness}), concrete parameter compliance (\texttt{omfhe\_params\_clear\_hes128}, \texttt{omzk\_params\_clear\_stark128}), and $6/6$ formal broken-model refutations (\texttt{neg\_ctrl\_1\_n2048\_depth2\_refuted} through \texttt{neg\_ctrl\_6\_tampered\_decision\_bit\_refuted}) proving that under-sized rings ($N=2048$ at Depth~2), excessive $\log_2 Q$, base-field challenges, sub-100-bit Johnson bounds, and tampered decisions are formally refuted.
+
+End-to-end runtime tamper tests flip 1~bit in each of five fields—\texttt{model\_hash}, \texttt{policy\_hash}, \texttt{decision\_bit}, encrypted BFV ciphertext witness, and STARK FRI proof—and verify $5/5$ fail-closed rejection (\texttt{rc != 0}). All four binary artifacts achieve bit-identical SHA-256 across MacBook Apple Silicon, DGX Spark Grace, and Raspberry Pi~5 (672~B capsule SHA-256 \texttt{45979fc5...891e}, \texttt{omega-inspector verify-capsule} \texttt{rc=0 PASS}, 1-bit tamper \texttt{rc=61}).
+
+\skepticbox{2-Second Independent Skeptic Verification}{Run \texttt{python3 verify\_private\_ai\_zk\_skeptic.py} (attached to this Zenodo record; zero external dependencies, shares zero code with the author) to re-check all SHA-256 digests, HES-128 / FRI soundness bounds, and $5/5$ tamper controls in $2.28$~ms.}
+
+\section{Scope and AI Tooling Disclosure}
+This work certifies a complete single-layer/Depth-2 BFV private scoring + FRI STARK flight-recorder pipeline at 128-bit HES~v1.1 and 104-bit proven Johnson soundness; deeper multi-layer transformer FHE bootstrapping remains outside scope. \textbf{AI Tooling Disclosure:} Lean~4 formalizations, pure-\texttt{OM-2} implementations, 3-node parity checks, and deterministic \LaTeX\ emission via \texttt{src/\allowbreak omsci\_pfr\_private\_ai\_zk\_publish.om} were performed with AI tooling inside Omega Principia; M.~Drake Stapleton is the sole human author.
+
+\vspace{0.4em}\noindent\footnotesize\texttt{OMSC01 Capsule: x0=0x48ce9189a553c78f | root=0xea4700f4193527cb | 3-Node Bit-Exact | Lean 4.36.0: 12/12 PASS}
+\end{document}

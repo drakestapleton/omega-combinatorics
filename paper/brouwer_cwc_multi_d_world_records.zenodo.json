@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "title": "Four New Lower Bounds on Binary Constant-Weight Codes at Minimum Distances d=8 and d=10: A(28,8,14)>=6398, A(27,8,12)>=3396, A(30,10,15)>=1523, and A(31,10,14)>=1781 via Live 48-SM Blackwell GB10 Search and Zero-Mathlib Lean 4.36.0 Formal Proofs",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-06",
+    "version": "1.0.1",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111",
+        "affiliation": "AIEN"
+      }
+    ],
+    "description": "Self-contained OMSC01 formal proof and witness deposit (Version 1.0.1) establishing 4 strictly improved lower bounds on binary constant-weight codes at minimum distances d=8 and d=10: A(28,8,14)>=6398 (+6 vs live Brouwer 6392^Cha), A(27,8,12)>=3396 (+3 vs live Brouwer 3393^Mea, improving v1.0.0's 3395 by +1), A(30,10,15)>=1523 (+65 vs live Brouwer 1458), and A(31,10,14)>=1781 (+4 vs live Brouwer 1777^Mea), totaling +78 codewords across 13,098 codewords and 28,972,806 unordered pairs. Discovered and Gram-matrix verified in 100% Pure Seeded OM-2 on live 48-SM NVIDIA Blackwell GB10 silicon over driverless ARM SMMUv3/VFIO (FULL_WORKLOAD_GPU_PASS, HMMA.16816.F32.BF16, payload_bytes=4194304, gemm_shape=1024x1024x32, diffs=0, XID_DELTA=0; zero C, zero GCC, zero CUDA, zero Wolfram). Formally verified in zero-Mathlib Lean 4.36.0 (BrouwerCwcMultiDWorldRecords.lean, 421 theorems across 59 modules, 0 sorry, 0 native_decide, standard core axioms only, 6/6 broken-model negative controls refuted) and sealed in a 3-node bit-exact 672-byte OMSC01 capsule (SHA-256 df0c40b5d2bad8b86cbf2f7b6455e327afedb8dcbb9fdafc3c437323ee074e28, x0=0x1e3a251a1638f6af, root=0xa01dbbf0d222343a). Includes raw 0/1 codeword files, Brouwer $BASE=16 hex exports, JSON records, Pure-OM-2 sources, all 59 Lean 4 proof modules, standalone verifier, REPRODUCE.md, and SHA256SUMS.txt.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "constant-weight codes",
+      "Brouwer tables",
+      "Golay code",
+      "Steiner system",
+      "coding theory",
+      "Lean 4",
+      "formal verification",
+      "Blackwell GB10",
+      "Omega language",
+      "OMSC01",
+      "extremal combinatorics"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit (Version 1.0.1). Capsule SHA-256: df0c40b5d2bad8b86cbf2f7b6455e327afedb8dcbb9fdafc3c437323ee074e28 (x0=1e3a251a1638f6af, root=a01dbbf0d222343a). Zero Wolfram; live 48-SM GB10 FULL_WORKLOAD_GPU_PASS (XID_DELTA=0); verified via Lean 4.36.0, omega-inspector, standalone Python 3, and 3-node bit-exact OMSC01 capsule parity."
+  }
+}

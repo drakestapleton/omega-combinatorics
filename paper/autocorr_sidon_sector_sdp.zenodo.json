@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Rational-Sector Hermitian Toeplitz SDP for the First Autocorrelation Inequality (C_{6.2} / Sidon Sets): Standalone Lean 4.36.0 Soundness and Zero-Trigonometry Pure-Omega Verification",
+    "version": "1.0.0",
+    "publication_date": "2026-12-01",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Autocorrelation Inequality", "Sidon Sets", "Semidefinite Programming", "Toeplitz", "SDD Cholesky", "Lean 4", "Pure Omega", "OM-2", "OMSC01"],
+    "description": "<p>I formalize in standalone zero-Mathlib Lean 4.36.0 (36 public theorems, 7/7 broken-model negative controls, 0 sorry, 0 native_decide, standard core axioms only, 0 warnings) the exact discrete autoconvolution conservation law, five-sector rational cone covering of the first Fourier quadrant Q_1 with pairwise Sector-RLT soundness, Hermitian real-block embedding symmetry, and exact integer SDD-Cholesky PSD soundness. Paired with a 100% pure seeded OM-2 zero-trigonometry Hermitian Toeplitz ADMM SDP solver reaching 1.288347 at K=24 (pr &lt;= 9.7e-8 across all 5 sectors) and a 3-node bit-exact 672-byte OMSC01 capsule (x0=0x811332fbfd2dae58, root=0x703201f5ecc8e67a).</p>"
+  }
+}

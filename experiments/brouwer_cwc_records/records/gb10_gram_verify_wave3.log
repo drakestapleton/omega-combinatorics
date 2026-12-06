@@ -1,0 +1,4 @@
+=== LIVE 48-SM GB10 GRAM VERIFY: WR #7 A(29,12,13)=155 ===
+31ede39c84ffe03ef8c9272f74376cb7373e5c4169df1a5a76e86aded1d446c1  runs/champions/A_29_12_13_M155.txt
+GB10_GRAM_VERIFY_PASS n=29 d=12 w=13 M=155 min_d=12 max_ov=7 max_ov_limit=7 diffs=0 w_bad=0 dup_bad=0 ov_bad=0 gpu_us=1253 fault=0x00000000 slice_off=0x0000000780000000 scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=102400 gemm_shape=160x160x32
+BURST_RECEIPT lane=cwc-gb10-gram-verify-wr7 rc=0 pre_tv=0 post_tv=0 PID_PRE=135635 PID_POST=135635 NVIDIA_MODS=0 XID_DELTA=0 DMESG_BASE=1536 DMESG_AFTER=1536

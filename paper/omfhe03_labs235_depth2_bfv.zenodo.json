@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "OMFHE03: Blind Encrypted Homomorphic LABS Autocorrelation and Depth-2 Palindromic Energy Identity for the N = 235 World Record (F = 9.1889 > 9.18) Under 128-Bit HES v1.1 RLWE/BFV in Pure Seeded Omega (OM-2)",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint for OMFHE03, a cross-frontier 100% Pure Seeded Omega (OM-2) HES v1.1 128-bit N=4096 RLWE/BFV engine (log2(Q)=107.9935 <= 109.0, t=257) that blindly computes all 234 exact aperiodic autocorrelations (Depth 1, 0/4096 mismatches, 70b noise budget) and the Depth-2 palindromic square middle coefficient [X^468] C(X)^2 = (235^2 + 2*3005) mod 257 = 69 (0/4096 mismatches, 50b noise budget) for the skew-symmetric N=235 LABS world record (Paper #125, E=3005 < 3101, F=9.1889 > 9.18). Emits a 3-node bit-exact 294,912 B witness across MacBook, Spark, and Pi 5, certified by zero-Mathlib Lean 4.36.0 (OmfheLabs235Law.lean, 15 theorems, 7 neg_ctrl, 0 sorry, 0 native_decide), omega-inspector --strict CLEAN, 3-node bit-exact 672 B OMSC01 capsule, and live 48-SM 768-warp GB10 OMMA.SF.SP.168128 real-payload sweep (965.164 TFLOP/s wall-clock-guarded, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["FHE", "RLWE", "BFV", "HES v1.1", "LABS", "homomorphic autocorrelation", "Lean 4", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 4d5d3ed579a58f563adae81efcd8c59f5a939965b6fda1d780b272e8313f3bef (x0=5fa0828ad6ccf116, root=90fa03f61d0dd2fa). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

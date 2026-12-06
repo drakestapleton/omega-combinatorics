@@ -1,0 +1,39 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\title{\textbf{The Extended Binary Golay Code $\mathcal{G}_{24}$ ($[24, 12, 8]$) and Witt Steiner System $S(5, 8, 24)$ in Zero-Mathlib, Zero-\texttt{Classical.choice} Constructive Lean 4.36.0 and Pure Seeded Omega}}
+\author{M. Drake Stapleton\\ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+I present a standalone, zero-Mathlib, strictly constructive (zero \texttt{Classical.choice}) Lean 4.36.0 formalization and pure seeded Omega (\texttt{OM-2}) proof-carrying capsule (\texttt{OMSC01}) certifying the Extended Binary Golay Code $\mathcal{G}_{24}$ ($[24, 12, 8]$), the Witt Steiner System $S(5, 8, 24)$, and the Hamming sphere-packing perfection of $\mathcal{G}_{23}$. In \texttt{proofs/Wave35ExtendedGolay24SteinerS5824.lean} ($10$ theorems/lemmas, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, zero custom axioms, zero \texttt{Classical.choice}), I prove the universal binary XOR weight identity ($\operatorname{wt}(u \oplus v) + 2\operatorname{wt}(u \land v) = \operatorname{wt}(u) + \operatorname{wt}(v)$), doubly-even self-orthogonal XOR closure, and the universal octad-intersection bound ($\le 4$ shared coordinates in any $d \ge 8$ code), certify $G G^T \equiv 0 \pmod 2$ and the exact weight enumerator across all $2^{12} = 4{,}096$ codewords ($W_{\mathcal{G}_{24}}(x) = 1 + 759 x^8 + 2{,}576 x^{12} + 759 x^{16} + x^{24}$), certify with zero axioms that $759 \times 56 = 42{,}504 = \binom{24}{5}$ and $4{,}096 \times 2{,}048 = 2^{23}$, and prove four adversarial negative controls. The companion pure \texttt{OM-2} verifier exhaustively checks all $4{,}096$ codewords and all $\binom{759}{2} = 287{,}661$ distinct octad pairs and reproduces a bit-exact 672-byte capsule across Apple Silicon macOS, NVIDIA DGX Spark Grace \texttt{aarch64}, and Raspberry Pi 5 \texttt{aarch64}.
+\end{abstract}
+
+\noindent\textbf{AI Tooling Disclosure.} I am the sole human author of this manuscript and its mathematical program. I used AI-assisted tooling for Lean 4 tactic drafting, pure-Omega verifier engineering, and literature cross-checking; every theorem, negative control, and binary capsule was independently machine-checked by the Lean 4.36.0 kernel and native \texttt{omc} compilers, and no AI system is listed as a co-author.
+
+\section{Classical Attribution and Main Theorems}
+The Steiner system $S(5, 8, 24)$ originates with Witt (1938), the binary Golay codes $\mathcal{G}_{23}/\mathcal{G}_{24}$ with Golay (1949), and their automorphism group $M_{24}$ and Leech lattice construction with Conway (1968). My contribution is the standalone zero-Mathlib, zero-\texttt{Classical.choice} constructive Lean 4.36.0 formalization and full $4{,}096$-codeword kernel certification in \texttt{proofs/Wave35Extended\allowbreak Golay24SteinerS5824.lean}:
+\begin{table}[h]
+\centering
+\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{4.6cm}p{2.5cm}p{5.1cm}p{1.9cm}}
+\toprule
+Declaration & Scope & Certified Property & Axioms \\
+\midrule
+\texttt{binary\_xor\_weight\_identity}, \texttt{doubly\_even\_xor\_closure}, \texttt{octad\_intersection\_le\_4} & All vector lengths & $\operatorname{wt}(u\oplus v)+2\operatorname{wt}(u\land v)=\operatorname{wt}(u)+\operatorname{wt}(v)$, doubly-even closure, octad overlap $\le 4$ & Constructive \\
+\texttt{cert\_golay24\_basis\_self\_dual}, \texttt{\_exact\_weight\_enumerator} & All $4{,}096$ codewords & $G G^T \equiv 0 \pmod 2$; $1 + 759 x^8 + 2576 x^{12} + 759 x^{16} + x^{24}$ & Constructive \\
+\texttt{cert\_steiner\_and\_golay23\_\allowbreak perfection} & $S(5,8,24)$, $\mathcal{G}_{23}$ & $759 \cdot 56 = 42{,}504 = \binom{24}{5}$ and $4{,}096 \cdot 2{,}048 = 2^{23}$ & Zero axioms \\
+$4$ \texttt{neg\_ctrl\_*} declarations & Broken models & Flipped row $0$, $5$-bit overlap, $n=22$ and $n=24$ non-perfect & Zero / constr \\
+\bottomrule
+\end{tabular}
+\caption{Zero-Mathlib, zero-\texttt{Classical.choice} Lean 4.36.0 theorems in \texttt{Wave35ExtendedGolay24SteinerS5824.lean}.}
+\end{table}
+
+\section{Pure Seeded OM-2 Capsule and 3-Node Bit-Exact Parity}
+The pure seeded \texttt{OM-2} verifier \texttt{src/omsci\_extended\_binary\_\allowbreak golay24\_steiner\_s5824\_constructive\_lean4.om} passes \texttt{omega-inspector scan --strict --json} with verdict \texttt{CLEAN} (\texttt{rc=0}, \texttt{max\_regs=11}, \texttt{reg\_over=0}), verifies $G G^T \equiv 0 \pmod 2$, enumerates all $4{,}096$ codewords, checks all $287{,}661$ distinct octad pairs ($\max \text{overlap} = 4$), and passes all $4/4$ negative controls. Native compilation across Apple Silicon macOS (\texttt{a64macos}), DGX Spark Grace (\texttt{aarch64}), and Raspberry Pi 5 (\texttt{aarch64}) emits the bit-exact 672-byte capsule \texttt{paper/extended\_binary\_golay24\_\allowbreak steiner\_s5824\_constructive\_lean4.omp}. \texttt{omega-inspector verify-capsule} returns \texttt{rc=0} on the authentic capsule and \texttt{rc=61} under a 1-bit flip at byte 192. Scope: CPU-only verification (\texttt{GPU Scope: NOT\_RUN}).
+
+\end{document}

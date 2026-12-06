@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these binary constant-weight code witnesses, Lean 4 proofs, or Pure-Omega sources, please cite this preprint."
+type: software
+title: "New Lower Bounds on Binary Constant-Weight Codes at Minimum Distance d=12: A(32,12,15)>=642, A(32,12,13)>=441, A(30,12,15)>=309, A(30,12,14)>=290, A(32,12,11)>=217, A(29,12,14)>=176, A(29,12,13)>=155, A(29,12,12)>=129, A(28,12,11)>=71, A(27,12,11)>=58 via Pure-Omega Non-Linear Hypercube Harvesting and Live 48-SM Blackwell GB10 Verification"
+version: "1.0.7"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-06"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

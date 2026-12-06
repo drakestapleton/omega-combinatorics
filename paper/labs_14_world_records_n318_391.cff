@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these 14 LABS world records, LabsWorldRecordsW3.lean, or the Pure-Omega sources, please cite this preprint."
+type: software
+title: "Fourteen New Odd and Even General LABS World Records Across N = 318-391 (-3,402 Cumulative Energy)"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-principia"
+url: "https://interplane.io"

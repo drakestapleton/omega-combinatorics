@@ -1,0 +1,39 @@
+{
+  "record_id": "A_32_12_13_M435",
+  "n": 32,
+  "d": 12,
+  "w": 13,
+  "M_new": 435,
+  "M_brouwer": 434,
+  "delta": 1,
+  "brouwer_label": "434-1497Po",
+  "brouwer_url": "https://aeb.win.tue.nl/codes/Andw.html",
+  "brouwer_last_modified": "Tue, 01 Dec 2026 18:47:07 GMT",
+  "brouwer_snapshot": "brouwer_Andw_20261201.html",
+  "brouwer_snapshot_sha256": "9e6b1fde4966b0e379c210b03ee1aa7ee8b0c92eeb6be9567b1b34970b120fef",
+  "code_file": "codes/A_32_12_13_M435.txt",
+  "code_sha256": "4eb79c70b4c6adaa38a5c241c9012b9ec582c0ad946e9935069f243e71d82bae",
+  "construction": "Extended dual [32,11,12] BCH odd-weight coset (e=0x43a7c488, base=400 with bit 19 = 0) + 35 non-linear half-space (bit 19 = 1) extension clique codewords discovered by Pure Seeded OM-2 cwc_gb10_bch_extender pinned half-space Extension-LNS on live 48-SM Blackwell GB10 HMMA.16816.F32.BF16",
+  "bch_decomposition": {
+    "base_count": 400,
+    "ext_count": 35,
+    "coset_e_hex": "0x43a7c488",
+    "smask_hex": "0x00000000",
+    "svals_hex": "0x00000000",
+    "halfspace_bit": 19
+  },
+  "lean_theorem": "BrouwerCwcWorldRecords.world_record_A_32_12_13",
+  "lean_file": "BrouwerCwcWorldRecords.lean",
+  "gpu_receipt": {
+    "scope": "FULL_WORKLOAD_GPU_PASS",
+    "workload_kind": "gemm",
+    "engine": "cwc_gb10_bch_extender.om",
+    "gemm_shape": "192x192x32",
+    "payload_bytes": 147456,
+    "gpu_launches": 6,
+    "gpu_us": 2648,
+    "fault": "0x00000000",
+    "xid_delta": 0,
+    "receipt_log": "records/gb10_wave1_receipt.log"
+  }
+}

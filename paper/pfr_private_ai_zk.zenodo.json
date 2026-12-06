@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Verifiable Private AI and Agent Cryptographic Flight Recorders: HES-128 BFV, Goldilocks F_{p^2} FRI ZK-STARKs, and Sub-105 KiB Zero-C Execution",
+    "version": "1.0.0",
+    "publication_date": "2026-12-02",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Verifiable Private AI", "Cryptographic Flight Recorder", "HES v1.1", "BFV", "RLWE", "ZK-STARK", "FRI", "Goldilocks", "Lean 4", "Pure Omega", "OM-2", "OMSC01", "Blackwell GB10"],
+    "description": "<p>I build, formally prove, and release omega-blackbox-zk, a 106,600-byte (104.1 KiB) zero-dependency pure seeded OM-2 cryptographic flight recorder uniting an omega-blackbox agent policy firewall (FIPS 180-4 SHA-256 chain + model/policy hash commitments), an exact HES v1.1 128-bit RLWE BFV blind private-scoring layer (N=4096, log2(Q)=108 &lt;= 109, Depth=2, t=257, 0 mismatches across 4,096 slots, 51-bit noise budget), and a post-quantum Goldilocks F_{p^2} FRI ZK-STARK prover and standalone verifier (279,360-byte OMFR01 receipt, conjectured_soundness_bits=128, proven_johnson_bits=104 &gt;= 100, verified standalone in 97.5 ms on DGX Spark and 112.5-114.7 ms on Apple Silicon) with 5/5 end-to-end 1-bit tamper controls rejected. Exact CPU BFV+STARK execution is 3-node bit-exact across Apple Silicon, DGX Spark Grace, and Raspberry Pi 5, while live 48-SM driverless Blackwell GB10 SM121 VFIO silicon executes OMMA.SF.SP.168128 NVFP4 2:4-sparse witness-tile verification packed from the 294,912-byte BFV witness at 944.688 TFLOP/s (FULL_WORKLOAD_GPU_PASS, XID_DELTA=0, nvidia_mods=0). Verified in Lean 4.36.0 (12/12 theorems, 6/6 broken-model refutations, 0 sorry, 0 native_decide, axioms [propext, Quot.sound]), omega-inspector --strict CLEAN, omega-receipt-lint 0 errors, and an attached zero-dependency 2.28 ms skeptic verifier. Sealed in a 3-node bit-exact 672-byte OMSC01 capsule (x0=0x48ce9189a553c78f, root=0xea4700f4193527cb).</p>"
+  }
+}

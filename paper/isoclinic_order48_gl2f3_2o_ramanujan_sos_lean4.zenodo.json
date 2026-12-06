@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Isoclinic Order-48 Double Covers of S_4 (GL_2(F_3) vs. Binary Octahedral 2O <= SL_2(F_7)): Determinant-Character Bipartiteness Obstruction, 13-vs-1 Involution Dichotomy, and Three Exact Non-Abelian Ramanujan SOS Certificates in Zero-Mathlib Lean 4",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Zero-dependency Lean 4.36.0 formalization (0 sorry, 0 native_decide, 5 strictly zero-axiom theorems + 4 standard-axiom theorems, 4 zero-axiom negative controls) comparing the two isoclinic order-48 double covers of S_4 (GL_2(F_3) with 13 involutions vs. binary octahedral 2O <= SL_2(F_7) with 1 unique involution), proving the determinant-character bipartiteness obstruction and certifying three non-abelian two-sided Ramanujan Cayley graphs via exact integer group-ring SOS (GL_2(F_3) cubic 4.23x & quartic 7.87x, 2O quartic exact integer lambda=3 with 26.93x margin), paired with a 3-node bit-exact pure seeded OM-2 OMSC01 proof capsule. Sole author: M. Drake Stapleton (ORCID 0009-0002-6890-7111).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Ramanujan graphs",
+      "GL_2(F_3)",
+      "Binary octahedral group",
+      "Sum of squares",
+      "Lean 4",
+      "Formal verification",
+      "OMSC01"
+    ],
+    "license": "cc-by-4.0",
+    "version": "1.0.0",
+    "access_right": "open"
+  }
+}

@@ -1,0 +1,1635 @@
+[
+  {
+    "orbit_id": "NEW6_1",
+    "paper_num": 69,
+    "zenodo_doi": "10.5281/zenodo.24732554",
+    "zenodo_url": "https://zenodo.org/records/24732554",
+    "N": 6,
+    "parties": 7,
+    "dim": 63,
+    "orbit_hash": "0x8a16ae067ae90e50",
+    "m_lhs_terms": 12,
+    "n_rhs_split": 18,
+    "lhs_weight": 15,
+    "max_coeff": 2,
+    "stab_size": 1,
+    "orbit_size": 5040,
+    "contraction_edges": 24576,
+    "verification_tier": "lean4_full_rank_facet",
+    "lean_cert_path": "proofs/HecN6SevenFacets/NewHEC6Facet_1.lean",
+    "map_bin_path": "hippelainen/maps_bin/NEW6_1_map.bin",
+    "map_sha256": "602fd045db8788e378c06b1c525b94afb3fa9da609aadd8a123963d2561db616",
+    "inequality_str": "S_ABC + 2 S_ACE + S_ACF + S_BCD + S_BCE + S_BDE + 2 S_CDF + 2 S_CEF + S_DEF + S_ABDF + S_ABEF + S_BCEF >= 2 S_A + S_BC + S_BD + S_BE + S_CD + 2 S_CE + 2 S_CF + S_DF + S_EF + S_ABCE + S_ACEF + S_BDEF + S_CDEF + S_ABCDF + S_ABCEF",
+    "sparse_terms": [
+      {
+        "subset": "A",
+        "mask": 1,
+        "coeff": -2
+      },
+      {
+        "subset": "BC",
+        "mask": 6,
+        "coeff": -1
+      },
+      {
+        "subset": "BD",
+        "mask": 10,
+        "coeff": -1
+      },
+      {
+        "subset": "BE",
+        "mask": 18,
+        "coeff": -1
+      },
+      {
+        "subset": "CD",
+        "mask": 12,
+        "coeff": -1
+      },
+      {
+        "subset": "CE",
+        "mask": 20,
+        "coeff": -2
+      },
+      {
+        "subset": "CF",
+        "mask": 36,
+        "coeff": -2
+      },
+      {
+        "subset": "DF",
+        "mask": 40,
+        "coeff": -1
+      },
+      {
+        "subset": "EF",
+        "mask": 48,
+        "coeff": -1
+      },
+      {
+        "subset": "ABC",
+        "mask": 7,
+        "coeff": 1
+      },
+      {
+        "subset": "ACE",
+        "mask": 21,
+        "coeff": 2
+      },
+      {
+        "subset": "ACF",
+        "mask": 37,
+        "coeff": 1
+      },
+      {
+        "subset": "BCD",
+        "mask": 14,
+        "coeff": 1
+      },
+      {
+        "subset": "BCE",
+        "mask": 22,
+        "coeff": 1
+      },
+      {
+        "subset": "BDE",
+        "mask": 26,
+        "coeff": 1
+      },
+      {
+        "subset": "CDF",
+        "mask": 44,
+        "coeff": 2
+      },
+      {
+        "subset": "CEF",
+        "mask": 52,
+        "coeff": 2
+      },
+      {
+        "subset": "DEF",
+        "mask": 56,
+        "coeff": 1
+      },
+      {
+        "subset": "ABCE",
+        "mask": 23,
+        "coeff": -1
+      },
+      {
+        "subset": "ABDF",
+        "mask": 43,
+        "coeff": 1
+      },
+      {
+        "subset": "ABEF",
+        "mask": 51,
+        "coeff": 1
+      },
+      {
+        "subset": "ACEF",
+        "mask": 53,
+        "coeff": -1
+      },
+      {
+        "subset": "BCEF",
+        "mask": 54,
+        "coeff": 1
+      },
+      {
+        "subset": "BDEF",
+        "mask": 58,
+        "coeff": -1
+      },
+      {
+        "subset": "CDEF",
+        "mask": 60,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCDF",
+        "mask": 47,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCEF",
+        "mask": 55,
+        "coeff": -1
+      }
+    ],
+    "canonical_vector": [
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -2,
+      -2,
+      0,
+      -1,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      2,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "orbit_id": "NEW6_2",
+    "paper_num": 69,
+    "zenodo_doi": "10.5281/zenodo.24732554",
+    "zenodo_url": "https://zenodo.org/records/24732554",
+    "N": 6,
+    "parties": 7,
+    "dim": 63,
+    "orbit_hash": "0xb6118efae6587c05",
+    "m_lhs_terms": 12,
+    "n_rhs_split": 20,
+    "lhs_weight": 17,
+    "max_coeff": 4,
+    "stab_size": 2,
+    "orbit_size": 2520,
+    "contraction_edges": 24576,
+    "verification_tier": "lean4_full_rank_facet",
+    "lean_cert_path": "proofs/HecN6SevenFacets/NewHEC6Facet_2.lean",
+    "map_bin_path": "hippelainen/maps_bin/NEW6_2_map.bin",
+    "map_sha256": "79bad89a065576d3f0144e390dc4098e5611ef518af019c88030c6cb4ff4275d",
+    "inequality_str": "S_ABC + 2 S_ABD + 2 S_ABE + S_ABF + S_ACD + S_ADE + S_ADF + S_BCD + S_BCF + 4 S_BDE + S_BDF + S_CDEF >= 2 S_A + S_AB + S_BC + 2 S_BD + 2 S_BE + S_BF + S_CD + 2 S_DE + S_DF + S_ACF + S_ABCD + 3 S_ABDE + S_ABDF + S_BCDEF",
+    "sparse_terms": [
+      {
+        "subset": "A",
+        "mask": 1,
+        "coeff": -2
+      },
+      {
+        "subset": "AB",
+        "mask": 3,
+        "coeff": -1
+      },
+      {
+        "subset": "BC",
+        "mask": 6,
+        "coeff": -1
+      },
+      {
+        "subset": "BD",
+        "mask": 10,
+        "coeff": -2
+      },
+      {
+        "subset": "BE",
+        "mask": 18,
+        "coeff": -2
+      },
+      {
+        "subset": "BF",
+        "mask": 34,
+        "coeff": -1
+      },
+      {
+        "subset": "CD",
+        "mask": 12,
+        "coeff": -1
+      },
+      {
+        "subset": "DE",
+        "mask": 24,
+        "coeff": -2
+      },
+      {
+        "subset": "DF",
+        "mask": 40,
+        "coeff": -1
+      },
+      {
+        "subset": "ABC",
+        "mask": 7,
+        "coeff": 1
+      },
+      {
+        "subset": "ABD",
+        "mask": 11,
+        "coeff": 2
+      },
+      {
+        "subset": "ABE",
+        "mask": 19,
+        "coeff": 2
+      },
+      {
+        "subset": "ABF",
+        "mask": 35,
+        "coeff": 1
+      },
+      {
+        "subset": "ACD",
+        "mask": 13,
+        "coeff": 1
+      },
+      {
+        "subset": "ACF",
+        "mask": 37,
+        "coeff": -1
+      },
+      {
+        "subset": "ADE",
+        "mask": 25,
+        "coeff": 1
+      },
+      {
+        "subset": "ADF",
+        "mask": 41,
+        "coeff": 1
+      },
+      {
+        "subset": "BCD",
+        "mask": 14,
+        "coeff": 1
+      },
+      {
+        "subset": "BCF",
+        "mask": 38,
+        "coeff": 1
+      },
+      {
+        "subset": "BDE",
+        "mask": 26,
+        "coeff": 4
+      },
+      {
+        "subset": "BDF",
+        "mask": 42,
+        "coeff": 1
+      },
+      {
+        "subset": "ABCD",
+        "mask": 15,
+        "coeff": -1
+      },
+      {
+        "subset": "ABDE",
+        "mask": 27,
+        "coeff": -3
+      },
+      {
+        "subset": "ABDF",
+        "mask": 43,
+        "coeff": -1
+      },
+      {
+        "subset": "CDEF",
+        "mask": 60,
+        "coeff": 1
+      },
+      {
+        "subset": "BCDEF",
+        "mask": 62,
+        "coeff": -1
+      }
+    ],
+    "canonical_vector": [
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -2,
+      -2,
+      -1,
+      -1,
+      0,
+      0,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      -1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -3,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+    ]
+  },
+  {
+    "orbit_id": "NEW6_3",
+    "paper_num": 69,
+    "zenodo_doi": "10.5281/zenodo.24732554",
+    "zenodo_url": "https://zenodo.org/records/24732554",
+    "N": 6,
+    "parties": 7,
+    "dim": 63,
+    "orbit_hash": "0x9819de945bdca5aa",
+    "m_lhs_terms": 12,
+    "n_rhs_split": 21,
+    "lhs_weight": 18,
+    "max_coeff": 3,
+    "stab_size": 1,
+    "orbit_size": 5040,
+    "contraction_edges": 24576,
+    "verification_tier": "lean4_full_rank_facet",
+    "lean_cert_path": "proofs/HecN6SevenFacets/NewHEC6Facet_3.lean",
+    "map_bin_path": "hippelainen/maps_bin/NEW6_3_map.bin",
+    "map_sha256": "337a863f86b798e44c9b181139b9e0e99d9247ac981af4e41fa99563d0435401",
+    "inequality_str": "S_AC + S_BCD + S_BCE + S_BDE + 2 S_CEF + S_ABCD + 2 S_ABCF + 3 S_ABDF + 3 S_ABEF + S_ACDF + S_ADEF + S_BCDF >= S_A + S_C + S_BC + S_BD + S_BE + S_CD + S_CE + S_CF + S_EF + S_ABD + 2 S_ABF + S_ADF + S_AEF + S_BDEF + 3 S_ABCDF + 2 S_ABCEF + S_ABDEF",
+    "sparse_terms": [
+      {
+        "subset": "A",
+        "mask": 1,
+        "coeff": -1
+      },
+      {
+        "subset": "C",
+        "mask": 4,
+        "coeff": -1
+      },
+      {
+        "subset": "AC",
+        "mask": 5,
+        "coeff": 1
+      },
+      {
+        "subset": "BC",
+        "mask": 6,
+        "coeff": -1
+      },
+      {
+        "subset": "BD",
+        "mask": 10,
+        "coeff": -1
+      },
+      {
+        "subset": "BE",
+        "mask": 18,
+        "coeff": -1
+      },
+      {
+        "subset": "CD",
+        "mask": 12,
+        "coeff": -1
+      },
+      {
+        "subset": "CE",
+        "mask": 20,
+        "coeff": -1
+      },
+      {
+        "subset": "CF",
+        "mask": 36,
+        "coeff": -1
+      },
+      {
+        "subset": "EF",
+        "mask": 48,
+        "coeff": -1
+      },
+      {
+        "subset": "ABD",
+        "mask": 11,
+        "coeff": -1
+      },
+      {
+        "subset": "ABF",
+        "mask": 35,
+        "coeff": -2
+      },
+      {
+        "subset": "ADF",
+        "mask": 41,
+        "coeff": -1
+      },
+      {
+        "subset": "AEF",
+        "mask": 49,
+        "coeff": -1
+      },
+      {
+        "subset": "BCD",
+        "mask": 14,
+        "coeff": 1
+      },
+      {
+        "subset": "BCE",
+        "mask": 22,
+        "coeff": 1
+      },
+      {
+        "subset": "BDE",
+        "mask": 26,
+        "coeff": 1
+      },
+      {
+        "subset": "CEF",
+        "mask": 52,
+        "coeff": 2
+      },
+      {
+        "subset": "ABCD",
+        "mask": 15,
+        "coeff": 1
+      },
+      {
+        "subset": "ABCF",
+        "mask": 39,
+        "coeff": 2
+      },
+      {
+        "subset": "ABDF",
+        "mask": 43,
+        "coeff": 3
+      },
+      {
+        "subset": "ABEF",
+        "mask": 51,
+        "coeff": 3
+      },
+      {
+        "subset": "ACDF",
+        "mask": 45,
+        "coeff": 1
+      },
+      {
+        "subset": "ADEF",
+        "mask": 57,
+        "coeff": 1
+      },
+      {
+        "subset": "BCDF",
+        "mask": 46,
+        "coeff": 1
+      },
+      {
+        "subset": "BDEF",
+        "mask": 58,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCDF",
+        "mask": 47,
+        "coeff": -3
+      },
+      {
+        "subset": "ABCEF",
+        "mask": 55,
+        "coeff": -2
+      },
+      {
+        "subset": "ABDEF",
+        "mask": 59,
+        "coeff": -1
+      }
+    ],
+    "canonical_vector": [
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      2,
+      0,
+      3,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      -3,
+      -2,
+      -1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "orbit_id": "NEW6_4",
+    "paper_num": 69,
+    "zenodo_doi": "10.5281/zenodo.24732554",
+    "zenodo_url": "https://zenodo.org/records/24732554",
+    "N": 6,
+    "parties": 7,
+    "dim": 63,
+    "orbit_hash": "0x8991e35abfdc3618",
+    "m_lhs_terms": 12,
+    "n_rhs_split": 21,
+    "lhs_weight": 18,
+    "max_coeff": 3,
+    "stab_size": 1,
+    "orbit_size": 5040,
+    "contraction_edges": 24576,
+    "verification_tier": "lean4_full_rank_facet",
+    "lean_cert_path": "proofs/HecN6SevenFacets/NewHEC6Facet_4.lean",
+    "map_bin_path": "hippelainen/maps_bin/NEW6_4_map.bin",
+    "map_sha256": "a15f7272421a653f6f271556486e9fdd9e259b7734770a3d908ec72a18881306",
+    "inequality_str": "S_ABE + S_ACD + S_AEF + S_BCE + S_BCF + 2 S_BDE + S_BEF + 2 S_CDF + 2 S_CEF + 3 S_DEF + S_ABCD + 2 S_ABDF >= S_A + S_AB + S_BC + S_BD + S_BE + S_CD + S_CE + S_CF + S_DE + 2 S_DF + 3 S_EF + S_ABDE + S_ACDF + S_BCEF + S_BDEF + S_CDEF + S_ABCDF + S_ABDEF",
+    "sparse_terms": [
+      {
+        "subset": "A",
+        "mask": 1,
+        "coeff": -1
+      },
+      {
+        "subset": "AB",
+        "mask": 3,
+        "coeff": -1
+      },
+      {
+        "subset": "BC",
+        "mask": 6,
+        "coeff": -1
+      },
+      {
+        "subset": "BD",
+        "mask": 10,
+        "coeff": -1
+      },
+      {
+        "subset": "BE",
+        "mask": 18,
+        "coeff": -1
+      },
+      {
+        "subset": "CD",
+        "mask": 12,
+        "coeff": -1
+      },
+      {
+        "subset": "CE",
+        "mask": 20,
+        "coeff": -1
+      },
+      {
+        "subset": "CF",
+        "mask": 36,
+        "coeff": -1
+      },
+      {
+        "subset": "DE",
+        "mask": 24,
+        "coeff": -1
+      },
+      {
+        "subset": "DF",
+        "mask": 40,
+        "coeff": -2
+      },
+      {
+        "subset": "EF",
+        "mask": 48,
+        "coeff": -3
+      },
+      {
+        "subset": "ABE",
+        "mask": 19,
+        "coeff": 1
+      },
+      {
+        "subset": "ACD",
+        "mask": 13,
+        "coeff": 1
+      },
+      {
+        "subset": "AEF",
+        "mask": 49,
+        "coeff": 1
+      },
+      {
+        "subset": "BCE",
+        "mask": 22,
+        "coeff": 1
+      },
+      {
+        "subset": "BCF",
+        "mask": 38,
+        "coeff": 1
+      },
+      {
+        "subset": "BDE",
+        "mask": 26,
+        "coeff": 2
+      },
+      {
+        "subset": "BEF",
+        "mask": 50,
+        "coeff": 1
+      },
+      {
+        "subset": "CDF",
+        "mask": 44,
+        "coeff": 2
+      },
+      {
+        "subset": "CEF",
+        "mask": 52,
+        "coeff": 2
+      },
+      {
+        "subset": "DEF",
+        "mask": 56,
+        "coeff": 3
+      },
+      {
+        "subset": "ABCD",
+        "mask": 15,
+        "coeff": 1
+      },
+      {
+        "subset": "ABDE",
+        "mask": 27,
+        "coeff": -1
+      },
+      {
+        "subset": "ABDF",
+        "mask": 43,
+        "coeff": 2
+      },
+      {
+        "subset": "ACDF",
+        "mask": 45,
+        "coeff": -1
+      },
+      {
+        "subset": "BCEF",
+        "mask": 54,
+        "coeff": -1
+      },
+      {
+        "subset": "BDEF",
+        "mask": 58,
+        "coeff": -1
+      },
+      {
+        "subset": "CDEF",
+        "mask": 60,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCDF",
+        "mask": 47,
+        "coeff": -1
+      },
+      {
+        "subset": "ABDEF",
+        "mask": 59,
+        "coeff": -1
+      }
+    ],
+    "canonical_vector": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      -2,
+      -3,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      2,
+      2,
+      3,
+      1,
+      0,
+      0,
+      -1,
+      2,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "orbit_id": "NEW6_5",
+    "paper_num": 69,
+    "zenodo_doi": "10.5281/zenodo.24732554",
+    "zenodo_url": "https://zenodo.org/records/24732554",
+    "N": 6,
+    "parties": 7,
+    "dim": 63,
+    "orbit_hash": "0x73561ea1bbdedcba",
+    "m_lhs_terms": 13,
+    "n_rhs_split": 18,
+    "lhs_weight": 15,
+    "max_coeff": 2,
+    "stab_size": 1,
+    "orbit_size": 5040,
+    "contraction_edges": 53248,
+    "verification_tier": "lean4_full_rank_facet",
+    "lean_cert_path": "proofs/HecN6SevenFacets/NewHEC6Facet_5.lean",
+    "map_bin_path": "hippelainen/maps_bin/NEW6_5_map.bin",
+    "map_sha256": "f451dd7fa11ac87bd0d117efcd0c3f828843b58df93bb57fe73d13350cbe1659",
+    "inequality_str": "S_ADF + 2 S_BCD + S_BCF + S_BEF + S_CDF + S_CEF + S_DEF + S_ABCE + S_ABCF + S_ABDE + 2 S_ABEF + S_ACDE + S_BCDE >= S_A + S_B + S_BC + S_BE + 2 S_CD + S_CF + S_DE + S_DF + S_EF + S_ABF + S_AEF + S_BCDF + S_BCEF + 2 S_ABCDE + S_ABCEF + S_ABDEF",
+    "sparse_terms": [
+      {
+        "subset": "A",
+        "mask": 1,
+        "coeff": -1
+      },
+      {
+        "subset": "B",
+        "mask": 2,
+        "coeff": -1
+      },
+      {
+        "subset": "BC",
+        "mask": 6,
+        "coeff": -1
+      },
+      {
+        "subset": "BE",
+        "mask": 18,
+        "coeff": -1
+      },
+      {
+        "subset": "CD",
+        "mask": 12,
+        "coeff": -2
+      },
+      {
+        "subset": "CF",
+        "mask": 36,
+        "coeff": -1
+      },
+      {
+        "subset": "DE",
+        "mask": 24,
+        "coeff": -1
+      },
+      {
+        "subset": "DF",
+        "mask": 40,
+        "coeff": -1
+      },
+      {
+        "subset": "EF",
+        "mask": 48,
+        "coeff": -1
+      },
+      {
+        "subset": "ABF",
+        "mask": 35,
+        "coeff": -1
+      },
+      {
+        "subset": "ADF",
+        "mask": 41,
+        "coeff": 1
+      },
+      {
+        "subset": "AEF",
+        "mask": 49,
+        "coeff": -1
+      },
+      {
+        "subset": "BCD",
+        "mask": 14,
+        "coeff": 2
+      },
+      {
+        "subset": "BCF",
+        "mask": 38,
+        "coeff": 1
+      },
+      {
+        "subset": "BEF",
+        "mask": 50,
+        "coeff": 1
+      },
+      {
+        "subset": "CDF",
+        "mask": 44,
+        "coeff": 1
+      },
+      {
+        "subset": "CEF",
+        "mask": 52,
+        "coeff": 1
+      },
+      {
+        "subset": "DEF",
+        "mask": 56,
+        "coeff": 1
+      },
+      {
+        "subset": "ABCE",
+        "mask": 23,
+        "coeff": 1
+      },
+      {
+        "subset": "ABCF",
+        "mask": 39,
+        "coeff": 1
+      },
+      {
+        "subset": "ABDE",
+        "mask": 27,
+        "coeff": 1
+      },
+      {
+        "subset": "ABEF",
+        "mask": 51,
+        "coeff": 2
+      },
+      {
+        "subset": "ACDE",
+        "mask": 29,
+        "coeff": 1
+      },
+      {
+        "subset": "BCDE",
+        "mask": 30,
+        "coeff": 1
+      },
+      {
+        "subset": "BCDF",
+        "mask": 46,
+        "coeff": -1
+      },
+      {
+        "subset": "BCEF",
+        "mask": 54,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCDE",
+        "mask": 31,
+        "coeff": -2
+      },
+      {
+        "subset": "ABCEF",
+        "mask": 55,
+        "coeff": -1
+      },
+      {
+        "subset": "ABDEF",
+        "mask": 59,
+        "coeff": -1
+      }
+    ],
+    "canonical_vector": [
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      -2,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      -2,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "orbit_id": "NEW6_6",
+    "paper_num": 69,
+    "zenodo_doi": "10.5281/zenodo.24732554",
+    "zenodo_url": "https://zenodo.org/records/24732554",
+    "N": 6,
+    "parties": 7,
+    "dim": 63,
+    "orbit_hash": "0xcb6c1da0f36d6967",
+    "m_lhs_terms": 13,
+    "n_rhs_split": 18,
+    "lhs_weight": 16,
+    "max_coeff": 2,
+    "stab_size": 2,
+    "orbit_size": 2520,
+    "contraction_edges": 53248,
+    "verification_tier": "lean4_full_rank_facet",
+    "lean_cert_path": "proofs/HecN6SevenFacets/NewHEC6Facet_6.lean",
+    "map_bin_path": "hippelainen/maps_bin/NEW6_6_map.bin",
+    "map_sha256": "9856e068cd5bf9bfc10929018c4e88f38ad79d177360ce205a5ef766b0795770",
+    "inequality_str": "S_ACD + S_ACE + S_ADE + 2 S_BCD + 2 S_BCE + S_BDE + S_BEF + 2 S_CDE + S_CEF + S_ABCF + S_ABDF + S_ABEF + S_BCDF >= S_AD + S_AE + S_BC + S_BD + S_BE + 2 S_CD + 2 S_CE + S_EF + S_ABF + S_BCF + S_ACDE + 2 S_BCDE + S_BDEF + S_ABCDF + S_ABCEF",
+    "sparse_terms": [
+      {
+        "subset": "AD",
+        "mask": 9,
+        "coeff": -1
+      },
+      {
+        "subset": "AE",
+        "mask": 17,
+        "coeff": -1
+      },
+      {
+        "subset": "BC",
+        "mask": 6,
+        "coeff": -1
+      },
+      {
+        "subset": "BD",
+        "mask": 10,
+        "coeff": -1
+      },
+      {
+        "subset": "BE",
+        "mask": 18,
+        "coeff": -1
+      },
+      {
+        "subset": "CD",
+        "mask": 12,
+        "coeff": -2
+      },
+      {
+        "subset": "CE",
+        "mask": 20,
+        "coeff": -2
+      },
+      {
+        "subset": "EF",
+        "mask": 48,
+        "coeff": -1
+      },
+      {
+        "subset": "ABF",
+        "mask": 35,
+        "coeff": -1
+      },
+      {
+        "subset": "ACD",
+        "mask": 13,
+        "coeff": 1
+      },
+      {
+        "subset": "ACE",
+        "mask": 21,
+        "coeff": 1
+      },
+      {
+        "subset": "ADE",
+        "mask": 25,
+        "coeff": 1
+      },
+      {
+        "subset": "BCD",
+        "mask": 14,
+        "coeff": 2
+      },
+      {
+        "subset": "BCE",
+        "mask": 22,
+        "coeff": 2
+      },
+      {
+        "subset": "BCF",
+        "mask": 38,
+        "coeff": -1
+      },
+      {
+        "subset": "BDE",
+        "mask": 26,
+        "coeff": 1
+      },
+      {
+        "subset": "BEF",
+        "mask": 50,
+        "coeff": 1
+      },
+      {
+        "subset": "CDE",
+        "mask": 28,
+        "coeff": 2
+      },
+      {
+        "subset": "CEF",
+        "mask": 52,
+        "coeff": 1
+      },
+      {
+        "subset": "ABCF",
+        "mask": 39,
+        "coeff": 1
+      },
+      {
+        "subset": "ABDF",
+        "mask": 43,
+        "coeff": 1
+      },
+      {
+        "subset": "ABEF",
+        "mask": 51,
+        "coeff": 1
+      },
+      {
+        "subset": "ACDE",
+        "mask": 29,
+        "coeff": -1
+      },
+      {
+        "subset": "BCDE",
+        "mask": 30,
+        "coeff": -2
+      },
+      {
+        "subset": "BCDF",
+        "mask": 46,
+        "coeff": 1
+      },
+      {
+        "subset": "BDEF",
+        "mask": 58,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCDF",
+        "mask": 47,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCEF",
+        "mask": 55,
+        "coeff": -1
+      }
+    ],
+    "canonical_vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -2,
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      2,
+      -1,
+      1,
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      -2,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "orbit_id": "NEW6_7",
+    "paper_num": 69,
+    "zenodo_doi": "10.5281/zenodo.24732554",
+    "zenodo_url": "https://zenodo.org/records/24732554",
+    "N": 6,
+    "parties": 7,
+    "dim": 63,
+    "orbit_hash": "0xf9fde4c8dcb251f5",
+    "m_lhs_terms": 15,
+    "n_rhs_split": 19,
+    "lhs_weight": 17,
+    "max_coeff": 2,
+    "stab_size": 1,
+    "orbit_size": 5040,
+    "contraction_edges": 245760,
+    "verification_tier": "lean4_full_rank_facet",
+    "lean_cert_path": "proofs/HecN6SevenFacets/NewHEC6Facet_7.lean",
+    "map_bin_path": "hippelainen/maps_bin/NEW6_7_map.bin",
+    "map_sha256": "b208975bc3827377de33e028de6595a5e7e3d2511f4677539419d6a4c81d2919",
+    "inequality_str": "S_ABC + 2 S_ABD + S_ABE + S_ACD + S_ACE + S_ADE + S_BCD + S_BDE + S_CDE + S_ABCF + S_ABDF + S_ACDF + 2 S_ACEF + S_ADEF + S_BCEF >= S_AB + S_AC + S_AD + S_AE + S_BC + 2 S_BD + S_CE + S_DE + S_ACF + S_ADF + S_CEF + S_ABCD + S_ABDE + S_ABEF + S_ACDE + S_ABCDF + S_ABCEF + S_ACDEF",
+    "sparse_terms": [
+      {
+        "subset": "AB",
+        "mask": 3,
+        "coeff": -1
+      },
+      {
+        "subset": "AC",
+        "mask": 5,
+        "coeff": -1
+      },
+      {
+        "subset": "AD",
+        "mask": 9,
+        "coeff": -1
+      },
+      {
+        "subset": "AE",
+        "mask": 17,
+        "coeff": -1
+      },
+      {
+        "subset": "BC",
+        "mask": 6,
+        "coeff": -1
+      },
+      {
+        "subset": "BD",
+        "mask": 10,
+        "coeff": -2
+      },
+      {
+        "subset": "CE",
+        "mask": 20,
+        "coeff": -1
+      },
+      {
+        "subset": "DE",
+        "mask": 24,
+        "coeff": -1
+      },
+      {
+        "subset": "ABC",
+        "mask": 7,
+        "coeff": 1
+      },
+      {
+        "subset": "ABD",
+        "mask": 11,
+        "coeff": 2
+      },
+      {
+        "subset": "ABE",
+        "mask": 19,
+        "coeff": 1
+      },
+      {
+        "subset": "ACD",
+        "mask": 13,
+        "coeff": 1
+      },
+      {
+        "subset": "ACE",
+        "mask": 21,
+        "coeff": 1
+      },
+      {
+        "subset": "ACF",
+        "mask": 37,
+        "coeff": -1
+      },
+      {
+        "subset": "ADE",
+        "mask": 25,
+        "coeff": 1
+      },
+      {
+        "subset": "ADF",
+        "mask": 41,
+        "coeff": -1
+      },
+      {
+        "subset": "BCD",
+        "mask": 14,
+        "coeff": 1
+      },
+      {
+        "subset": "BDE",
+        "mask": 26,
+        "coeff": 1
+      },
+      {
+        "subset": "CDE",
+        "mask": 28,
+        "coeff": 1
+      },
+      {
+        "subset": "CEF",
+        "mask": 52,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCD",
+        "mask": 15,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCF",
+        "mask": 39,
+        "coeff": 1
+      },
+      {
+        "subset": "ABDE",
+        "mask": 27,
+        "coeff": -1
+      },
+      {
+        "subset": "ABDF",
+        "mask": 43,
+        "coeff": 1
+      },
+      {
+        "subset": "ABEF",
+        "mask": 51,
+        "coeff": -1
+      },
+      {
+        "subset": "ACDE",
+        "mask": 29,
+        "coeff": -1
+      },
+      {
+        "subset": "ACDF",
+        "mask": 45,
+        "coeff": 1
+      },
+      {
+        "subset": "ACEF",
+        "mask": 53,
+        "coeff": 2
+      },
+      {
+        "subset": "ADEF",
+        "mask": 57,
+        "coeff": 1
+      },
+      {
+        "subset": "BCEF",
+        "mask": 54,
+        "coeff": 1
+      },
+      {
+        "subset": "ABCDF",
+        "mask": 47,
+        "coeff": -1
+      },
+      {
+        "subset": "ABCEF",
+        "mask": 55,
+        "coeff": -1
+      },
+      {
+        "subset": "ACDEF",
+        "mask": 61,
+        "coeff": -1
+      }
+    ],
+    "canonical_vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -2,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  }
+]

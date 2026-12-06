@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Seven New N=6 Holographic Entropy Cone Facet Orbits (30,240 Facet Inequalities): Pure-Omega Discovery and Zero-Gap Lean 4.36.0 Formalization",
+    "version": "1.0.0",
+    "publication_date": "2026-12-01",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Holographic Entropy Cone", "HEC6", "Facet Orbits", "Contraction Map", "Lean 4", "Pure Omega", "OM-2", "OMSC01"],
+    "description": "<p>I discover and formally verify seven brand-new, pairwise-S7-distinct facet orbits of the N=6 Holographic Entropy Cone (5 x 5,040 + 2 x 2,520 = 30,240 new individual facet inequalities) strictly outside the positive conic hull of all 88,058 live facet orbits in SergioHC95/Holographic-Entropy-Cone@f0a56ab (Dec 1, 2026). Discovered and contraction-solved in 100% pure seeded OM-2 (zero C/gcc/CUDA), cross-checked in Wolfram, and kernel-proved in standalone Lean 4.36.0 (9 files, 1,908 total theorems including 42 headline per-facet theorems and 21 broken-model negative controls, 450,560 hypercube edge checks, 0 sorry, 0 native_decide, standard core axioms only), proving universal validity over arbitrary finite weighted graphs and ordered commutative monoids, 62 linearly independent realized tight graphs, interior realization, and strict conic separation witnesses v_sep against all 88,058 live facets. Sealed in a 3-node bit-exact 672-byte OMSC01 capsule (x0=0x81a546890c227c7f, root=0x102d61ca61d262c8).</p>"
+  }
+}

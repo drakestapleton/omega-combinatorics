@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "First-Ever Construction of the Open Butson Hadamard Matrix BH(110, 6) and Independent Pure-Omega Zero-Axiom Lean 4 Certification of BH(146, 6) Over Z[zeta_6]",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting the first-ever explicit construction of the open Butson Hadamard matrix BH(110, 6) (n=2x55, zero Kronecker decompositions, absent from Czifra-Matolcsi-Szollosi 2026 Table 1, arXiv:2511.11230) alongside an independent Pure-OM-2 non-symmetric 2-circulant construction and zero-axiom Lean 4 certification of BH(146, 6) over Z[zeta_6]. Certified by standalone zero-float Z[x]/(Phi_6(x)) Python verification, zero-Mathlib zero-axiom Lean 4.36.0 (QuantumWorldRecordsW3.lean, 24 theorems, 8 neg_ctrl, 0 axioms across all 30 declarations, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 HMMA exact Gram (0 diffs on both) + OMMA.SF.SP.168128 real-payload sweep (876.264 TFLOP/s, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["Butson Hadamard matrix", "BH(110, 6)", "BH(146, 6)", "non-symmetric 2-circulant", "Eisenstein integers", "Lean 4", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 22d345d43430fcd024eb775579a603836247f4faecfa748a79cdd2b5d9322a7e (x0=a13d8dc274333ebf, root=d096f488e15c4175). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "n": 29,
+  "d": 12,
+  "w": 14,
+  "M": 176,
+  "brouwer_lb": 174,
+  "brouwer_ub": 492,
+  "brouwer_label": "174E-492Po",
+  "external_best": 174,
+  "delta_brouwer": 2,
+  "delta_external": 2,
+  "pairs": 15400,
+  "min_d": 12,
+  "max_ov": 8,
+  "fnv64": "30444ed8ceff50e0",
+  "affine_dim": 26,
+  "code_path": "experiments/brouwer_cwc_records/codes/A_29_12_14_M176.txt",
+  "code_sha256": "81c4982a0460ac799f359d4b93dab3ce6e1bd09def88809222db9b93ee7eb1f5",
+  "brouwer_hex_path": "experiments/brouwer_cwc_records/brouwer_export/a29.12.14.176H",
+  "brouwer_hex_sha256": "1b73ade00951a947c62d54361781ef68f37f74cd4e7b7d340b4ac2efa988ba23",
+  "pure_om2_verify": "PURE_OM2_CWC_VERIFY: PASS n=29 d=12 w=14 M=176 pairs=15400 min_d=12 max_ov=8 bad=0 nc_bad_sum=46 fnv64=0x30444ed8ceff50e0",
+  "bch_summary": null
+}

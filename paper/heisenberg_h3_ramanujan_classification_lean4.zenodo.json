@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Complete Classification of 4-Regular Ramanujan Cayley Graphs on Finite Heisenberg Groups H_3(F_p) via a Zero-Trigonometry Alternating-Triangle-Wave Wall and Zero-Axiom Z[H_3(F_p)] Sum-of-Squares Certificates",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Zero-dependency Lean 4.36.0 core proof (14 theorems, 7 zero-axiom theorems, 4 broken-model negative controls, 0 sorry, 0 native_decide) completely classifying canonical 4-regular Ramanujan Cayley graphs on finite Heisenberg groups H_3(F_p): pure-integer alternating-triangle-wave obstruction proves p >= 7 impossible, while zero-axiom non-abelian Z[H_3(F_p)] SOS certificates verify H_3(F_3) (n=27), the unique maximum H_3(F_5) (n=125, 3.57x above R_circ^nb(4)=35), and 6-regular hexagonal H_3(F_5) (n=125). Includes a 3-node bit-exact 672-byte OMSC01 capsule (MacBook a64macos, DGX Spark aarch64, Pi 5 aarch64).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Ramanujan graphs",
+      "Heisenberg groups",
+      "Cayley graphs",
+      "sum-of-squares",
+      "spectral graph theory",
+      "Lean 4",
+      "OMSC01",
+      "Omega"
+    ],
+    "notes": "Solo human author: M. Drake Stapleton. AI tooling disclosure included in manuscript. OMSC01 capsule SHA-256: 4cf8a92a1dd6f05f5cbf235b7566d55346bb9baed8b84361ec0848a8577be609 (X0=0x8b9b6b64342947ff, ROOT=0xad569548bfa5a68e)."
+  }
+}

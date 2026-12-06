@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "title": "Non-Abelian Finite Simple Group PSL_2(F_8) (n = 504): 36.0x Beyond the Cubic Circulant Barrier and 14.4x Beyond Quartic via Exact Z[PSL_2(F_8)] Polynomial-in-A_S^2 SOS Ramanujan Certificates",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I construct and machine-certify exact cubic (d=3, S_3={88,356,420}, lambda_max=2.728771 < 2*sqrt(2), 36.0x above the cubic circulant barrier R_circ^nb(3)=14) and quartic (d=4, S_4={168,360,71,391}, lambda_max=3.291137 < 2*sqrt(3), 14.4x above R_circ^nb(4)=35) Z[PSL_2(F_8)] polynomial-in-A_S^2 Sum-of-Squares Ramanujan expander certificates on the 504-element non-abelian finite simple group PSL_2(F_8) in standalone zero-Mathlib Lean 4.36.0 (Track3BWave2PSL2F8RamanujanSOS.lean, 10 decls, 4 neg_ctrl_*, 0 sorry, 0 native_decide, zero custom axioms), paired with direct 504x504 pure seeded OM-2 verification and a cross-node bit-exact 672-byte OMSC01 capsule.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "PSL_2(F_8)",
+      "Ramanujan graph",
+      "group ring SOS",
+      "non-abelian Cayley graph",
+      "Lean 4",
+      "OMSC01"
+    ]
+  }
+}

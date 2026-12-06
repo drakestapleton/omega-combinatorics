@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Resolution of Open Legendre Pair Length l = 195 and Two-Circulant-Core Hadamard Matrix H_392 via Pure-Omega Orbit-Space Tabu Search and Zero-Choice Lean 4.36.0",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I construct and formally verify a Legendre pair (A, B) of previously open odd length l = 195, reducing the set of unresolved Legendre pair lengths below 200 from 10 to 9 and yielding an explicit two-circulant-core Hadamard matrix H_392 of order 392 satisfying H_392 * H_392^T = 392 * I_392. Using a 100% pure seeded OM-2 orbit-space steepest-descent tabu collider (lp_orbit_tabu.om, zero C/C++/Python/Wolfram) invariant under the non-palindromic order-12 multiplier subgroup H = <14, 94> <= (Z/195Z)* (30 orbits, 17 independent lags), I discovered an exact solution at step 217,634 with sum(A) = sum(B) = 1 and periodic autocorrelation PAF_A(s) + PAF_B(s) = -2 for all 1 <= s <= 194. I formalize both the general two-circulant-core Hadamard theorem and the concrete l = 195 witness in standalone zero-Mathlib Lean 4.36.0 (proofs/LP195Hadamard392.lean, 45 public theorems, 5 literal broken-model negative controls, 0 sorry, 0 native_decide, 0 Classical.choice, axioms [propext, Quot.sound] only), and seal the independent pure seeded OM-2 verifier (src/omsci_legendre_pair_195_hadamard_392_lean4.om, 77,814 exact checks, 5 math negative controls, 6/6 OMSC01 guards) into a 3-node bit-exact 672-byte OMSC01 capsule across Apple Silicon macOS, DGX Spark AArch64, and Raspberry Pi 5 AArch64.",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Legendre pairs",
+      "Hadamard matrices",
+      "two-circulant-core Hadamard matrix",
+      "periodic autocorrelation",
+      "multiplier subgroup",
+      "combinatorial design",
+      "Lean 4",
+      "OMSC01"
+    ]
+  }
+}

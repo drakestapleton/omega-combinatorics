@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "title": "An Infinite Generalized Pell Curve Family of Primitive Real-Splitting Size-10 Ideal Prouhet-Tarry-Escott Solutions Across Infinitely Many Real Quadratic Fields Q(sqrt(m^2 - 3))",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I construct and formally prove an infinite parametric family of primitive, non-rational, real-splitting Size-10 (Degree-9) Ideal Prouhet-Tarry-Escott solutions spanning infinitely many distinct real quadratic number fields Q(sqrt(m^2 - 3)), governed by the generalized Pell curve (2k-1)^2 - 48*m^2 = -143, with complete factorization S_10(A)-S_10(B) = -5760(m^2-3)(m^2-4)(4m^2-13)(16m^2-49) < 0 and three infinite Pell-unit orbits. Formally proved in standalone Lean 4.36.0 (Wave8PellPte10Family.lean: 32 decls, 0 sorry, 0 native_decide, 4 zero-axiom neg_ctrl_*) and sealed into a 3-node bit-exact 672B pure seeded OM-2 OMSC01 capsule (X0=0x8c8aa966032e80a9, ROOT=0x0ea64eb3bd3f5649, SHA-256 8c6158bed1b0b8864e336c15222b816050caae9d08519b5fd3348e98c91a222a). AI Tooling Disclosure: I am the sole human author; I used an AI research assistant for pure seeded OM-2 verifier authoring, Lean 4.36.0 proof scripting, and verification automation, and independently machine-verified every mathematical claim.",
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111"}],
+    "keywords": ["Prouhet-Tarry-Escott problem", "generalized Pell equation", "real quadratic fields", "Diophantine equations", "Lean 4", "Omega Principia", "OMSC01"],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,104 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,xurl}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{The Abelianization Spectral Wall and a Complete Non-Abelian $\mathbb{Z}[G]$ Sum-of-Squares Ramanujan Tower for Canonical Frobenius Metacyclic Cayley Graphs through $n=222$}
+\author{M.\ Drake Stapleton\\
+\small ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}\sloppy
+I establish a sharp spectral dichotomy for canonical $4$-regular Cayley graphs of non-abelian Frobenius metacyclic groups $G_{p,r,a} = \mathbb{Z}_p \rtimes_a \mathbb{Z}_r$ with generating set $S = \{(1,0), (-1,0), (0,1), (0,-1)\}$ (where $p \ge 3$ is prime and $a \in \mathbb{Z}_p^\times$ has exact multiplicative order $r$). First, by constructing an explicit integer-valued triangle wave on the abelianization quotient $G_{p,r,a}/[G_{p,r,a}, G_{p,r,a}] \cong \mathbb{Z}_r$ and evaluating its exact integer Rayleigh quotient without floating-point arithmetic, I prove in Lean~4.36.0 (\texttt{0 sorry}, \texttt{0 native\_decide}, zero custom axioms) that no canonical $4$-regular Frobenius metacyclic Cayley graph can be Ramanujan for any rank $r \ge 9$: every such graph carries a nontrivial adjacency eigenvalue strictly exceeding $2\sqrt{3}$. Second, I close the entire remaining feasible spectrum $r \in \{4, 5, 6, 7, 8\}$ with explicit non-abelian group-ring $\mathbb{Z}[G]$ sum-of-squares (SOS) certificates $Q^2(4(d-1)e_G - A^2) - (Q^2 \cdot 4(d-1)/n) J_G = B^* B + R$ with $R \succeq 0$ via strict diagonal dominance, reaching $n = 222$ at $r = 6, p = 37, a = 11$ ($6.34\times$ above the exhaustive non-bipartite circulant ceiling $R_{\mathrm{circ}}^{\mathrm{nb}}(4) = 35$), alongside $n = 52$ ($r=4$), $n = 205$ ($r=5$), $n = 203$ ($r=7$), and $n = 136$ ($r=8$). I additionally certify a $5$-regular non-bipartite Frobenius Ramanujan champion at $n = 110$ ($r = 10, p = 11, a = 7$, $2.89\times$ above $R_{\mathrm{circ}}^{\mathrm{nb}}(5) = 38$). All $928$ exact integer SOS coefficients, the $r = 9..20$ obstruction witnesses, and four adversarial tamper negative controls are independently verified in Lean~4.36.0 (\texttt{15} theorems, \texttt{4} negative controls) and in a standalone pure seeded \texttt{OM-2} binary emitting a 672-byte \texttt{OMSC01} proof-carrying capsule with bit-exact 3-node parity across Apple Silicon macOS, NVIDIA DGX Spark \texttt{aarch64}, and Raspberry Pi~5 \texttt{aarch64}.
+\end{abstract}
+
+\section{Introduction and Main Results}
+A finite $d$-regular graph $X$ on $n$ vertices is \emph{Ramanujan} if every nontrivial adjacency eigenvalue $\lambda$ satisfies $|\lambda| \le 2\sqrt{d-1}$ (for non-bipartite graphs, every eigenvalue other than $\lambda_0 = d$). In earlier work I established that abelian non-bipartite circulant graphs hit sharp finite ceilings $R_{\mathrm{circ}}^{\mathrm{nb}}(4) = 35$ and $R_{\mathrm{circ}}^{\mathrm{nb}}(5) = 38$, and demonstrated that passing to non-abelian Frobenius metacyclic groups $G_{p,r,a} = \mathbb{Z}_p \rtimes_a \mathbb{Z}_r$ breaks past those ceilings via exact group-ring sum-of-squares (SOS) certificates.
+
+A natural structural question immediately arises: how far can the cyclic quotient rank $r$ of $G_{p,r,a}$ be pushed for canonical $4$-regular Cayley graphs with generating set
+\[
+S = \{(1,0), (-1,0), (0,1), (0,-1)\}, \qquad |S| = 4?
+\]
+In this paper I prove that the abelianization $G_{p,r,a}/[G_{p,r,a}, G_{p,r,a}] \cong \mathbb{Z}_r$ imposes an exact, unavoidable spectral wall at $r = 9$, and that every admissible rank $r \in \{4, 5, 6, 7, 8\}$ below this wall admits a strictly non-bipartite, non-abelian Ramanujan champion certified by an exact integer $\mathbb{Z}[G]$ SOS identity.
+
+\begin{theorem}[Sharp Abelianization Spectral Wall for $r \ge 9$]\label{thm:wall}
+Let $p \ge 3$ be an odd prime, $r \ge 9$, and $a \in \mathbb{Z}_p^\times$ of exact multiplicative order $r$. Let $X = \mathrm{Cay}(G_{p,r,a}, S)$ be the canonical $4$-regular Frobenius metacyclic Cayley graph. Then $X$ is not Ramanujan: there exists a nonzero integer vector $f : G_{p,r,a} \to \mathbb{Z}$ orthogonal to the constant vector such that
+\[
+\langle A f, f \rangle^2 > 12 \cdot \|f\|_2^4,
+\]
+and hence $\lambda_{\max}^{\mathrm{nontriv}}(X) > 2\sqrt{3}$.
+\end{theorem}
+
+\begin{proof}[Proof sketch (100\% pure-integer Lean~4.36.0 proof)]
+Any function $f(x, k) = g(k)$ lifted from the abelianization quotient $\mathbb{Z}_r$ satisfies $(A f)(x, k) = 2 g(k) + g(k+1) + g(k-1)$ for all $(x,k) \in G_{p,r,a}$, because the two $\mathbb{Z}_p$-generators act trivially on the second coordinate. Taking the discrete triangle wave $g(k)$ on $\mathbb{Z}_r$ (for even $r = 2m$ with $m \ge 5$, and for odd $r = 2m+1$ with $m \ge 4$), the sum $\sum_{k=0}^{r-1} g(k)$ vanishes identically, and the integer Rayleigh quotient $( \sum_k g(k)(2g(k) + g(k+1) + g(k-1)) )^2 - 12 (\sum_k g(k)^2)^2$ simplifies in closed polynomial form to a strictly positive integer for all $m \ge 5$ (even case) and all $m \ge 4$ (odd case). The full induction and polynomial positivity inequalities are formally proved in \path{proofs/Wave9FrobeniusAbelianizationWall.lean} as \path{frob_abelianization_obstruction_even} and \path{frob_abelianization_obstruction_odd} with zero floating-point arithmetic and zero trigonometric functions.
+\end{proof}
+
+\begin{theorem}[Complete $r \in \{4,5,6,7,8\}$ Tower and $5$-Regular Champion]\label{thm:tower}
+Each of the six non-abelian, non-bipartite Frobenius metacyclic Cayley graphs listed in Table~\ref{tab:tower} is strictly Ramanujan, certified by an exact symmetric integer vector $b \in \mathbb{Z}^n$ with scale $Q = 10^5$ satisfying
+\[
+Q^2\bigl(4(d-1)e_G - A^2\bigr) - \frac{4(d-1)Q^2}{n} J_G = B^* B + R,
+\]
+where $B = \sum_{g \in G} b_g L_g$ is the left-convolution operator in $\mathbb{Z}[G]$ and the residual $R$ is strictly diagonally dominant ($R_{e} > \sum_{g \neq e} |R_g|$), hence positive semidefinite by Gershgorin's circle theorem.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{Exact $\mathbb{Z}[G]$ SOS Ramanujan tower across all feasible ranks $r \in \{4,5,6,7,8\}$ ($d=4$) and $5$-regular champion ($d=5$, $r=10$).}
+\label{tab:tower}
+\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+$d$ & $r$ & $p$ & $a$ & $n = pr$ & Ratio vs.\ $R_{\mathrm{circ}}^{\mathrm{nb}}(d)$ & $b_e$ ($Q=10^5$) & Margin $\delta_{\mathrm{SOS}}$ & Lean Theorem \\
+\midrule
+4 & 4 & 13 & 5 & 52 & $1.49\times$ & 279295 & $>0$ & \path{cert_d4_r4_n52} \\
+4 & 5 & 41 & 10 & 205 & $5.86\times$ & 277762 & $>0$ & \path{cert_d4_r5_n205} \\
+4 & 6 & 37 & 11 & 222 & $6.34\times$ & 276238 & $>0$ & \path{cert_d4_r6_n222} \\
+4 & 7 & 29 & 7 & 203 & $5.80\times$ & 277458 & $>0$ & \path{cert_d4_r7_n203} \\
+4 & 8 & 17 & 2 & 136 & $3.89\times$ & 279095 & $>0$ & \path{cert_d4_r8_n136} \\
+5 & 10 & 11 & 7 & 110 & $2.89\times$ & 319819 & $>0$ & \path{cert_d5_r10_n110} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Non-Abelian Group-Ring SOS Verification}
+Because $G_{p,r,a}$ is non-abelian whenever $p \ge 3$, $r \ge 2$, and $a \not\equiv 1 \pmod p$ (proved as \path{frob_nonabelian}), the adjacency operator $A$ does not commute with the standard abelian Fourier basis. Instead, I verify the Ramanujan inequality directly in the non-abelian group ring $\mathbb{Z}[G]$ via the Rayleigh identity (\path{nonabelian_group_ring_sos_rayleigh}): for any vector $v \in \mathbb{Z}^n$ orthogonal to the all-ones vector,
+\[
+Q^2 \bigl(4(d-1)\|v\|_2^2 - \|A v\|_2^2\bigr) = \|B v\|_2^2 + \langle R v, v \rangle \ge 0.
+\]
+The Lean~4.36.0 proof \path{proofs/Wave9FrobeniusAbelianizationWall.lean} encodes the exact $n$-element integer vector $b$ for all six champions ($52+205+222+203+136+110 = 928$ exact integer coefficients) in balanced binary lookup trees (\texttt{ITree}/\texttt{NTree}) and checks both symmetry ($b_{g^{-1}} = b_g$) and strict diagonal dominance of $R$ via pure kernel reduction (\texttt{rfl}, \texttt{0 sorry}, \texttt{0 native\_decide}, zero custom axioms). Four broken-model negative controls (\path{neg_ctrl_1_tamper_b0}, \path{neg_ctrl_2_asym_b}, \path{neg_ctrl_3_r9_obstruction_witness}, and \path{neg_ctrl_4_bad_automorphism}) verify that coefficient tampering, symmetry breaking, $r=9$ obstruction bypass, and invalid semidirect automorphisms are all strictly rejected.
+
+\section{Pure Seeded \texttt{OM-2} Capsule and 3-Node Bit-Exact Parity}
+I compiled the standalone pure seeded \texttt{OM-2} verifier \path{src/omsci_frobenius_abelianization_wall_ramanujan_tower_n222.om} with zero C dependencies and audited it via \texttt{omega-inspector scan --strict --json} (\texttt{rc=0}, \texttt{verdict=CLEAN}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}). The binary independently re-checks all six $\mathbb{Z}[G]$ SOS certificates ($928$ coefficients), the $r = 9..20$ abelianization obstruction, all four adversarial negative controls, and all six \texttt{OMSC01} capsule guards before emitting the 672-byte capsule \path{paper/frobenius_abelianization_wall_ramanujan_tower_n222.omp}. Table~\ref{tab:parity} records bit-exact SHA-256 parity across three independent ARM64 hosts, alongside \texttt{omega-inspector verify-capsule} (\texttt{rc=0 PASS}) and single-bit tamper rejection at byte~192 (\texttt{rc=61 FAIL}).
+
+\begin{table}[htbp]
+\centering
+\caption{3-node bit-exact \texttt{OMSC01} capsule parity and verification metadata (Paper \#193).}
+\label{tab:parity}
+\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Field & Verified Value \\
+\midrule
+Capsule File & \path{paper/frobenius_abelianization_wall_ramanujan_tower_n222.omp} (672 B) \\
+MacBook \texttt{a64macos} SHA-256 & \path{cdbe98a13eb5c14996d55df9c34d844e70e8120222b7258c6871f1ccff716f06} \\
+DGX Spark \texttt{aarch64} SHA-256 & \path{cdbe98a13eb5c14996d55df9c34d844e70e8120222b7258c6871f1ccff716f06} \\
+Raspberry Pi~5 \texttt{aarch64} SHA-256 & \path{cdbe98a13eb5c14996d55df9c34d844e70e8120222b7258c6871f1ccff716f06} \\
+Goldilocks $X_0$ / Root Digest & \path{0xcafbaba98d9edb05} / \path{0xdcbd7b822f87ad05} \\
+Witness Hash & \path{0xf6ab1efa08625db9} (\texttt{SOS\_COEFFS\_VERIFIED=928}) \\
+Lean~4.36.0 Proof & \path{proofs/Wave9FrobeniusAbelianizationWall.lean} (15 thms, 4 neg ctrls, 0 sorry) \\
+GPU Scope & \texttt{NOT\_RUN} (CPU-only exact arithmetic \& formal proof) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{AI Tooling Disclosure}
+I am the sole human author of this manuscript and its mathematical claims. I used AI coding and theorem-proving assistants during exploratory search, Lean~4 formalization, pure-\texttt{OM-2} verifier authoring, and manuscript formatting. All mathematical assertions, integer SOS certificates, Lean~4 kernel checks, and 3-node \texttt{OMSC01} capsule hashes were independently verified deterministically without relying on unverified AI output.
+
+\end{document}

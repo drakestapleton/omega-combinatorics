@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "Two Direct LABS World-Record Beats Over Zhang et al. (2025) at N = 108 (E = 666 < 670) and N = 118 (E = 799 < 807) in Pure Seeded Omega (OM-2) with Zero-Axiom Lean 4 Proofs",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting two direct LABS world-record beats over Zhang, Shen, Kumar, and Pistoia (April 2025, arXiv:2504.00987, A100 C++/CUDA Table II) discovered in 100% Pure Seeded Omega (OM-2): N = 108 achieving E = 666 < 670 (-4 E, F = 8.7568) and N = 118 achieving E = 799 < 807 (-8 E, F = 8.7134). Certified by standalone exact-integer Python 3 verification, zero-Mathlib zero-axiom Lean 4.36.0 (LabsWorldRecordsW10.lean, 8 theorems, 6 neg_ctrl, 0 axioms across all 10 declarations, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 OMMA.SF.SP.168128 real-payload sweep (970.938 TFLOP/s, 1,108.307 TFLOP executed, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["LABS", "low autocorrelation binary sequences", "merit factor", "memetic tabu search", "Lean 4", "formal verification", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: a415880a9138d4c1d035c038d0c8feb1bac7324ed9fab672cadd60c76c425472 (x0=1582931dc96f23ea, root=eb0704fab4ae0031). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

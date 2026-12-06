@@ -1,0 +1,55 @@
+ORBIT_ID: NEW9_4
+PAPER: #288
+DOI: 10.5281/zenodo.24803637
+N: 9  PARTIES: 10 (A..I + purifier O)
+HASH: 0x9601ef99a58072c0
+VERIFICATION_TIER: lean4_full_rank_facet
+LEAN_CERT: proofs/HecN9FirstOrbits/NewHEC9Facet_4.lean
+M_LHS: 13  N_RHS_SPLIT: 16  LHS_WEIGHT: 14  MAX_COEFF: 2
+STAB_SIZE: 1  ORBIT_SIZE: 3628800  HYPERCUBE_EDGES: 53248
+MAP_BIN: hippelainen/maps_bin/NEW9_4_map.bin  SHA256: 79c99518b53c2f20df0acb41a0b28c8c02e5fd23c7ecdc775d0955d655a1446c
+
+[LHS_TERMS] idx bitmask alpha subset
+   0  0x0119  1  ADEI
+   1  0x010e  1  BCDI
+   2  0x0186  2  BCHI
+   3  0x0097  1  ABCEH
+   4  0x0117  1  ABCEI
+   5  0x005b  1  ABDEG
+   6  0x011b  1  ABDEI
+   7  0x00b5  1  ACEFH
+   8  0x0195  1  ACEHI
+   9  0x006e  1  BCDFG
+  10  0x015a  1  BDEGI
+  11  0x0077  1  ABCEFG
+  12  0x00e7  1  ABCFGH
+
+[RHS_TERMS_SPLIT] idx bitmask beta subset
+   0  0x0011  1  AE
+   1  0x0011  1  AE
+   2  0x0086  1  BCH
+   3  0x0106  1  BCI
+   4  0x004a  1  BDG
+   5  0x010a  1  BDI
+   6  0x0184  1  CHI
+   7  0x0118  1  DEI
+   8  0x00a5  1  ACFH
+   9  0x0066  1  BCFG
+  10  0x011f  1  ABCDEI
+  11  0x0197  1  ABCEHI
+  12  0x0197  1  ABCEHI
+  13  0x015b  1  ABDEGI
+  14  0x007f  1  ABCDEFG
+  15  0x00f7  1  ABCEFGH
+
+[PARTY_BOUNDARY_ROWS] party x_p_hex y_p_hex
+  A  0x19f9  0x00fd03
+  B  0x1e7e  0x00fe3c
+  C  0x1b9e  0x00df4c
+  D  0x0663  0x0064b0
+  E  0x0df9  0x00fc83
+  F  0x1a80  0x00c300
+  G  0x1e20  0x00e210
+  H  0x118c  0x009944
+  I  0x0557  0x003ce8
+  O  0x0000  0x000000

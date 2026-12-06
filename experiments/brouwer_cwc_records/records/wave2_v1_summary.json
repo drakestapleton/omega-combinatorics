@@ -1,0 +1,63 @@
+{
+  "records": [
+    {
+      "n": 32,
+      "d": 12,
+      "w": 15,
+      "M": 638,
+      "brouwer_lb": 630,
+      "brouwer_ub": 2511,
+      "brouwer_label": "630Sta-2511L",
+      "external_best": 633,
+      "delta_brouwer": 8,
+      "delta_external": 5,
+      "pairs": 203203,
+      "min_d": 12,
+      "max_ov": 9,
+      "fnv64": "736542cc887d100e",
+      "affine_dim": 20,
+      "code_path": "experiments/brouwer_cwc_records/codes/A_32_12_15_M638.txt",
+      "code_sha256": "58468cf5a4d32c052e75e0ff4bceafba1e8060bda4de00ce388219a4755f5188",
+      "brouwer_hex_path": "experiments/brouwer_cwc_records/brouwer_export/a32.12.15.638H",
+      "brouwer_hex_sha256": "e01ab98d37a2154b17c83317dedb72a6061e113f356df804296e4d13a34a217d",
+      "pure_om2_verify": "PURE_OM2_CWC_VERIFY: PASS n=32 d=12 w=15 M=638 pairs=203203 min_d=12 max_ov=9 bad=0 nc_bad_sum=87 fnv64=0x736542cc887d100e",
+      "bch_summary": {
+        "coset_e_hex": "0x7036cf90",
+        "base_count": 553,
+        "ext_count": 85
+      }
+    },
+    {
+      "n": 32,
+      "d": 12,
+      "w": 13,
+      "M": 439,
+      "brouwer_lb": 435,
+      "brouwer_ub": 1497,
+      "brouwer_label": "435Sta-1497Po",
+      "external_best": 435,
+      "delta_brouwer": 4,
+      "delta_external": 4,
+      "pairs": 96141,
+      "min_d": 12,
+      "max_ov": 7,
+      "fnv64": "caa1bedeec8c6a1c",
+      "affine_dim": 20,
+      "code_path": "experiments/brouwer_cwc_records/codes/A_32_12_13_M439.txt",
+      "code_sha256": "6874bb42c0f1bbc4c09680c8f7dddb34687b1c2fca60d0442e610b1e57188c5f",
+      "brouwer_hex_path": "experiments/brouwer_cwc_records/brouwer_export/a32.12.13.439H",
+      "brouwer_hex_sha256": "6c436c97e220b7630b87cabcda7798845c567cf26b345d2695e70a4b62c740f8",
+      "pure_om2_verify": "PURE_OM2_CWC_VERIFY: PASS n=32 d=12 w=13 M=439 pairs=96141 min_d=12 max_ov=7 bad=0 nc_bad_sum=41 fnv64=0xcaa1bedeec8c6a1c",
+      "bch_summary": {
+        "coset_e_hex": "0xb0b00be8",
+        "base_count": 389,
+        "ext_count": 50
+      }
+    }
+  ],
+  "lean": {
+    "lean_path": "proofs/BrouwerCwcD12Wave2WorldRecords.lean",
+    "theorem_count": 100,
+    "sha256": "f459d6f5809d0c84a6a796e8ea4c79e25a88dceb88276b58eb8d028dfafa5f82"
+  }
+}

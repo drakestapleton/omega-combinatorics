@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Sharp 2-Transitive Groups of Order 72 (AGL_1(F_9) vs. Zassenhaus Near-Field M_9 = F_9 rtimes Q_8): Universal Klein-4 Abelianization Bipartiteness Obstruction and Exact Z[AGL_1(F_9)] Cubic and Quartic Ramanujan SOS Certificates in Zero-Mathlib Lean 4",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Zero-dependency Lean 4.36.0 formalization (0 sorry, 0 native_decide, 5 strictly zero-axiom theorems, 2 constructive universal theorems, 4 zero-axiom negative controls) proving the universal Klein-4 abelianization bipartiteness obstruction on Zassenhaus near-field M_9 (all 5,184 pairs + 9 involutions in kernel) versus exact Z[AGL_1(F_9)] cubic (8.79x margin, 5.14x above 14) and quartic (10.56x margin, 2.06x above 35) two-sided Ramanujan SOS certificates, paired with a 3-node bit-exact pure seeded OM-2 OMSC01 proof capsule. Sole author: M. Drake Stapleton (ORCID 0009-0002-6890-7111).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Ramanujan graphs",
+      "Sharp 2-transitive groups",
+      "Zassenhaus near-field",
+      "AGL_1(F_9)",
+      "Sum of squares",
+      "Lean 4",
+      "Formal verification",
+      "OMSC01"
+    ],
+    "license": "cc-by-4.0",
+    "version": "1.0.0",
+    "access_right": "open"
+  }
+}

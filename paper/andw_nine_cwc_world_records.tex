@@ -1,0 +1,115 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype}
+\emergencystretch=3em
+\sloppy
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\title{\textbf{Nine Certified Lower Bounds for Binary Constant-Weight Codes $A(n, 4, w)$ ($25 \le n \le 28$, $5{,}808{,}102$ Codewords):\\Pure-Omega Exact-Penalty Barrier Annealing and Codeword-Level Lean~4.36.0 Kernel Proofs}}
+\author{M. Drake Stapleton\\AIEN (Omega Principia) \texttt{<drake@aienos.com>} \quad ORCID: 0009-0002-6890-7111}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+I establish nine strictly improved lower bounds for binary constant-weight codes $A(n, 4, w)$ with minimum Hamming distance $d = 4$ and word length $25 \le n \le 28$: $A(25,4,12) \ge 231{,}654$ ($+100$), $A(26,4,12) \ge 402{,}372$ ($+231$), $A(27,4,10) \ge 334{,}992$ ($+124$), $A(27,4,12) \ge 686{,}332$ ($+105$), $A(27,4,13) \ge 791{,}677$ ($+141$), $A(28,4,9) \ge 263{,}089$ ($+81$), $A(28,4,10) \ge 509{,}014$ ($+16$), $A(28,4,12) \ge 1{,}167{,}971$ ($+16$), and $A(28,4,13) \ge 1{,}421{,}001$ ($+81$), totaling $5{,}808{,}102$ certified codewords strictly beyond the full symmetry, shortening, and padding closure of all checked public tables and registries as of December~1, 2026 (Brouwer's live \texttt{Andw.html}, Race's 2026-11-25 Zenodo release \texttt{10.5281/zenodo.24544651}, Quantavane, and Palomar). All nine codes are $100\%$ self-contained and use zero external 2026 component files, combining seven new asymmetric truncated-support Johnson-graph partitions discovered by my pure seeded \texttt{OM-2} Exact-Penalty Per-Color Barrier Simulated Annealing engine (\texttt{om\_phi\_sa}) with two explicit cyclic Steiner large sets and nineteen 2010 Brouwer--Etzion partitions. Closing the codeword-inspection gap of summary-table mechanizations, my standalone Lean~4.36.0 proof suite (zero Mathlib, $33$ files, $976{,}971$~B, $148$ public \texttt{theorem} declarations, $0$ \texttt{private}, $0$ \texttt{lemma}, $4$ broken-model negative controls, \texttt{0 sorry}, \texttt{0 native\_decide}, standard core axioms \texttt{[propext, Classical.choice, Quot.sound]} only, $0$ warnings) kernel-verifies every codeword in all $31$ \texttt{BitTrie} component codebooks via \texttt{rfl} and constructs an explicit total map $f : \mathrm{Fin}\,M \to (\mathrm{Fin}\,n \to \mathrm{Bool})$ proving \texttt{HasConstantWeightCode n 4 w M}. A $70{,}557$-byte pure-\texttt{OM-2} verifier ($75{,}124$-byte Linux AArch64 ELF) live-checks all $31$ partitions ($1{,}185{,}676$ distance-$2$ edge checks, $0$ errors, \texttt{fnv64=0xdfbfcfd61a738b0b}), all $9$ bounds, and $4/4$ runtime negative controls, sealing a $3$-node bit-exact $672$-byte \texttt{OMSC01} capsule (\texttt{x0=0xef3dfe97a406b645}, \texttt{root=0x10fb7030f7aced56}).
+\end{abstract}
+
+\section{Introduction \& Checked-Sources Novelty Closure}
+A binary constant-weight code of length $n$, minimum Hamming distance $d$, and constant weight $w$ is a subset $\mathcal{C} \subseteq \{0,1\}^n$ where every word has exactly $w$ ones and every pair of distinct words differs in at least $d$ coordinates; $A(n, d, w)$ denotes the maximum cardinality $|\mathcal{C}|$. For $d = 4$, Graham--Sloane and Brouwer--Etzion product-partition constructions split $n = n_1 + n_2$ and pair distance-$4$ partitions of Johnson graphs $J(n_1, k_1)$ and $J(n_2, k_2)$ across layers $k_1 + k_2 = w$ with fixed parity $k_1 \equiv p \pmod{2}$.
+
+I audited all nine bounds strictly against the checked public sources as of December~1, 2026:
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item \textbf{Brouwer Live Table \& Archive:} \texttt{https://aeb.win.tue.nl/\allowbreak codes/\allowbreak Andw.html} ($333$ $d=4$ cells, checked Dec.~1, 2026) and \texttt{https://aeb.win.tue.nl/\allowbreak codes/\allowbreak partitions/} (Brouwer--Etzion 2011, \texttt{https://aeb.win.tue.nl/\allowbreak preprints/\allowbreak cw4p.pdf}).
+\item \textbf{Race (2026-11-25):} C.~L.~Race, \emph{Thirty-Six Improved Lower Bounds for Binary Constant-Weight Codes $A(n,4,w)$ ($24 \le n \le 30$)}, Zenodo DOI \texttt{10.5281/\allowbreak zenodo.24544651} (\texttt{https://zenodo.org/\allowbreak records/\allowbreak 24544651}, $36$ records reflected as \texttt{Ra}/\texttt{Ra2} in Brouwer's live table). All nine constructions here use zero files from Race (2026).
+\item \textbf{Quantavane \& Palomar:} \texttt{https://quantavane.com/\allowbreak results/\allowbreak records.json} ($39$ constant-weight records, $15$ at $d=4$, checked Dec.~1, 2026) and the recent $200$-entry feed \texttt{https://data.palomar-registry.org/\allowbreak recent.json} (checked Dec.~1, 2026; not an exhaustive registry; $0$ matching binary constant-weight code records).
+\end{enumerate}
+Closing $\text{Brouwer} \cup \text{Race}(n=24..30) \cup \text{Quantavane}$ under complement symmetry $A(n,4,w)=A(n,4,n-w)$, shortening-on-$1$, shortening-on-$0$, and zero-padding leaves every baseline in Table~\ref{tab:records} strictly below my certified lower bounds.
+
+\begin{theorem}[Nine Certified $A(n,4,w)$ Lower Bounds]\label{thm:main}
+For each row $(n, w, M)$ of Table~\ref{tab:records}, there exists an explicit binary constant-weight code $\mathcal{C} \subseteq \{0,1\}^n$ of weight $w$, minimum Hamming distance $d \ge 4$, and cardinality $|\mathcal{C}| = M$, kernel-proved in standalone Lean~4.36.0 as \texttt{AndwRecords.world\_record\_A\_\textit{n}\_4\_\textit{w}} ($\sum M = 5{,}808{,}102$).
+\end{theorem}
+
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{rlrrrrrrrrl}
+\toprule
+\textbf{\#} & \textbf{Param} & \textbf{Live Best} & \textbf{2010} & \textbf{New $M$} & \textbf{$\Delta$Live} & \textbf{$\Delta$2010} & \textbf{Split} & \textbf{$(w\!-\!1)$-Shadows} & \textbf{New Part.} & \textbf{Lean \texttt{world\_record\_*}}\\
+\midrule
+1 & $A(25,4,12)$ & 231,554 (Ra) & 231,530 & \textbf{231,654} & \textbf{+100} & +124 & 12+13, $p\!=\!0$ & 2,779,848 & \texttt{OUR\_K7} & \texttt{A\_25\_4\_12} \\
+2 & $A(26,4,12)$ & 402,141 (Ra) & 401,937 & \textbf{402,372} & \textbf{+231} & +435 & 12+14, $p\!=\!0$ & 4,828,464 & \texttt{OUR\_K4,K5} & \texttt{A\_26\_4\_12} \\
+3 & $A(27,4,10)$ & 334,868 (Ra) & 334,859 & \textbf{334,992} & \textbf{+124} & +133 & 13+14, $p\!=\!0$ & 3,349,920 & \texttt{OUR\_S4} & \texttt{A\_27\_4\_10} \\
+4 & $A(27,4,12)$ & 686,227 (Ra) & 686,164 & \textbf{686,332} & \textbf{+105} & +168 & 13+14, $p\!=\!0$ & 8,235,984 & \texttt{OUR\_S4,S3} & \texttt{A\_27\_4\_12} \\
+5 & $A(27,4,13)$ & 791,536 (Ra) & 791,461 & \textbf{791,677} & \textbf{+141} & +216 & 13+14, $p\!=\!1$ & 10,291,801 & \texttt{OUR\_S4,S3} & \texttt{A\_27\_4\_13} \\
+6 & $A(28,4,9)$  & 263,008 (p)  & 263,008 & \textbf{263,089} & \textbf{+81}  & +81  & 14+14, $p\!=\!0$ & 2,367,801 & \texttt{OUR\_M1} & \texttt{A\_28\_4\_9} \\
+7 & $A(28,4,10)$ & 508,998 (Ra) & 508,952 & \textbf{509,014} & \textbf{+16}  & +62  & 14+14, $p\!=\!0$ & 5,090,140 & \texttt{OUR\_K1} ($\times 2$) & \texttt{A\_28\_4\_10} \\
+8 & $A(28,4,12)$ & 1,167,955 (Ra) & 1,167,909 & \textbf{1,167,971} & \textbf{+16} & +62 & 14+14, $p\!=\!0$ & 14,015,652 & \texttt{OUR\_K1} ($\times 2$) & \texttt{A\_28\_4\_12} \\
+9 & $A(28,4,13)$ & 1,420,920 (p) & 1,420,920 & \textbf{1,421,001} & \textbf{+81} & +81 & 14+14, $p\!=\!0$ & 18,473,013 & \texttt{OUR\_M1} & \texttt{A\_28\_4\_13} \\
+\midrule
+\textbf{All} & \textbf{9 codes} & --- & --- & \textbf{5,808,102} & \textbf{+895} & \textbf{+1,362} & --- & \textbf{69,432,623} & \textbf{7 partitions} & \textbf{9/9 Lean 4.36.0} \\
+\bottomrule
+\end{tabular}
+\caption{Nine certified binary constant-weight code lower bounds $A(n,4,w) \ge M$ strictly beating the symmetry + shortening + padding closure of all checked \texttt{2026-12-01} public tables and registries. Every explicit codeword across all nine codes was also materialized and $(w-1)$-shadow-checked ($69{,}432{,}623$ unique shadows, $0$ collisions).}
+\label{tab:records}
+\end{table*}
+
+\section{Exact-Penalty Barrier Annealing in Pure \texttt{OM-2}}
+In a product-partition layer $(k_1, k_2)$ with $k_1 + k_2 = w$, pairing a $K$-class partition $P_1$ of $J(n_1, k_1)$ having class sizes $w_1 \ge \dots \ge w_K$ with a $K$-class partial packing $P_2 = (C_1, \dots, C_K)$ of $J(n_2, k_2)$ contributes $\sum_{c=1}^{K} w_c |C_c|$ codewords. When the source partition of $J(n_2, k_2)$ has $K_{\mathrm{src}} > K$ classes, truncating to $K$ classes frees a reservoir of uncolored vertices in $J(n_2, k_2)$.
+
+My seven standalone pure seeded \texttt{OM-2} discovery engines (\texttt{src/\allowbreak omsci\_andw\_phi\_sa\_\allowbreak OUR\_*.om}, $14{,}027$--$15{,}380$~B each, zero C/\texttt{gcc}/CUDA) maximize the \textbf{Exact-Penalty Per-Color Barrier Potential} over $\mathrm{col} : V(J(n_2,k_2)) \to \{0, 1, \dots, K\}$:
+$$\Phi(\mathrm{col}) = \sum_{c=1}^{K} \Bigl( w_c |C_c| - (w_c + \delta) E(C_c) \Bigr), \qquad \delta = 1,$$
+where $E(C_c)$ counts monochromatic Hamming-distance-$2$ edges inside color class $C_c$.
+
+\begin{proposition}[Exact Penalty \& Unit Barrier]\label{prop:exact}
+For any $\delta > 0$, uncoloring either endpoint of a monochromatic distance-$2$ edge in class $c$ increases $\Phi$ by at least $-w_c + (w_c + \delta) = +\delta > 0$. Hence every global maximizer of $\Phi$ is strictly conflict-free ($E(C_c) = 0$ for all $c$), while transient single-edge hops cost only $-\delta = -1$ independent of weight tier $w_c$.
+\end{proposition}
+
+This uniform $-1$ barrier enables multi-color Kempe/ejection cascades across the uncolored reservoir without melting top weight classes. Table~\ref{tab:parts} lists all seven newly discovered pure-\texttt{OM-2} partitions (each paired with explicit cyclic large sets \texttt{LS13} on $J(13,3)$ and shortened \texttt{LS15m1} on $J(14,3)$, nineteen 2010 Brouwer--Etzion partitions, and algebraic weight-$0,1,2$ partitions).
+
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{4.0pt}
+\begin{tabular}{llrrll}
+\toprule
+\textbf{ID} & \textbf{Graph} & $K$ & \textbf{Packed / Total} & \textbf{Exact Class Sizes (Non-Increasing)} & \textbf{Pure-\texttt{OM-2} Discovery Source} \\
+\midrule
+\texttt{OUR\_K7} & $J(13,6)$ & 9 & 1,367 / 1,716 & 166, 166, 166, 159, 150, 149, 142, 137, 132 & \texttt{src/omsci\_andw\_phi\_sa\_OUR\_K7.om} \\
+\texttt{OUR\_K4} & $J(14,6)$ & 12 & 2,771 / 3,003 & 278, 276, 272, 257, 249, 229, 227, 222, 213, 209, 186, 153 & \texttt{src/omsci\_andw\_phi\_sa\_OUR\_K4.om} \\
+\texttt{OUR\_K5} & $J(14,6)$ & 9 & 2,234 / 3,003 & 278, 276, 272, 258, 249, 231, 229, 224, 217 & \texttt{src/omsci\_andw\_phi\_sa\_OUR\_K5.om} \\
+\texttt{OUR\_S4} & $J(14,6)$ & 13 & 2,922 / 3,003 & 278, 276, 272, 257, 249, 229, 225, 221, 210, 207, 189, 184, 125 & \texttt{src/omsci\_andw\_phi\_sa\_OUR\_S4.om} \\
+\texttt{OUR\_S3} & $J(14,6)$ & 13 & 2,930 / 3,003 & 278, 276, 272, 259, 248, 229, 225, 220, 210, 207, 187, 181, 138 & \texttt{src/omsci\_andw\_phi\_sa\_OUR\_S3.om} \\
+\texttt{OUR\_M1} & $J(14,5)$ & 13 & 1,937 / 2,002 & 169, 169, 169, 169, 157, 156, 150, 149, 145, 144, 133, 123, 104 & \texttt{src/omsci\_andw\_phi\_sa\_OUR\_M1.om} \\
+\texttt{OUR\_K1} & $J(14,6)$ & 13 & 2,931 / 3,003 & 278, 276, 272, 259, 248, 229, 226, 219, 210, 208, 186, 180, 140 & \texttt{src/omsci\_andw\_phi\_sa\_OUR\_K1.om} \\
+\bottomrule
+\end{tabular}
+\caption{Seven newly discovered asymmetric truncated-support Johnson-graph partitions synthesized by pure seeded \texttt{OM-2} \texttt{om\_phi\_sa}.}
+\label{tab:parts}
+\end{table*}
+
+\section{Codeword-Level Standalone Lean~4.36.0 Formalization}
+All $33$ standalone Lean files in \texttt{proofs/\allowbreak AndwNineCwcRecords/} ($976{,}971$ exact bytes; archived on Zenodo as \texttt{AndwWorldRecords.lean} plus deterministic \texttt{AndwRecords\_\allowbreak 32\_modules.tar.gz}) build from scratch under official Lean~4.36.0 (commit \texttt{611c117b}, pure \texttt{Init}, zero Mathlib, $0$ warnings) totaling \textbf{$148$ public \texttt{theorem} declarations} ($0$ \texttt{private}, $0$ \texttt{lemma}; \texttt{0 sorry}, \texttt{0 admit}, \texttt{0 native\_decide}, \texttt{0} custom axioms, \texttt{\#print axioms} $\subseteq$ \texttt{[propext, Classical.choice, Quot.sound]}):
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \texttt{AndwRecords/ProductPartitionCore.lean} ($46$ public \texttt{theorem}s, $44{,}759$~B): Defines \texttt{Word n := Fin n -> Bool}, \texttt{hammingWeight}, \texttt{hammingDist}, and the canonical predicate \texttt{HasConstantWeightCode n d w M} directly over binary words (zero semantic gap). Proves soundness of structurally recursive \texttt{BitTrie} checkers \texttt{checkWeight}, \texttt{checkDist2}, and \texttt{countColor}, plus \texttt{buildLayer}, \texttt{addLayer}, and \texttt{CodePartition.complement} preserving distance $\ge 4$. Includes four broken-model negative controls: \texttt{neg\_ctrl\_1\_\allowbreak dist2\_collision\_rejected}, \texttt{neg\_ctrl\_2\_\allowbreak wrong\_weight\_rejected}, \texttt{neg\_ctrl\_3\_\allowbreak overstated\_count\_rejected}, and \texttt{neg\_ctrl\_4\_\allowbreak impossible\_A442\_ge\_3} ($\neg \mathrm{HasConstantWeightCode}\,4\,4\,2\,3$).
+\item \texttt{AndwRecords/Comp\_*.lean} ($31$ modules, $3$ public \texttt{theorem}s each $= 93$): Each component codebook is stored as an explicit depth-$n$ \texttt{BitTrie} whose exact weight, zero distance-$2$ conflicts, and exact color counts are kernel-proved purely by \texttt{rfl} (zero axioms per component certificate).
+\item \texttt{AndwWorldRecords.lean} ($9$ public \texttt{theorem}s, $12{,}817$~B): Assembles all nine \texttt{world\_record\_A\_*} theorems totaling $5{,}808{,}102$ codewords and prints \texttt{\#print axioms} for all $9$ headline theorems and $4$ negative controls.
+\end{itemize}
+
+\section{Pure-\texttt{OM-2} Live Replay, Reproducibility \& Scope}
+The standalone pure-\texttt{OM-2} verifier \texttt{src/\allowbreak omsci\_andw\_nine\_cwc\_world\_records.om} ($70{,}557$~B source; $75{,}124$~B Linux AArch64 ELF; $116{,}832$~B macOS ARM64 Mach-O; $268{,}492$~B Linux x86-64 ELF) live-verifies all $31$ component partitions ($1{,}055{,}508$ component distance-$2$ checks, $0$ collisions; $1{,}185{,}676$ total checks including $4$ runtime negative controls; \texttt{fnv64=0xdfbfcfd61a738b0b}), all $9$ product totals ($5{,}808{,}102$ codewords), $4/4$ runtime negative controls injecting distance-$2$ collisions into \texttt{OUR\_K7} ($5$), \texttt{OUR\_K5} ($6$), \texttt{OUR\_M1} ($3$), and \texttt{LS13} ($3$), and $6/6$ \texttt{OMSC01} capsule guards (reporting Lean counts strictly as \texttt{lean4\_pinned\_receipt\_metadata}). Independently, \texttt{verify\_independent.py --all-explicit} (bundled in \texttt{andw\_components\_\allowbreak and\_replay.tar.gz} and summarized in \texttt{receipts/\allowbreak exact\_algebra\_\allowbreak andw\_nine\_cwc\_\allowbreak world\_records\_checks.md}) materializes all $5{,}808{,}102$ codewords and confirms $69{,}432{,}623/69{,}432{,}623$ unique $(w-1)$-shadows ($0$ collisions).
+
+From a flat Zenodo download directory, every standalone Lean~4.36.0 proof rebuilds offline via (matching \texttt{REPRODUCE.md}):
+\begingroup\scriptsize\begin{verbatim}
+tar -xzf AndwRecords_32_modules.tar.gz
+LEAN_PATH=. lean -o AndwRecords/ProductPartitionCore.olean \
+  AndwRecords/ProductPartitionCore.lean
+for f in AndwRecords/Comp_*.lean; do
+  LEAN_PATH=. lean -o "${f%.lean}.olean" "$f"
+done
+LEAN_PATH=. lean -o AndwWorldRecords.olean \
+  AndwWorldRecords.lean
+\end{verbatim}\endgroup
+All ten attached pure-\texttt{OM-2} sources (\texttt{src/\allowbreak omsci\_andw\_nine\_cwc\_world\_records.om}, \texttt{src/\allowbreak omsci\_andw\_nine\_cwc\_world\_records\_publish.om}, \texttt{src/\allowbreak omsci\_core.om}, and the seven \texttt{src/\allowbreak omsci\_andw\_phi\_sa\_OUR\_*.om} solvers) compile cleanly across \texttt{a64macos}, \texttt{aarch64}, and \texttt{x86linux}. The sealed $672$-byte \texttt{OMSC01} capsule \texttt{paper/\allowbreak andw\_nine\_cwc\_world\_records.omp} (SHA-256 \texttt{24db2eb47ee16ae80b6cd4c0\allowbreak de066a383f847573b2cbce4d5adc9cd25e70220f}) reproduces bit-for-bit across Apple Silicon macOS (\texttt{Darwin/arm64}), DGX Spark Grace (\texttt{Linux/aarch64}), and Raspberry Pi~5 \texttt{hub} (\texttt{Linux/aarch64}). \textbf{Scope Honesty:} All discovery, verification, and Lean~4.36.0 proofs run on CPU; no GPU computation is claimed, and Wolfram Engine was not invoked. Manuscript text/figures are \texttt{CC-BY-4.0}; attached \texttt{.om}/\texttt{.lean} sources carry \texttt{Apache-2.0 WITH LLVM-exception}. \textbf{AI Tooling Disclosure:} Exact-penalty barrier annealing engineering, pure-\texttt{OM-2} implementation, Lean~4.36.0 \texttt{BitTrie} formalization, independent replays, and deterministic \LaTeX\ emission were performed with AI tooling inside Omega Principia; M.~Drake Stapleton is the sole human author.
+
+\vspace{0.5em}\noindent\footnotesize\texttt{Omega Principia OMSC01 Capsule: x0=0xef3dfe97a406b645 | root=0x10fb7030f7aced56 | 3-Node Bit-Exact | Lean 4.36.0: 148 pub (0 priv) PASS}
+\end{document}

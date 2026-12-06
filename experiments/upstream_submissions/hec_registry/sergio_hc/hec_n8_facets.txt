@@ -1,0 +1,51 @@
+# Brand-New Genuine N=8 (9-Party, 255D) Holographic Entropy Cone Orbits
+# Count: 16 orbits | Total inequalities: 5,624,640
+# Canonical subset ordering: itertools.combinations(range(8), k) for k=1..8 (purifier O absent)
+
+# NEW8_1 | Paper #86 | DOI: 10.5281/zenodo.24736789 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8FiveFacets/NewHEC8Facet_1.lean
+S_ABFH + S_CEFG + S_ABCDH + S_ABDFH + S_ABEFG + S_ACDEF + S_ACDEG + S_BCDGH + S_BEFGH + S_CDEGH >= S_ABF + S_ACD + S_AEF + S_BFH + S_BGH + S_CDH + S_CEG + S_EFG + S_ABDH + S_CDEG + 2 S_ABCDEFGH
+
+# NEW8_2 | Paper #86 | DOI: 10.5281/zenodo.24736789 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8FiveFacets/NewHEC8Facet_2.lean
+S_ABCE + S_ABCH + S_ACDE + S_ACFG + S_ACGH + S_ADEFG + S_BCDEH + S_BCFGH + S_BDEFG + S_BDFGH + S_DEFGH + S_ABDEFH >= S_CG + S_ABC + S_ACE + S_ACH + S_ADE + S_AFG + S_BCH + S_BDEF + S_BDEH + S_BFGH + S_DEFG + S_DFGH + 2 S_ABCDEFGH
+
+# NEW8_3 | Paper #86 | DOI: 10.5281/zenodo.24736789 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8FiveFacets/NewHEC8Facet_3.lean
+S_ACGH + S_ADFG + S_BCEG + S_CDFG + S_ABCEH + S_ABDFH + S_ABEGH + S_ACDFH + S_ACEFG + S_BCDEH + S_BDEFG + S_BDEFH >= S_ACG + S_ACH + S_AFG + S_BDH + S_BEG + S_CDF + S_CEG + S_DFG + S_ABEH + S_ADFH + S_BCEH + S_BDEF + 2 S_ABCDEFGH
+
+# NEW8_4 | Paper #86 | DOI: 10.5281/zenodo.24736789 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8FiveFacets/NewHEC8Facet_4.lean
+S_CDEG + S_ABCEF + 2 S_ABCFH + S_ABEGH + S_ABFGH + S_ACDFG + S_ADEFG + S_ADEGH + S_BCDEF + S_BCDEH + S_BDEGH + S_CDFGH >= S_ABE + S_ACF + S_AFG + S_AGH + S_BCF + S_BCH + S_BEH + S_CDE + S_CDF + 2 S_DEG + S_DGH + S_ABFH + 3 S_ABCDEFGH
+
+# NEW8_5 | Paper #86 | DOI: 10.5281/zenodo.24736789 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8FiveFacets/NewHEC8Facet_5.lean
+S_AEFH + S_BCEF + S_CEFG + S_DEFG + 2 S_DEFH + S_ABCDG + S_ABCDH + S_ABCEG + S_ABCEH + S_ABCGH + S_ABDGH + S_ADFGH + S_BCDFG >= S_AEH + S_BCE + S_CEF + S_DEF + S_DFG + S_DFH + S_EFG + S_EFH + 2 S_ABCG + S_ABCH + S_ABDH + S_ADGH + S_BCDG + 2 S_ABCDEFGH
+
+# NEW8Deep_1 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=om2_contraction_partial_rank | Lean: NONE (pure-OM-2 contraction-proved; partial-rank, not full-rank Lean facet)
+S_ABCDH + S_ABCEG + S_ABCGH + S_ABDEF + S_ACDEG + S_ADEFG + S_BCEFH + S_BDEFH + S_CDFGH + S_CEFGH + S_ABDFGH >= S_CE + S_ABD + S_ABE + S_ACG + S_ADG + S_BCH + S_BFH + S_CGH + S_DEF + S_DFH + S_EFG + 3 S_ABCDEFGH
+
+# NEW8Deep_2 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8DeepFrontier/NewHEC8DeepFacet_2.lean
+S_BDEG + 2 S_BDEH + S_CEGH + S_ABCFH + S_ABDFG + S_ABDFH + S_ACDEG + S_ACDFG + S_ACEFG + S_ACFGH + S_BCEFH >= S_ADG + S_BDE + S_BDH + S_BEH + S_BFH + S_CEG + S_CEH + S_DEG + S_ABDF + 2 S_ACFG + S_ACFH + 2 S_ABCDEFGH
+
+# NEW8Deep_3 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=2 | |Orb|=181,440 | tier=lean4_full_rank_facet | Lean: proofs/HecN8DeepFrontier/NewHEC8DeepFacet_3.lean
+S_ABCF + S_ABCDH + S_ABCEH + S_ABDEH + S_ACEFG + S_ACEFH + S_ADEGH + S_AEFGH + 3 S_BCDFG + S_BDEGH + S_DEFGH >= S_ABC + S_ACF + 3 S_AEH + S_BCD + S_BCF + S_BDG + S_BDH + S_CFG + S_DFG + S_EFG + S_DEGH + 3 S_ABCDEFGH
+
+# NEW8Deep_4 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8DeepFrontier/NewHEC8DeepFacet_4.lean
+2 S_ACEF + S_ADEF + 2 S_ADEG + S_DEFH + S_ABCEG + S_ABCFH + S_ABCGH + S_BCDFH + S_BCDGH + S_BCFGH + S_BDEGH + S_BDFGH >= S_ACE + S_ACF + S_ADE + S_AEF + S_AEG + S_DEF + S_DEG + S_DFH + S_ABCG + 2 S_BCFH + S_BCGH + 2 S_BDGH + 2 S_ABCDEFGH
+
+# NEW8Deep_5 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8DeepFrontier/NewHEC8DeepFacet_5.lean
+S_ACDH + S_ADEH + S_ADFH + S_BCDH + S_BDEH + S_DEGH + S_ABCFG + S_ABCFH + S_ABEFG + S_ACDFG + S_ADEFG + 2 S_BCEFG + S_BCEGH >= S_ADF + 2 S_ADH + S_BCH + S_BEH + S_CDH + S_DEG + S_DEH + S_ABCF + S_ACFG + S_AEFG + S_BCEG + S_BCFG + S_BEFG + 2 S_ABCDEFGH
+
+# NEW8Deep_6 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8DeepFrontier/NewHEC8DeepFacet_6.lean
+S_ABCF + S_ABFH + S_ACFH + S_BCFG + S_CEFG + S_CEFH + S_ABCDG + S_ABDEH + S_ABDGH + S_ADEFH + S_ADEGH + S_BCDEG + S_BDEGH + S_CDEFG >= S_ABH + S_ACF + S_AFH + S_BCF + S_BCG + S_CEF + S_CFG + S_EFH + S_ABDG + S_ABDH + S_ADEH + S_BDEG + S_CDEG + S_DEGH + 2 S_ABCDEFGH
+
+# NEW8Deep_7 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8DeepFrontier/NewHEC8DeepFacet_7.lean
+S_BCFH + S_CDFH + S_DEFG + S_ABCDH + S_ABCEH + S_ABDEG + S_ABDGH + S_ABEGH + 2 S_ACEFH + S_ADEFG + S_ADFGH + S_BCDEG + S_BCDFG + S_BCEFG >= S_ADH + S_AEH + S_AFH + S_BCE + S_BCH + 2 S_BDG + S_CDF + S_CEF + S_CFH + S_DFG + S_EFG + S_ABCH + S_ABEG + S_ADEG + 3 S_ABCDEFGH
+
+# NEW8Deep_8 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=lean4_full_rank_facet | Lean: proofs/HecN8DeepFrontier/NewHEC8DeepFacet_8.lean
+S_ABEG + S_BCEF + S_BCEG + S_BEGH + S_CEFG + S_ABDEH + S_ABDGH + 2 S_ACDFH + S_ADFGH + S_CDFGH + S_ABCDEF >= S_GH + S_ABE + S_BCE + 2 S_BEG + S_CEF + S_CFG + S_ABDH + S_ACDF + S_ADFH + S_ADGH + S_CDFH + 2 S_ABCDEFGH
+
+# NEW8Deep_9 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=om2_contraction_partial_rank | Lean: NONE (pure-OM-2 contraction-proved; partial-rank, not full-rank Lean facet)
+S_ABCFG + S_ABCFH + S_ABDEF + S_ABDEG + S_ABEFG + S_ACDEG + S_ACDGH + 2 S_ACEFH + S_ADEGH + 2 S_BCDGH + S_BCFGH + S_BDEFG + S_BDEFH + S_CDEFH >= S_ABG + S_ACG + S_ACH + S_ADE + 2 S_AEF + S_BCF + 2 S_BDG + S_BEF + S_BFH + S_CDH + S_CFH + S_CGH + S_DEG + S_DEH + 4 S_ABCDEFGH
+
+# NEW8Deep_10 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=om2_contraction_partial_rank | Lean: NONE (pure-OM-2 contraction-proved; partial-rank, not full-rank Lean facet)
+S_BCEH + S_ABCDE + S_ABCDF + S_ABCGH + S_ABDFG + S_ABEGH + S_ACDGH + S_ACEGH + 2 S_ADEFG + S_BCEFH + S_BDEFG + S_BEFGH + S_CDEFH + S_CDFGH + S_ABCDFH >= S_EG + S_ABE + S_ABG + S_ACD + S_ACH + S_ADG + 2 S_BCH + S_BDF + S_BEF + S_CDF + S_CEH + S_DEF + S_EGH + S_FGH + S_ADFG + 4 S_ABCDEFGH
+
+# NEW8Deep_11 | Paper #110 | DOI: 10.5281/zenodo.24738422 | |Stab|=1 | |Orb|=362,880 | tier=om2_contraction_partial_rank | Lean: NONE (pure-OM-2 contraction-proved; partial-rank, not full-rank Lean facet)
+S_ABDG + S_BDFH + S_ABCGH + 2 S_ABDFH + 2 S_ACDEG + S_ACDGH + S_ACEFH + S_ACEGH + S_ADEFG + S_ADEFH + S_BCDFG + S_BCEFG + 2 S_BCEFH + S_BCEGH + S_BDEFG >= S_ACH + S_ADF + 2 S_ADG + S_ADH + S_AEH + S_BCG + S_BCH + S_BDF + S_BDG + S_BEF + 2 S_BFH + 2 S_CEG + S_DEF + S_ACEG + S_CEFH + 4 S_ABCDEFGH

@@ -1,0 +1,90 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{xurl}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{xcolor}
+\sloppy
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  urlcolor=blue!60!black,
+  citecolor=blue!60!black
+}
+
+\newtheorem{theorem}{Theorem}
+
+\title{\textbf{Resolution of Open Legendre Pair Length $\ell = 195$ and Two-Circulant-Core Hadamard Matrix $H_{392}$ via Pure-Omega Orbit-Space Tabu Search and Zero-Choice Lean~4.36.0}}
+\author{M.\ Drake Stapleton\\
+ORCID: \href{https://orcid.org/0009-0002-6890-7111}{0009-0002-6890-7111}\\
+\texttt{drake@aienos.com}}
+\date{December 3, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A Legendre pair of odd length $\ell$ consists of two $\{-1,+1\}$-sequences $A=(a_0,\dots,a_{\ell-1})$ and $B=(b_0,\dots,b_{\ell-1})$ with $\sum_{i=0}^{\ell-1} a_i = \sum_{i=0}^{\ell-1} b_i = 1$ whose periodic autocorrelation functions satisfy $\mathrm{PAF}_A(s)+\mathrm{PAF}_B(s)=-2$ for every lag $1 \le s < \ell$. By the classical two-circulant-core construction, any Legendre pair of length $\ell$ yields a Hadamard matrix of order $2\ell+2$. Prior to this work, ten odd lengths below $200$ remained open: $\{115, 145, 159, 161, 169, 175, 177, 185, 187, 195\}$. I construct and formally verify an explicit Legendre pair of open length $\ell = 195$, reducing the unresolved list below $200$ to nine lengths and producing a new two-circulant-core Hadamard matrix $H_{392}$ ($H_{392} H_{392}^\top = 392\,I_{392}$). Using a 100\% pure seeded \texttt{OM-2} orbit-space steepest-descent tabu collider (\nolinkurl{experiments/beyond_math_legendre/lp_orbit_tabu.om}, zero C/C++/Python/Wolfram) invariant under the non-palindromic order-12 multiplier subgroup $H = \langle 14, 94 \rangle \le (\mathbb{Z}/195\mathbb{Z})^\times$ ($30$ orbits, $17$ independent lags), I found an exact solution at step $217{,}634$. I formalize both the general two-circulant-core Hadamard construction and the concrete $\ell = 195$ witness in standalone zero-Mathlib Lean~4.36.0 (\nolinkurl{proofs/LP195Hadamard392.lean}, 45 public theorems, 5 literal broken-model negative controls, \texttt{0 sorry}, \texttt{0 native\_decide}, \texttt{0 Classical.choice}, axioms \texttt{[propext, Quot.sound]} only), and seal an independent pure seeded \texttt{OM-2} verifier (\nolinkurl{src/omsci_legendre_pair_195_hadamard_392_lean4.om}, $77{,}814$ exact checks) into a 3-node bit-exact 672-byte \texttt{OMSC01} capsule.
+\end{abstract}
+
+\section{Multiplier Subgroup Orbit Compression for \texorpdfstring{$\ell = 195$}{l = 195}}
+
+For $\ell = 195 = 3 \cdot 5 \cdot 13$, the unit group $(\mathbb{Z}/195\mathbb{Z})^\times$ has order $\varphi(195)=96$. Restricting $A$ and $B$ to be constant on the orbits of a multiplier subgroup $H \le (\mathbb{Z}/195\mathbb{Z})^\times$ collapses both the sequence dimension and the autocorrelation lag constraints. I select the non-palindromic order-12 subgroup
+\[
+  H = \langle 14, 94 \rangle = \{1, 14, 16, 29, 61, 74, 79, 94, 131, 139, 146, 191\} \le (\mathbb{Z}/195\mathbb{Z})^\times,
+\]
+which partitions $\mathbb{Z}/195\mathbb{Z}$ into $M = 30$ orbits and collapses the $97$ independent autocorrelation lags into $K = 17$ orbit-level lag classes. In \nolinkurl{experiments/beyond_math_legendre/lp_orbit_tabu.om}, I maintain exact incremental PAF updates under single-orbit flips with a deterministic tabu tenure and solve the zero-energy state $E = \sum_{s=1}^{194} (\mathrm{PAF}_A(s)+\mathrm{PAF}_B(s)+2)^2 = 0$ at step $217{,}634$.
+
+\section{Explicit Legendre Pair Witness \texorpdfstring{($\ell = 195$)}{(l = 195)}}
+
+Encoding $+1$ as bit \texttt{1} and $-1$ as bit \texttt{0} (LSB = index $0$, MSB = index $194$), the verified sequences $A, B \in \{-1,+1\}^{195}$ have exact hexadecimal bitmasks:
+\begin{align*}
+  A_{\mathrm{bits}} &= \texttt{0x7f8ea83e8421eae4d2719d36e48a9874ba51784233d3171bf}, \\
+  B_{\mathrm{bits}} &= \texttt{0x4545fa36a5a3c136f9ce6f813b7730f64a7c5a5484de2a61}.
+\end{align*}
+Both bitmasks satisfy $0 \le A_{\mathrm{bits}}, B_{\mathrm{bits}} < 2^{195}$, Hamming weight $98$ (so $\sum A = \sum B = 98 - 97 = 1$), exact invariance $A_{14i \bmod 195} = A_{94i \bmod 195} = A_i$ and $B_{14i \bmod 195} = B_{94i \bmod 195} = B_i$ for all $0 \le i < 195$, and $\mathrm{PAF}_A(s)+\mathrm{PAF}_B(s)=-2$ for all $1 \le s \le 194$.
+
+\section{Formal Lean~4.36.0 Proof and Negative Controls}
+
+In standalone zero-Mathlib \nolinkurl{proofs/LP195Hadamard392.lean} (SHA-256 \nolinkurl{0cfdb9f94249673e8f785d94b3028e2e5f8d98ec5e8807f208fea94606daf1d5}, verified on DGX Spark Lean~4.36.0 with \texttt{LEAN\_EXIT=0}, \texttt{0 sorry}, \texttt{0 native\_decide}, \texttt{0 Classical.choice}), I prove 45 public theorems summarized in Table~\ref{tab:lean}. Rather than trusting unverified reflection, all 97 half-range lags are kernel-checked via pure \texttt{decide} over \texttt{checkPafRange} and lifted to $1 \le s < 195$ by the symmetry theorem \texttt{paf\_symm}, then combined with the general theorem \texttt{two\_circulant\_hadamard} to prove $H_{392} H_{392}^\top = 392\,I_{392}$ across all $392^2 = 153{,}664$ row pairs.
+
+\begin{table}[h!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{4.8cm}p{7.2cm}l@{}}
+\toprule
+Theorem / Control & Statement Proved in Lean~4.36.0 & Axioms \\
+\midrule
+\nolinkurl{lp195_legendre_pair} & $\sum A = 1 \wedge \sum B = 1 \wedge \forall 1 \le s < 195,\; \mathrm{PAF}_A(s)+\mathrm{PAF}_B(s)=-2$ & \texttt{[propext, Quot.sound]} \\
+\nolinkurl{hadamard392_entries_pm1} & $\forall r, c,\; H_{392}(r,c) \in \{+1,-1\}$ & \texttt{[propext]} \\
+\nolinkurl{hadamard392_orthogonal} & $\forall r_1, r_2 < 392,\; \langle H_{392}(r_1), H_{392}(r_2)\rangle = 392\,\delta_{r_1,r_2}$ & \texttt{[propext, Quot.sound]} \\
+\nolinkurl{neg_ctrl_flip_a0_breaks_sum} & Flipping $a_0 \mapsto -a_0$ breaks $\sum A = 1$ & \texttt{[propext]} \\
+\nolinkurl{neg_ctrl_flip_b0_breaks_sum} & Flipping $b_0 \mapsto -b_0$ breaks $\sum B = 1$ & \texttt{[propext]} \\
+\nolinkurl{neg_ctrl_swap_a09_preserves_sum_but_breaks_paf} & Swapping $a_0 \leftrightarrow a_9$ keeps $\sum A = 1$ but breaks $\mathrm{PAF}(1)=-2$ & \texttt{[propext]} \\
+\nolinkurl{neg_ctrl_wrong_paf_target} & $\mathrm{PAF}_A(1)+\mathrm{PAF}_B(1) \ne 0$ & \texttt{[propext]} \\
+\nolinkurl{neg_ctrl_wrong_hadamard_diag} & $\langle H_{392}(0), H_{392}(0)\rangle \ne 390$ & \texttt{[propext, Quot.sound]} \\
+\bottomrule
+\end{tabular}
+\caption{Core theorems and all 5 broken-model negative controls verified in \nolinkurl{proofs/LP195Hadamard392.lean} (45 public theorems total, \texttt{0 sorry}, \texttt{0 native\_decide}, \texttt{0 Classical.choice}).}
+\label{tab:lean}
+\end{table}
+
+\section{3-Node Bit-Exact \texttt{OMSC01} Capsule and Hardware Scope}
+
+The standalone pure seeded \texttt{OM-2} verifier \nolinkurl{src/omsci_legendre_pair_195_hadamard_392_lean4.om} (\texttt{omega-inspector scan --strict}: \texttt{rc=0 CLEAN}, \texttt{functions=43}, \texttt{max\_regs=11}, \texttt{reg\_warn=0}, \texttt{reg\_over=0}), companion verifier \nolinkurl{experiments/beyond_math_legendre/verify_lp195.om} (\texttt{rc=0 CLEAN}, \texttt{max\_regs=9}), and publisher \nolinkurl{src/omsci_legendre_pair_195_hadamard_392_lean4_publish.om} (\texttt{rc=0 CLEAN}) independently check all $195$ entries, both sums, all $194$ PAF lags, both subgroup generators ($14$ and $94$), all $77{,}028$ upper-triangular row dot products of $H_{392}$, all $5$ math negative controls ($77{,}814$ total exact checks), and $6/6$ \texttt{OMSC01} capsule guards. Executing the compiled native binary emits the bit-identical 672-byte capsule \nolinkurl{paper/legendre_pair_195_hadamard_392_lean4.omp} across Apple Silicon macOS (\texttt{a64macos}), DGX Spark (\texttt{aarch64} Linux), and Raspberry Pi~5 \texttt{hub} (\texttt{aarch64} Linux):
+\begin{itemize}
+\item SHA-256: \nolinkurl{ec13d1f2d0fcd2ecb92aed31a1fd44184c6b9c62cbd027daa5af819abd17029f}
+\item Goldilocks \texttt{X0}: \texttt{0x911f27103bb6c532} \quad|\quad \texttt{ROOT}: \texttt{0x676c9c34a51e6414} \quad|\quad \texttt{WITNESS\_HASH}: \texttt{0x026943bfce316ab1}
+\item \texttt{omega-inspector verify-capsule}: \texttt{rc=0 PASS}; 1-bit tamper at byte 192: \texttt{rc=61 FAIL}; header stage-mask tamper at byte 12: \texttt{rc=62 FAIL}.
+\end{itemize}
+
+\paragraph{Hardware Scope.} The pure seeded \texttt{OM-2} orbit-space tabu search and 3-node capsule verification ran on Apple Silicon macOS, DGX Spark Grace CPU, and Raspberry Pi~5 CPU (\texttt{GPU Scope: NOT\_RUN}; no GPU kernel was required to crack $\ell = 195$).
+
+\section{AI Tooling Disclosure}
+I am the sole human author of this manuscript. I used AI coding and proof-engineering assistants (Google Antigravity / Gemini) during pure-\texttt{OM-2} orbit-space collider implementation, Lean~4 proof drafting, and formatting. All 45 public theorems and 5 broken-model negative controls were independently kernel-checked by Lean~4.36.0 (\texttt{0 sorry}, \texttt{0 native\_decide}, \texttt{0 Classical.choice}), and the 672-byte \texttt{OMSC01} capsule was reproduced bit-for-bit across three physical hardware nodes.
+
+\end{document}

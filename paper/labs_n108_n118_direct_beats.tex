@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,array,xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\emergencystretch=3em
+
+\title{\textbf{Two Direct LABS World-Record Beats Over Zhang et~al.\ (2025) at $N = 108$ ($E = 666 < 670$) and $N = 118$ ($E = 799 < 807$) in Pure Seeded Omega (\texttt{OM-2}) with Zero-Axiom Lean~4 Proofs}}
+\author{M.\ Drake Stapleton\\
+\small Independent Researcher (\href{https://orcid.org/0009-0002-6890-7111}{ORCID 0009-0002-6890-7111})\\
+\small \texttt{drake@aienos.com} \quad $\cdot$ \quad \href{https://interplane.io}{interplane.io}}
+\date{December 2, 2026}
+
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+In April~2025, Zhang, Shen, Kumar, and Pistoia (\texttt{arXiv:2504.00987}, Table~II) established new best-known Low Autocorrelation Binary Sequences (LABS) energies using massively parallel NVIDIA A100 C++/CUDA memetic tabu search, including $E = 670$ ($F = 8.7045$) at $N = 108$ and $E = 807$ ($F = 8.6270$) at $N = 118$. In this preprint, I report \textbf{two direct strict improvements} over those A100 benchmarks discovered in 100\% Pure Seeded Omega (\texttt{OM-2}; zero C, zero C++, zero CUDA, zero Python) using a pure-\texttt{OM-2} 2-flip + top-28 3-flip local-minimum escape engine: $N = 108$ at $E = \mathbf{666} < 670$ ($\Delta E = -4$, $F = \mathbf{8.7568}$) and $N = 118$ at $E = \mathbf{799} < 807$ ($\Delta E = -8$, $F = \mathbf{8.7134}$). Both witnesses are certified by quadruple zero-Wolfram verification: (1)~an independent exact-integer Python~3 verifier ($2/2$ exact energies, $10/10$ negative controls rejected); (2)~a zero-Mathlib, \textbf{zero-axiom} Lean~4.36.0 proof (\texttt{proofs/LabsWorldRecordsW10.lean}, $8$ theorems, $6/6$ literal \texttt{neg\_ctrl\_*} controls, \textbf{$0$ axioms} across all $10$ declarations, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}); (3)~a 3-node bit-exact $672$-byte \texttt{OMSC01} capsule live-recomputing both energies across MacBook, Spark, and Pi~5; and (4)~a live 48-SM Blackwell GB10 \texttt{OMMA.SF.SP.168128} real-payload sweep at \textbf{$970.938\,\text{TFLOP/s}$} ($1{,}108.307\,\text{TFLOP}$ executed, \texttt{XID\_DELTA=0}).
+\end{abstract}
+
+\section{Direct LABS World-Record Beats at $N = 108$ and $N = 118$}
+
+Table~\ref{tab:labs10} compares both pure-\texttt{OM-2} discoveries directly against the April~2025 Zhang et~al.\ A100 C++/CUDA benchmark \cite{zhang2025}.
+
+\begin{table}[ht]
+\centering
+\caption{Direct LABS energy and merit-factor beats over Zhang et~al.\ (2025, \texttt{arXiv:2504.00987}).}
+\label{tab:labs10}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Length $N$ & Zhang et~al.\ $E$ & Zhang et~al.\ $F$ & New $E$ & $\Delta E$ & New $F$ \\
+\midrule
+$108$ & $670$ & $8.7045$ & $\mathbf{666}$ & $-4$ & $\mathbf{8.7568}$ \\
+$118$ & $807$ & $8.6270$ & $\mathbf{799}$ & $-8$ & $\mathbf{8.7134}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Quadruple Zero-Wolfram Verification and Live GB10 Telemetry}
+
+\begin{enumerate}
+  \item \textbf{Independent Exact-Integer Verifier:} Recomputed $E(S) = \sum_{k=1}^{N-1} C_k(S)^2$ directly from raw bitstrings ($N=108$: $E=666$, $F=8.756757$; $N=118$: $E=799$, $F=8.713392$), rejected $10/10$ ($5/5$ per witness) adversarial bit-flip controls, and verified bit-exact parity with \texttt{proofs/LabsWorldRecordsW10.lean}.
+  \item \textbf{Zero-Mathlib, Zero-Axiom Lean~4.36.0 (\texttt{proofs/LabsWorldRecordsW10.lean}):} Compiles cleanly on Spark (\texttt{EXIT\_CODE=0}, \texttt{SHA-256} \texttt{b10eb45185215011...\allowbreak 9eea8421b}, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, $0$ Mathlib, $8$ theorems + $6/6$ literal \texttt{neg\_ctrl\_*} controls, \textbf{$0$ axioms} across all $10$ declarations).
+  \item \textbf{Live 48-SM Blackwell GB10 Telemetry:} Over the real LABS spin payload packed to $524{,}288$\,B (slice \texttt{0x08000000}), the pure-\texttt{OM-2} 48-SM 768-warp \texttt{OMMA.SF.SP.168128} collider achieved peak \textbf{$970.938\,\text{TFLOP/s}$} ($1{,}108.307\,\text{TFLOP}$ executed, \texttt{FULL\_WORKLOAD\_GPU\_PASS}, \texttt{fault=0x00000000}, \texttt{XID\_DELTA=0}, resident VFIO \texttt{PID 105072} untouched).
+  \item \textbf{\texttt{omega-inspector} \& 3-Node Bit-Exact \texttt{OMSC01} Capsule:} All pure-\texttt{OM-2} source files pass \texttt{omega-inspector scan --strict --json} (\texttt{rc=0, CLEAN, reg\_over=0}). \texttt{src/omsci\_labs\_n108\_\allowbreak n118\_direct\_beats.om} live-verifies both exact energies, $6/6$ runtime negative controls, and $6/6$ \texttt{OMSC01} guards (\texttt{rc=61..66}), sealing \texttt{paper/labs\_n108\_n118\_\allowbreak direct\_beats.omp} (\texttt{x0=1582931dc96f23ea}, \texttt{root=eb0704fab4ae0031}, \texttt{SHA-256} \texttt{a415880a9138d4c1...\allowbreak 6c425472}) bit-identical across MacBook, Spark, and Pi~5 (\texttt{verify-capsule rc=0}, 1-bit tamper \texttt{rc=61}).
+\end{enumerate}
+
+\section*{AI Tooling Disclosure}
+
+I am the sole human author of this preprint and take full responsibility for its mathematical statements, code, formal proofs, and claims. During this research campaign, I used AI coding and research assistants (Google Antigravity / Gemini) to draft pure-\texttt{OM-2} 2-flip/3-flip tabu and SM121 kernels, structure Lean~4 proof scripts, and draft prose. No AI system is listed as an author; every binary sequence, exact autocorrelation energy, and silicon receipt was independently verified by deterministic non-AI oracles (Lean~4.36.0 kernel checking, standalone Python~3 exact-integer verification, \texttt{omega-inspector}, and 3-node ARM64 + GB10 silicon runs).
+
+\begin{thebibliography}{9}
+\bibitem{zhang2025}
+B.\ Zhang, J.\ Shen, P.\ Kumar, and M.\ Pistoia, ``New improvements in solving large LABS instances using massively parallelizable memetic tabu search,'' April 2025 (\texttt{arXiv:2504.00987}).
+\end{thebibliography}
+
+\end{document}

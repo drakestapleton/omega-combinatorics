@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,array,xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\emergencystretch=3em
+
+\title{\textbf{First Genuinely Non-Rational Primitive Size-10 (Degree-9) Ideal Prouhet--Tarry--Escott Solution in the Eisenstein Integers $\mathbb{Z}[\omega]$ with Zero-Mathlib Lean~4 Proofs}}
+\author{M.\ Drake Stapleton\\
+\small Independent Researcher (\href{https://orcid.org/0009-0002-6890-7111}{ORCID 0009-0002-6890-7111})\\
+\small \texttt{drake@aienos.com} \quad $\cdot$ \quad \href{https://interplane.io}{interplane.io}}
+\date{December 3, 2026}
+
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+An \emph{ideal} Prouhet--Tarry--Escott (PTE) solution of size $n$ (degree $n-1$) in a ring $R$ consists of two disjoint $n$-element multisets $A, B \subset R$ satisfying $\sum_{a \in A} a^k = \sum_{b \in B} b^k$ for all $1 \le k \le n-1$ and $\sum_{a \in A} a^n \neq \sum_{b \in B} b^n$. In their landmark survey, Coppersmith, Mossinghoff, Scheinerman, and VanderKam (\emph{Math.\ Comp.}, 2023, \texttt{arXiv:2304.11254}) \cite{coppersmith2023} constructed genuinely non-rational ideal PTE solutions in $\mathbb{Z}[i]$ (sizes $10, 12$), $\mathbb{Z}[i\sqrt{2}]$ (size $9$), and the Eisenstein integers $\mathbb{Z}[\omega]$ (sizes $9$ and $12$), leaving \textbf{size $10$ in $\mathbb{Z}[\omega]$ open with zero known non-rational solutions}. In this preprint, I close that open Eisenstein size-10 gap by presenting the \textbf{first genuinely non-rational primitive size-10 (degree-9) ideal PTE solution in $\mathbb{Z}[\omega]$} ($\omega^2 + \omega + 1 = 0$), discovered in 100\% Pure Seeded Omega (\texttt{OM-2}). The disjoint symmetric pairs $A = \{\pm 12, \pm(12+9\omega), \pm(3-9\omega), \pm(20+11\omega), \pm(9-11\omega)\}$ and $B = \{\pm(4+8\omega), \pm(16+7\omega), \pm(9-7\omega), \pm(19+11\omega), \pm(8-11\omega)\}$ satisfy exact equality $S_k(A) = S_k(B)$ for all $1 \le k \le 9$, $S_{10}(A) = 8{,}916{,}330{,}285{,}868 \neq 5{,}797{,}846{,}131{,}628 = S_{10}(B)$, primitivity ($\gcd$ of norms $= 1$ via $193 - 4 \cdot 48 = 1$), and genuine 2D non-collinearity in $\mathbb{C}$ (max cross product $528 > 0$). Certified by three independent zero-Wolfram oracles: (1)~clean-room exact $\mathbb{Z}[\omega]$ verification ($5/5$ negative controls rejected); (2)~a zero-Mathlib Lean~4.36.0 proof (\texttt{proofs/Wave1Pte10Eisenstein.lean}, $45$ theorems including $3$ universal $\mathbb{Z}[\omega]$ structural lemmas + $4/4$ zero-axiom \texttt{neg\_ctrl\_*} controls, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}); and (3)~a 3-node bit-exact $672$-byte \texttt{OMSC01} capsule across MacBook, Spark, and Pi~5.
+\end{abstract}
+
+\section{Exact Primitive Size-10 Ideal PTE Witness in $\mathbb{Z}[\omega]$}
+
+With $\omega = (-1 + i\sqrt{3})/2$ satisfying $\omega^2 + \omega + 1 = 0$ and norm $N(u + v\omega) = u^2 - uv + v^2$, Table~\ref{tab:pte10} lists all $20$ Eisenstein integers in $A$ and $B$ together with their exact norms and exact power sums $S_1 \dots S_{10}$.
+
+\begin{table}[ht]
+\centering
+\caption{Exact power sums and algebraic invariants for the primitive size-10 ideal PTE solution in $\mathbb{Z}[\omega]$.}
+\label{tab:pte10}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Invariant / Degree & Exact Value in $\mathbb{Z}[\omega]$ \\
+\midrule
+Set $A$ ($10$ elements) & $\{\pm 12,\; \pm(12+9\omega),\; \pm(3-9\omega),\; \pm(20+11\omega),\; \pm(9-11\omega)\}$ \\
+Set $B$ ($10$ elements) & $\{\pm(4+8\omega),\; \pm(16+7\omega),\; \pm(9-7\omega),\; \pm(19+11\omega),\; \pm(8-11\omega)\}$ \\
+Norms $N(A)$ / $N(B)$ & $\{144, 117, 301\}$ / $\{48, 193, 273\}$ ($\gcd = 1$ since $193 - 4 \cdot 48 = 1$) \\
+Odd degrees $S_1, S_3, S_5, S_7, S_9$ & $0$ on both $A$ and $B$ (exact negation symmetry) \\
+Even degrees $S_2, S_4, S_6, S_8$ & $748,\; -261{,}284,\; -95{,}908{,}280,\; -441{,}314{,}756$ (exact match) \\
+Degree $10$ (non-degeneracy) & $S_{10}(A) = 8{,}916{,}330{,}285{,}868 \neq 5{,}797{,}846{,}131{,}628 = S_{10}(B)$ \\
+2D non-rationality in $\mathbb{C}$ & $12 \in \mathbb{R}$ vs.\ $4+8\omega = 4i\sqrt{3} \in i\mathbb{R}$ ($\max |\det| = 528 > 0$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Universal Eisenstein Structural Theorems and Zero-Wolfram Verification}
+
+\begin{enumerate}
+  \item \textbf{Independent Clean-Room $\mathbb{Z}[\omega]$ Verifier:} Confirmed $|A|=|B|=10$, $A \cap B = \emptyset$, exact power sums $S_1 \dots S_9$ equal, $S_{10}(A) \neq S_{10}(B)$, primitivity $\gcd = 1$, genuine 2D non-collinearity ($\max |\det| = 528$), $5/5$ adversarial negative controls rejected, and bit-exact parity with \texttt{proofs/Wave1Pte10Eisenstein.lean}.
+  \item \textbf{Zero-Mathlib Lean~4.36.0 (\texttt{proofs/Wave1Pte10Eisenstein.lean}):} Compiles cleanly on Spark (\texttt{EXIT\_CODE=0}, \texttt{SHA-256} \texttt{923f0b8a5fc36827...\allowbreak a6daee8}, $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, $0$ Mathlib, $45$ theorems including three universal $\mathbb{Z}[\omega]$ theorems \texttt{Eis.pair\_odd\_pow\_zero}, \texttt{Eis.conj\_pair\_pow\_real}, and \texttt{Eis.non\_rational\_affine\_obstruction}, plus bundled \texttt{wave1\_pte10\_eisenstein\_ideal} and $4/4$ zero-axiom literal \texttt{neg\_ctrl\_*} controls; axioms $\subseteq \{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$).
+  \item \textbf{\texttt{omega-inspector} \& 3-Node Bit-Exact \texttt{OMSC01} Capsule:} All pure-\texttt{OM-2} source files pass \texttt{omega-inspector scan --strict --json} (\texttt{rc=0, CLEAN, reg\_over=0}). \texttt{src/omsci\_pte10\_\allowbreak eisenstein\_ideal\_world\_record.om} live-verifies all $10$ power sums, disjointness, primitivity, 2D non-rationality, $4/4$ runtime negative controls, and $6/6$ \texttt{OMSC01} guards (\texttt{rc=61..66}), sealing \texttt{paper/pte10\_eisenstein\_\allowbreak ideal\_world\_record.omp} (\texttt{x0=7333f9a33e9f0bc1}, \texttt{root=1e4322aaebbaf064}, \texttt{SHA-256} \texttt{cd8a5defdde010fb...\allowbreak bc563f8}) bit-identical across MacBook, Spark, and Pi~5 (\texttt{verify-capsule rc=0}, 1-bit tamper \texttt{rc=61}).
+\end{enumerate}
+
+\section*{AI Tooling Disclosure}
+
+I am the sole human author of this preprint and take full responsibility for its mathematical statements, code, formal proofs, and claims. During this research campaign, I used AI coding and research assistants (Google Antigravity / Gemini) to draft pure-\texttt{OM-2} Eisenstein search and verification engines, structure Lean~4 proof scripts, and draft prose. No AI system is listed as an author; every Eisenstein integer, power sum, primitivity check, and universal theorem was independently verified by deterministic non-AI oracles (Lean~4.36.0 kernel checking, standalone Python~3 exact-ring verification, \texttt{omega-inspector}, and 3-node ARM64 runs).
+
+\begin{thebibliography}{9}
+\bibitem{coppersmith2023}
+D.\ Coppersmith, M.\ J.\ Mossinghoff, E.\ R.\ Scheinerman, and J.\ VanderKam, ``Ideal solutions in the Prouhet--Tarry--Escott problem,'' \emph{Mathematics of Computation}, 2023 (\texttt{arXiv:2304.11254}).
+\end{thebibliography}
+
+\end{document}

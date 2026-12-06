@@ -1,0 +1,85 @@
+Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+=== NewHEC8DeepFacet_2.lean ===
+'NewHEC8DeepFacet_2.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_2.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_2.master_new_hec8_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_2.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC8DeepFacet_2.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC8DeepFacet_2.neg_ctrl_3_separating_vector_passes_SA_SSA_MMI_C7_Q8_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F2_RC=0
+=== NewHEC8DeepFacet_3.lean ===
+'NewHEC8DeepFacet_3.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_3.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_3.master_new_hec8_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_3.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC8DeepFacet_3.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC8DeepFacet_3.neg_ctrl_3_separating_vector_passes_SA_SSA_MMI_C7_Q8_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F3_RC=0
+=== NewHEC8DeepFacet_4.lean ===
+'NewHEC8DeepFacet_4.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_4.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_4.master_new_hec8_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_4.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC8DeepFacet_4.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC8DeepFacet_4.neg_ctrl_3_separating_vector_passes_SA_SSA_MMI_C7_Q8_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F4_RC=0
+=== NewHEC8DeepFacet_5.lean ===
+'NewHEC8DeepFacet_5.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_5.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_5.master_new_hec8_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_5.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC8DeepFacet_5.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC8DeepFacet_5.neg_ctrl_3_separating_vector_passes_SA_SSA_MMI_C7_Q8_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F5_RC=0
+=== NewHEC8DeepFacet_6.lean ===
+'NewHEC8DeepFacet_6.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_6.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_6.master_new_hec8_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_6.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC8DeepFacet_6.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC8DeepFacet_6.neg_ctrl_3_separating_vector_passes_SA_SSA_MMI_C7_Q8_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F6_RC=0
+=== NewHEC8DeepFacet_7.lean ===
+'NewHEC8DeepFacet_7.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_7.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_7.master_new_hec8_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_7.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC8DeepFacet_7.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC8DeepFacet_7.neg_ctrl_3_separating_vector_passes_SA_SSA_MMI_C7_Q8_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+F7_RETRY_RC=0
+=== NewHEC8DeepFacet_8.lean ===
+'NewHEC8DeepFacet_8.valid_all_finite_graphs_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_8.valid_all_finite_graphs_QNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_8.master_new_hec8_facet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NewHEC8DeepFacet_8.neg_ctrl_1_tampered_contraction_fails' depends on axioms: [propext]
+'NewHEC8DeepFacet_8.neg_ctrl_2_tightened_facet_violated_by_realized_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NewHEC8DeepFacet_8.neg_ctrl_3_separating_vector_passes_SA_SSA_MMI_C7_Q8_violates_facet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN_F8_RC=0

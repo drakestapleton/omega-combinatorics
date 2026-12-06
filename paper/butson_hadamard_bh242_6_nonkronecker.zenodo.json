@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "title": "A Non-Kronecker, Non-Cyclic 2-Group-Developed Construction of BH(242, 6) Over (GF(11^2), +) and Induced QLS(242) with Zero-Axiom Lean 4 Proofs and 937.1 TFLOP/s GB10 Telemetry",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-02",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint reporting an explicit strictly non-Kronecker, non-cyclic 2-group-developed Butson Hadamard matrix BH(242, 6) over G = (GF(11^2), +) = Z_11 x Z_11 (PAF_A(s) != 0, 9 orbits under H = <g^8> <= GF(121)*) and induced QLS(242), discovered in 100% Pure Seeded Omega (OM-2). Accurately notes Compton-Craigen-de Launey (2016) Kronecker existence while delivering a genuinely non-Kronecker witness absent from arXiv:2511.11230 Table 1, certified by standalone zero-float Z[zeta_6] verification, zero-Mathlib zero-axiom Lean 4.36.0 (QuantumWorldRecordsW5.lean, 17 theorems, 7 neg_ctrl, 0 axioms across all 26 declarations, 0 sorry, 0 native_decide), 3-node bit-exact 672 B OMSC01 capsule across MacBook, Spark, and Pi 5, and live 48-SM GB10 HMMA exact Gram (0 diffs) + OMMA.SF.SP.168128 (937.059 TFLOP/s, XID_DELTA=0).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": ["Butson Hadamard matrix", "BH(242, 6)", "QLS(242)", "non-Kronecker", "2-group-developed", "GF(11^2)", "Eisenstein integers", "Lean 4", "Omega language", "OMSC01", "Blackwell GB10"],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: 3e2cd70e0a421c8a4b651c01b5eb1a735e960f3fa355e285fd6bbafc67e94516 (x0=4f4fb38228ad1013, root=ae89ab478a218f23). Zero Wolfram; verified via Lean 4.36.0, omega-inspector, standalone independent verifiers, and 3-node ARM64 + live 48-SM GB10 silicon."
+  }
+}

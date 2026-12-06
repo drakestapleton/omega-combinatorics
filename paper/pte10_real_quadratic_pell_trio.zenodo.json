@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "title": "First Real-Splitting Primitive Size-10 Ideal Prouhet-Tarry-Escott Trio in Z[sqrt(6)], Z[sqrt(13)], and Z[sqrt(15)] with Universal Pell Unit-Orbit Invariance",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "I construct and certify the first genuinely non-rational, real-splitting, primitive (gcd(norms)=1) Size-10 (Degree-9) ideal Prouhet-Tarry-Escott (PTE) solution trio across three real quadratic rings Z[sqrt(6)] (h=1, radius 3+3*sqrt(6) ~= 10.35, 30.2x smaller than Z), Z[sqrt(13)] (h=1, norm -1 Pell unit 18+5*sqrt(13)), and Z[sqrt(15)] (class-number-2 non-UFD), paired with Universal Pell Unit-Orbit Invariance and Non-Rational Affine Obstruction theorems. Certified by zero-sorry, zero-native_decide Lean 4.36.0 (Wave4Pte10RealQuad.lean, 55 decls, 4 negative controls), a pure-OM-2 witness engine, and a 3-node bit-exact 672-byte OMSC01 capsule (SHA-256 c23ddba0bcbeee6048fc569fe334473b0bc61aa6c79e76d97dea03835084aa2f).",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "keywords": [
+      "Prouhet-Tarry-Escott problem",
+      "real quadratic rings",
+      "Pell units",
+      "Lean 4",
+      "Omega",
+      "OMSC01"
+    ],
+    "license": "apache-2.0",
+    "version": "1.0.0",
+    "notes": "Sole human author: M. Drake Stapleton (ORCID 0009-0002-6890-7111). Automated AI tools assisted with search, verifier engineering, Lean 4 formalization, and formatting; every claim is independently verified by Lean 4.36.0, pure OM-2, and omega-inspector."
+  }
+}
