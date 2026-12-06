@@ -1,0 +1,37 @@
+=== LIVE SPARK GB10 PHASE 6 FRONTIER ENGINE RUN ===
+HOST=spark-b87b KERNEL=7.0.0-1019-nvidia ARCH=aarch64
+TS_CLAIM=2026-12-06T23:32:37Z
+PID_PRE=66424 NVIDIA_MODS=0 PRE_XID=0 pre_tv=0 DMESG_BASE=1632 disable_idle_d3=Y
+BIN=/tmp/phase6_frontier/omsci_phase6_frontier_sm121_1pflop
+=== ENGINE STDOUT ===
+OMSC01_PHASE6_FRONTIER_SM121_1PFLOP_ENGINE (48 SMs, 192 Tensor Cores, 384 warps, R58=scaleB, C_CMP=0x03ffde00, slice=0x780000000)
+  sieve_65536 primes=6542 mertens_65535=14
+  sparse_2_4_audit blocks=16383 prime_viol=0 mu_4k_viol=0 mu_odd_err=0 mu_even_err=0
+  mode1_phase6a_comb_witness_sim PASS steps=40504 exact_diffs=0 max_err_u=0 c_0_0=15 c_sum=121177 mix64_C=0xa3fbe5d4388733b0
+  mode1_phase6b_erdos302_p23_tau4_sim PASS steps=40504 exact_diffs=0 max_err_u=0 c_0_0=0 c_sum=26896 mix64_C=0x0c75b610368c6427
+  mode1_phase6c_polymath8b_p3m3_sim PASS steps=40504 exact_diffs=0 max_err_u=0 c_0_0=-4806 c_sum=1882297 mix64_C=0x34759253f12c3c86
+  vfio_persist_va=0x0000001006840000 persist_mib=32768 slice_base=0x780000000 sms=48 warps=384 threads=12288
+  mode1_live_gb10_phase6a_comb_witness PASS entries=16384 exact_diffs=0 max_err_u=0 gpu_us=495 neg_ctrl_diffs=185 expected_diffs=185 fault=0x00000000 mix64_C=0xa3fbe5d4388733b0
+  mode1_live_gb10_phase6b_erdos302_p23_tau4 PASS entries=16384 exact_diffs=0 max_err_u=0 gpu_us=503 neg_ctrl_diffs=3 expected_diffs=3 fault=0x00000000 mix64_C=0x0c75b610368c6427
+  mode1_live_gb10_phase6c_polymath8b_p3m3 PASS entries=16384 exact_diffs=0 max_err_u=0 gpu_us=500 neg_ctrl_diffs=171 expected_diffs=171 fault=0x00000000 mix64_C=0x34759253f12c3c86
+  mode2_stageB_family0_comb_0xDD PASS slot=0 pos_hex=0xc6500000 neg_hex=0x46500000 zero_hex=0x00000000 exact_sign_inv=1 sentinel=0x04f4f403 fault=0x00000000
+  mode2_stageB_family1_erdos302_p23_0xDD PASS slot=1024 pos_hex=0x46000000 neg_hex=0xc6000000 zero_hex=0x00000000 exact_sign_inv=1 sentinel=0x04f4f403 fault=0x00000000
+  mode2_stageB_family2_polymath8b_mu_0xEE PASS slot=2048 pos_hex=0x45000000 neg_hex=0xc5000000 zero_hex=0x00000000 exact_sign_inv=1 sentinel=0x04f4f403 fault=0x00000000
+  mode2_stageB_family3_ktuple_0xDD PASS slot=3072 pos_hex=0x45a00000 neg_hex=0xc5a00000 zero_hex=0x00000000 exact_sign_inv=1 sentinel=0x04f4f403 fault=0x00000000
+  mode2_stageC_1pflop iters=4096 runs=20 total_tflops=65.970 min_tf=827.641 med_tf=945.520 peak_tf=951.766 best_dt_us=3465 fault=0x00000000
+  mode2_stageC_1pflop iters=8192 runs=25 total_tflops=164.926 min_tf=903.587 med_tf=909.013 peak_tf=978.180 best_dt_us=6744 fault=0x00000000
+  mode2_stageC_1pflop iters=16384 runs=30 total_tflops=395.824 min_tf=446.063 med_tf=911.582 peak_tf=980.016 best_dt_us=13463 fault=0x00000000
+  mode2_stageC_1pflop iters=32768 runs=30 total_tflops=791.648 min_tf=834.356 med_tf=912.286 peak_tf=939.358 best_dt_us=28091 fault=0x00000000
+  mode2_stageC_1pflop iters=49152 runs=20 total_tflops=791.648 min_tf=910.586 med_tf=928.934 peak_tf=938.391 best_dt_us=42181 fault=0x00000000
+  scope=FULL_WORKLOAD_GPU_PASS workload_kind=gemm payload_bytes=524288 gemm_shape=3x256x64x512_HMMA+8192x64B_NVFP4_OMMA_SF_SP_168128 peak_sm121_tflops=980.016 peak_pflops=0.980 total_tflops_executed=2210.018
+OMSC01_PHASE6_FRONTIER_SM121_1PFLOP_ENGINE: PASS
+=== POST-RUN TELEMETRY ===
+TS_RELEASE=2026-12-06T23:32:40Z
+RC=0
+PID_PRE=66424 PID_POST=66424
+NVIDIA_MODS=0
+XID_DELTA=0
+pre_tv=0 post_tv=0
+DMESG_BASE=1632 DMESG_AFTER=1632
+disable_idle_d3=Y
+scope=FULL_WORKLOAD_GPU_PASS

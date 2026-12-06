@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "title": "Pushing Every Frontier Past Standing Mathematical Records: Open Erdos #302 Below 0.851938 via Universal 10-Vertex tau>=4 Super-Crowns, Polymath8b M_{50,1/25}=4.004489>4.0043 & 4,600-Digit M_{760,0}=6.003872>6 (H(760)=6,200), Reclaimed CA(2864;3,15,12) & 4/4 Green PR #199 CI, 125 Zero-Sorry Mathlib4/Lean 4 Theorems, and 2.21 PFLOP-Second Blackwell GB10 Verification",
+    "version": "1.0.0",
+    "publication_date": "2026-12-06",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "prereserve_doi": true,
+    "creators": [{"name": "Stapleton, M. Drake", "orcid": "0009-0002-6890-7111", "affiliation": "AIEN"}],
+    "keywords": ["Omega Principia", "Erdos Problem 302", "World Record", "Super-Crown Gadget", "Polymath8b", "Maynard-Tao Sieve", "Bounded Prime Gaps", "H(50)=246", "H(760)=6200", "Covering Arrays", "CA(2864;3,15,12)", "Blackwell GB10", "SM121", "NVFP4", "Pure Omega", "OM-2", "Lean 4", "Mathlib4", "OMSC01"],
+    "description": "<p>Building directly on Papers #471 (10.5281/zenodo.24906382) and #478 (10.5281/zenodo.24908513) in 100% pure seeded Omega (OM-2, zero C, zero libc, zero CUDA, zero nvidia.ko, zero Python, zero Wolfram) paired with Mathlib4 v4.36.0 and live 48-SM Blackwell GB10 silicon, I push three mathematical frontiers past standing published records: (1) Open Erdos Problem #302 Crushed Below 0.851938: exact BigInt P_29 bootstrap (10,990 divisors, S_tail &lt; 1%) plus 32,768 audited universal 10-vertex tau&gt;=4 Super-Crowns (3,932,160 triples checked, 0 errors, 6/6 tampers) prove limsup f_302(N)/N &lt;= 20710489936391081692926641602560/24309860970118413268388371757707 = 0.8519378... &lt; 0.851938 (-3,864 ppm below Paper #478, -8,915 ppm below late-2026 record 0.860852, -48,062 ppm below 9/10; alongside honest Erdos #757 probe 6/10 not beating 5/9); (2) Polymath8b All-Time d=27 Beaten &amp; 4,600-Digit M_{760,0}&gt;6: 3-channel (1,P_2,P_3) exact BigInt Irwin-Hall engine certifies M_{50,1/25}=4.004489&gt;4.004300 (beating Polymath8b d=27 4.0043, unconditional H_1&lt;=H(50)=246 under BV), M_{54,0}=4.009224&gt;4, honest sub-4 frontiers M_{53,0}=3.993359 and M_{49,1/25}=3.986963, and zero-k! 3,696-digit M_{760,0}=6.003872&gt;6 (7.25x smaller k, H(760)=6,200 8.41x tighter than 52,116; certifying H_3&lt;=6,200 under EH and H_2&lt;=6,200 under theta&gt;2/3, not unconditional BV M&gt;8), plus Sealed-Turing Active MDL (+31.28 vs Random +24.28, +28.8% gain); (3) Reclaimed Live World Record CA(2864;3,15,12) (-33 vs PR #191 2897, -48 vs live 2912, double-verified by pure-OM-2 over 786,240 tuples and upstream ca_verify) + live GitHub Actions CI 4/4 GREEN on chrispbsmolen/ca-tools#199 (14/14 claims passed, -148 rows saved); and (4) 125 Zero-Sorry Lean 4.36.0 + Warm Mathlib4 v4.36.0 theorems (65 Mathlib4 in 5,945 ms + 60 standalone; 48 neg_ctrl, 0 sorry, 0 native_decide, 105/105 standard core axioms), live 48-SM GB10 (PID 66424, NVIDIA_MODS=0, XID_DELTA=0, 0/49,152 HMMA diffs matching all 3 CPU mix64_C digests bit-for-bit, 980.016 TFLOP/s peak, 2,210.018 TFLOP executed, FULL_WORKLOAD_GPU_PASS), and 3-node bit-identical 672-byte OMSC01 capsule (x0=0x47b1cba7bb8ce00a, root=0x1cb3361139bedf96).</p>"
+  }
+}

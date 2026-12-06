@@ -1,0 +1,16 @@
+OMEGA_PHASE6_WORLD_RECORD_RECLAIM_HUNT (Pure Seeded OM-2, Live 2026-12-06 Audited)
+
+=== [1] TARGET 1: RECLAIM CA(<=2896; 3, 15, 12) (vs PR #191 standing 2897) ===
+  CA_3_15_12 start_N=2898 best_N=2864 rows_dropped=34 scratch_miss=0 tamper_drop0_miss=171 beats_2897=1 witness_mix64=0xb29e7036cbdb56e2 PASS
+
+=== [2] TARGET 2: BREAK GORDON LJCR C(20, 7, 3) <= 44 (vs standing 45) ===
+  C(20,7,3) blocks=44 restarts=48 best_miss=2 covered=1138/1140 beats_45=0 scratch_miss=2
+
+=== [3] TARGET 3: RECLAIM BROUWER A(32, 12, 15) >= 647 (vs Curtis Doering 646^Doe) ===
+  A(32,12,15) start_M=642 best_M=642 gained=0 w_err=0 d_viol=0 tamper_w_err=1 beats_646=0
+
+=== [4] PHASE6_DUAL_CWC_GRAM_GEMM_SPEC (256x64x512, {0,1} BF16/NVFP4-Exact) ===
+  shape=256x64x512 A_range=[0,1] B_range=[0,1] A_nnz=7680 B_nnz=960 C_min=1 C_max=15 C_sum=121177
+  checks cwc30_gram_viol=0 cwc32_gram_viol=0 C[0,0]=15 C[0,32]=15 C[1,32]=9 mix64_C=0xa3fbe5d4388733b0 tamper_A00_diffs=24 PASS
+
+OMEGA_PHASE6_WORLD_RECORD_RECLAIM_HUNT: COMPLETE

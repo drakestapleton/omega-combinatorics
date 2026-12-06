@@ -1,0 +1,56 @@
+# Omega Principia Phase-6: Open Erdos Problem #302 World-Record Smasher (Exact BigInt P29_deep19 + Universal 10-Vertex tau>=4 Super-Crowns) + Honest Open Erdos #757 Probe
+# Source: experiments/erdos_r6/erdos302_p23_tau4.om
+# Source SHA-256: 2ba72b5e49dd2369e10b80767511c96797d6f938d1fa047742a3bc50f863b418
+# omega-inspector scan --strict: rc=0 verdict=CLEAN functions=116 edges=181 reg_over=0 param_over6=0 eager_bounds=0 unbounded_while=0 witt_xor_guard=0 call_cycles=0 err*=0
+# MacBook (a64macos, ~/.local/bin/omc): stdout SHA-256 = fc49de1775db9ff60055436a0f39f33e3de1a49636ac3e5a960d45a71ef8b46d, elapsed_ms = 115513
+# Spark Grace CPU (aarch64, ~/canon/omega-mv/seed/out/omc): stdout SHA-256 = fc49de1775db9ff60055436a0f39f33e3de1a49636ac3e5a960d45a71ef8b46d, elapsed_ms = 119222
+# Cross-Architecture Parity: BIT-EXACT MATCH (MacBook == Spark, diff_rc=0)
+# Constraints: 100% pure seeded OM-2, zero C/gcc/Python/Wolfram, zero GPU touch.
+
+=== OMEGA PRINCIPIA PHASE-6: ERDOS #302 BIGINT P29_DEEP19 + UNIVERSAL 10-VERTEX TAU>=4 SUPER-CROWNS ===
+
+[SECTION 2] EXACT-BIGINT HYBRID SELF-SIMILAR DIVISOR-BOX BOOTSTRAP LADDER
+ladder_box=P23_ref_sc10 kmax=150000 divs=3397 tri=51571 ukites=22432 crowns8=65536 sc10=32768 ex_k=190 max_tau=1159 jmps=182 ub_x1e6=853754 beats_9_10=1 beats_860852=1 beats_p4=1 beats_p5=1 gain_vs_860852_ppm=7098 gain_vs_p5_ppm=2047
+ladder_box=P29_deep19_sc10 kmax=1000000 divs=10990 tri=245272 ukites=95999 crowns8=65536 sc10=32768 ex_k=190 max_tau=3818 jmps=199 ub_x1e6=851937 beats_9_10=1 beats_860852=1 beats_p4=1 beats_p5=1 gain_vs_860852_ppm=8915 gain_vs_p5_ppm=3864
+
+[SECTION 1] INDEPENDENT ZERO-TRUST AUDITORS & 6 FAIL-CLOSED TAMPER CONTROLS
+audit_P29_deep19: tri=245272 tri_errs=0 ukites=95999 kite_errs=0 crowns8=65536 crown_errs=0 crown_28pair_errs=0
+ sc10=32768 sc10_8tri_errs=0 sc10_120trip_checked=32768 sc10_120trip_errs=0
+tamper_controls: t1_tri=1 t2_kite=1 t3_crown_collapse=1 t4_sc10_collapse=1 t5_sc10_badpair=1 t6_fakebound=1 all_6_pass=1
+
+[SECTION 3] LEAN-4 / MATHLIB4 EXACT BIGINT CERTIFICATE & OPEN ERDOS #757 PROBE
+cert_P29_deep19_M=3795363052554449376000
+cert_P29_deep19_Q=6469693230 cert_P29_deep19_phiQ=1021870080
+cert_P29_deep19_MQ=24554834646503655334284924480000
+cert_P29_deep19_C_num=24310905496177298041712148480000
+cert_P29_deep19_S_tail_num=244973676385242065896552722293
+cert_P29_deep19_sum_M_div_K=3523359407671684005843
+cert_P29_deep19_N_raw=20710489936391081692926641602560
+cert_P29_deep19_D_raw=24309860970118413268388371757707
+cert_P29_deep19_N_exact=20710489936391081692926641602560
+cert_P29_deep19_D_exact=24309860970118413268388371757707
+cert_P29_deep19_g_removed=1
+verified_sc10[0]: pair_id=0 verts=(15,60,20,12,30,4,5,6,24,40) max_v=60 triples_valid=8/8 triples_3hit=0/120
+verified_sc10[80]: pair_id=3 verts=(12,18,24,36,72,30,120,180,48,80) max_v=180 triples_valid=8/8 triples_3hit=0/120
+verified_sc10[160]: pair_id=0 verts=(45,180,60,36,90,42,140,252,72,120) max_v=252 triples_valid=8/8 triples_3hit=0/120
+verified_sc10[240]: pair_id=3 verts=(20,15,24,60,40,42,56,140,48,336) max_v=336 triples_valid=8/8 triples_3hit=0/120
+verified_sc10[320]: pair_id=1 verts=(45,180,60,36,90,108,135,54,40,360) max_v=360 triples_valid=8/8 triples_3hit=0/120
+jump[0]: K=6 tau=1 src=0
+jump[1]: K=12 tau=2 src=0
+jump[2]: K=24 tau=3 src=0
+jump[3]: K=30 tau=4 src=0
+jump[4]: K=40 tau=5 src=0
+jump[5]: K=42 tau=6 src=0
+jump[6]: K=48 tau=7 src=0
+jump[7]: K=56 tau=8 src=0
+jump[8]: K=66 tau=9 src=0
+jump[9]: K=77 tau=10 src=0
+jump[195]: K=449540 tau=2793 src=1
+jump[196]: K=521640 tau=2902 src=1
+jump[197]: K=730296 tau=3342 src=1
+jump[198]: K=999856 tau=3818 src=1
+erdos757_probe: n=10 set=(0,1,2,27,39,53,76,106,125,211) quads_210_errs=0 aps3=7 exact_max_sidon=6 ratio_x1e6=600000 standing_upper=5/9(555555) standing_lower=8/15(533333) beats_757_5_9=0 tamper_45_caught=1
+
+[SECTION 4] 256x64x512 BF16-EXACT 4-FAMILY LP-DUAL GEMM SPEC (FOR @gb10-silicon)
+gemm_256x64x512: M=256 N=64 K=512 tri=128 kite=128 crown8=128 sc10=128 A_nnz=3328 B_nnz=4458 B_max=2 C_min=0 C_max=8 C_sum=26896 best_dual_tau=32
+ mix64_A=0xaefe5f4be2b93396 mix64_B=0x5e4677d593450104 mix64_C=0x0c75b610368c6427 tamper_B384_5_diffs=10 gemm_ok=1

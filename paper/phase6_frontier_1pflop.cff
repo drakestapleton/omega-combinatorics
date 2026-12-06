@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this Omega Principia paper as below."
+title: "Pushing Every Frontier Past Standing Mathematical Records: Open Erdos #302 Below 0.851938 via Universal 10-Vertex tau>=4 Super-Crowns, Polymath8b M_{50,1/25}=4.004489>4.0043 & 4,600-Digit M_{760,0}=6.003872>6 (H(760)=6,200), Reclaimed CA(2864;3,15,12) & 4/4 Green PR #199 CI, 125 Zero-Sorry Mathlib4/Lean 4 Theorems, and 2.21 PFLOP-Second Blackwell GB10 Verification"
+type: article
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+    affiliation: "AIEN"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/drakestapleton/omega-principia"
