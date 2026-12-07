@@ -1,0 +1,17 @@
+'ButsonBH130BH182Law.bh2c_cross_block_orth_all_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.bh2c_top_block_orth_all_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.bh2c_bot_block_orth_all_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.bh2c_full_4m2_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.bh2c_orbit_collapse_all_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.bh130_12_reps_paf_zero' does not depend on any axioms
+'ButsonBH130BH182Law.bh130_all_64_paf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.bh130_6_full_130x130_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.bh182_9_reps_paf_zero' does not depend on any axioms
+'ButsonBH130BH182Law.bh182_all_90_paf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.bh182_6_full_182x182_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ButsonBH130BH182Law.neg_ctrl_1_bh130_a_flip_refuted' does not depend on any axioms
+'ButsonBH130BH182Law.neg_ctrl_2_bh130_b_flip_refuted' does not depend on any axioms
+'ButsonBH130BH182Law.neg_ctrl_3_bh182_a_flip_refuted' does not depend on any axioms
+'ButsonBH130BH182Law.neg_ctrl_4_bh182_b_flip_refuted' does not depend on any axioms
+'ButsonBH130BH182Law.neg_ctrl_5_wrong_generator_refuted' does not depend on any axioms
+'ButsonBH130BH182Law.neg_ctrl_6_bh130_wrong_sign_refuted' does not depend on any axioms

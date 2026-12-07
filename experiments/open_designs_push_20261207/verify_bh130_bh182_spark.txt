@@ -1,0 +1,5 @@
+OM_VERIFY_BH130_BH182_6
+  BH(130,6) m=65 H=<4> full_130x130_gram=PASS orbit_inv=PASS pairs=16900
+  BH(182,6) m=91 H=<3,10> full_182x182_gram=PASS orbit_inv=PASS pairs=33124
+  NEG_CTRL_CAUGHT=6/6
+VERIFY_BH130_BH182_6=PASS
