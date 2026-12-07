@@ -1,0 +1,9 @@
+'LabsWorldRecordsW12.wr_N368' does not depend on any axioms
+'LabsWorldRecordsW12.wr_N381' does not depend on any axioms
+'LabsWorldRecordsW12.wr_N382' does not depend on any axioms
+'LabsWorldRecordsW12.neg_ctrl_1_flip_bit0_381' does not depend on any axioms
+'LabsWorldRecordsW12.neg_ctrl_2_flip_mid_382' does not depend on any axioms
+'LabsWorldRecordsW12.neg_ctrl_3_flip_bit0_368' does not depend on any axioms
+'LabsWorldRecordsW12.neg_ctrl_4_all_ones_381' does not depend on any axioms
+'LabsWorldRecordsW12.neg_ctrl_5_false_strict_bound_381' does not depend on any axioms
+'LabsWorldRecordsW12.neg_ctrl_6_wrong_length_382' does not depend on any axioms

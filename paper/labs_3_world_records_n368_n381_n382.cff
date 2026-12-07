@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these 3 Wave-12 LABS world records, LabsWorldRecordsW12.lean, or the Pure-Omega sources, please cite this preprint."
+type: software
+title: "Three New Odd and Even General LABS World Records at N = 368, 381, 382 (-432 Cumulative Energy)"
+authors:
+  - family-names: Stapleton
+    given-names: M. Drake
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-07"
+license: Apache-2.0
+repository-code: "https://github.com/drakestapleton/omega-combinatorics"
+url: "https://interplane.io"

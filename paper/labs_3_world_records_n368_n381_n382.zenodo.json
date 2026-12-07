@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Three New Odd and Even General LABS World Records at N = 368, 381, 382 (-432 Cumulative Energy) Certified with Axiom-Free Lean 4 Proofs",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-07",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint establishing 3 strictly beaten live December 7, 2026 General LABS world records at N = 368 (even, E=9512 < 9568, F=7.1186, dE=-56), N = 381 (odd, E=9878 < 10078, F=7.3477, dE=-200), and N = 382 (even, E=10123 < 10299, F=7.2075, dE=-176), saving 432 cumulative integer energy units vs arXiv:2206.12070, arXiv:2504.00987, and labs-continuation. Certified across independent zero-Wolfram oracles: standalone axiom-free zero-Mathlib Lean 4.36.0 proof on DGX Spark (LabsWorldRecordsW12.lean, 9/9 theorems with 0 sorry, 0 native_decide, 0 axioms, and 6/6 broken-model negative controls refuted), pure seeded OM-2 exact verifier (verify_labs_w12_n368_n381_n382.om, bit-exact MacBook and DGX Spark parity, 6/6 tamper negative controls caught), omega-inspector --strict CLEAN, and a bit-exact 672-byte OMSC01 capsule across MacBook and DGX Spark.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "LABS",
+      "Bernasconi model",
+      "low autocorrelation binary sequences",
+      "merit factor",
+      "Lean 4",
+      "formal verification",
+      "Omega language",
+      "OMSC01"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Capsule SHA-256: a753bdf44441c24e3331006f98b3efd7e3355f9be1218d9d087cbd3d269ebdd5 (x0=aeb978940fda0ad9, root=6bf1a9a40bf3da8d). Zero Wolfram; verified via axiom-free Lean 4.36.0 (9 theorems, 6 neg_ctrl), omega-inspector, and standalone pure-OM-2 verifier."
+  }
+}
