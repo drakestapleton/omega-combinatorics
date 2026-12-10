@@ -2,17 +2,25 @@
 
 # omega-combinatorics
 
-**Extremal Combinatorics, Open Designs, Constant-Weight Codes, LABS & Ramanujan Expander Graphs in Pure Seeded Omega (`OM-2`) + Lean 4**
+**Loop 3 Permissionless Scoreboards: Extremal Combinatorics, Open Designs, Constant-Weight Codes, LABS & Ramanujan Expander Graphs in Pure Seeded Omega (`OM-2`) + Lean 4**
 
 > **Zero-Ask Open-Source Pledge:** Nothing for sale, no login, no email wall, no waitlist, no telemetry, no trackers, and zero C/GCC/Wolfram dependencies in first-party verifiers. Every mathematical witness, 672-byte `OMSC01` proof capsule, and Lean 4 theorem can be re-checked offline on your own CPU.
 
 ---
 
+## Machine-Native Habitat & Loop 3 Positioning (Permissionless Scoreboards, Not Gatekeepers)
+
+`omega-combinatorics` is the extremal combinatorics and coding-theory scoreboard engine inside the **Machine-Native Habitat & Closed-Loop Compounding** stack — an AlphaZero-style deterministic self-play environment for AI agents on bare silicon.
+
+- **Loop 3 (Permissionless Scoreboards, Not Gatekeepers):** Zero cold-outreach pitches to skeptical maintainers and zero waiting in line for journal peer review. External credibility comes strictly from self-verifying, permissionless wins on canonical open math and coding-theory leaderboards — Covering Arrays (`CA`), Low Autocorrelation Binary Sequences (`LABS`), signed difference sets / Legendre pairs (`l = 195`, `H_392`), Butson Hadamard matrices (`BH(n, 6)`), and Brouwer constant-weight codes (`A(n, d, w)`) — paired with reproducible single-command offline verification challenges (`sh verify.sh`).
+- **Closed-Loop Compounding:** Every verified witness, 672-byte Goldilocks-field `OMSC01` (`.omp`) capsule, and killed broken-model mutant (`neg_ctrl_*`) also feeds Loop 1 verifiable-reward self-play rather than ending as a static PDF.
+- **Non-Negotiable Epistemic Floor:** `0 sorry`, `0 native_decide`, `-DwarningAsError=true`, mandatory load-bearing negative controls and mutation kills (`neg_ctrl_*`), multi-node bit-exact MacBook ARM64 == DGX Spark AArch64 parity, `XID_DELTA=0` on live silicon receipts, and explicit `OPEN` / `NOT_RUN` / `NOT_QUALIFIED` boundaries.
+
 ## What This Unlocks
 
 Combinatorial designs and extremal codes are the hidden geometric skeletons behind radar pulse compression (LABS), fault-tolerant quantum gates and mutually unbiased bases (Butson Hadamard matrices `BH(n, 6)`), satellite & wireless error-correcting codes (Brouwer constant-weight codes `A(n, d, w)`), software stress-test suites (covering arrays `CA(N; t, k, v)`), and classical Hadamard orthogonal signaling (`H_392` from Legendre pairs).
 
-Think of an open design problem like trying to tile a vast stadium with interlocking hexagonal plates where **every pair of rows must cancel out to exact zero interference**. For decades, many target sizes sat open on public reference tables because brute-force search is astronomically larger than the number of atoms in the universe. **`omega-combinatorics`** collapses those search spaces along cyclotomic multiplier subgroups in 100% pure seeded Omega (`OM-2`), then seals every witness with standalone zero-Mathlib **Lean 4** kernel proofs (`0 sorry`, `0 native_decide`, broken-model negative controls) and 3-node bit-exact `OMSC01` capsules.
+Think of an open design problem like trying to tile a vast stadium with interlocking hexagonal plates where **every pair of rows must cancel out to exact zero interference**. For decades, many target sizes sat open on public reference tables because brute-force search is astronomically larger than the number of atoms in the universe. **`omega-combinatorics`** collapses those search spaces along cyclotomic multiplier subgroups in 100% pure seeded Omega (`OM-2`), then seals every witness with standalone zero-Mathlib **Lean 4** kernel proofs (`0 sorry`, `0 native_decide`, `-DwarningAsError=true`, broken-model negative controls) and 3-node bit-exact `OMSC01` capsules.
 
 ---
 
