@@ -67,8 +67,8 @@ if [ -x "$OMC" ] && [ "$OS" = "Linux" ] && [ "$ARCH" = "aarch64" ]; then
   fi
 fi
 
-# 3. Axiom-free Lean 4.36.0 proof if lean is installed
-if command -v lean >/dev/null 2>&1; then
+# 3. Axiom-free Lean 4.36.0 proof if a working lean toolchain is installed
+if command -v lean >/dev/null 2>&1 && lean --version >/dev/null 2>&1; then
   LEAN_OUT="$(lean -DwarningAsError=true proofs/LabsRecordN324.lean 2>&1)"
   echo "$LEAN_OUT"
   echo "$LEAN_OUT" | grep -q "wr_N324_exact' does not depend on any axioms"
