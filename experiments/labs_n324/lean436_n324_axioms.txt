@@ -1,0 +1,6 @@
+'OmegaUndeniable.LabsN324.wr_N324_exact' does not depend on any axioms
+'OmegaUndeniable.LabsN324.wr_N324_merit_gt_dimitrov' does not depend on any axioms
+'OmegaUndeniable.LabsN324.neg_ctrl_1_all_ones_324' does not depend on any axioms
+'OmegaUndeniable.LabsN324.neg_ctrl_2_alternating_324' does not depend on any axioms
+'OmegaUndeniable.LabsN324.neg_ctrl_3_wrong_energy_324' does not depend on any axioms
+'OmegaUndeniable.LabsN324.neg_ctrl_4_bit0_flip_not_6794' does not depend on any axioms

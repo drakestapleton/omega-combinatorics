@@ -1,0 +1,73 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype,array,xcolor}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black}
+\emergencystretch=3em
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{definition}[theorem]{Definition}
+
+\title{\textbf{A New General LABS World Record at $N = 324$ ($E = 6794 < 6830$, $F = 7.7256$) Certified with an Axiom-Free Lean~4 Proof and Pure-Omega Verifier}}
+\author{M.\ Drake Stapleton\\
+\small Independent Researcher (\href{https://orcid.org/0009-0002-6890-7111}{ORCID 0009-0002-6890-7111})\\
+\small \texttt{drake@aienos.com} \quad $\cdot$ \quad \href{https://interplane.io}{interplane.io}}
+\date{December 11, 2026}
+
+\begin{document}
+\maketitle
+\sloppy
+
+\begin{abstract}
+I constructively exhibit and formally certify a \textbf{new general Low-Autocorrelation Binary Sequence (LABS) world record at even length $N = 324$}, achieving aperiodic autocorrelation energy \textbf{$E = 6794$} and merit factor \textbf{$F = 7.725640$}. This strictly beats the previously published live benchmark of Dimitrov~\cite{dimitrov2022} ($E = 6830$, $F = 7.684919$) by \textbf{$\Delta E = -36$} integer energy units ($\Delta F = +0.040721$). I certify the exact witness (\texttt{wr\_N324\_E6794.wit}, SHA-256 \texttt{6112311e...c5bace}) across independent deterministic zero-Wolfram oracles: (1)~a standalone axiom-free zero-Mathlib Lean~4.36.0 proof (\texttt{proofs/LabsRecordN324.lean}, $6/6$ theorems with $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, \textbf{strictly empty \texttt{\#print axioms []}}, and $4/4$ broken-model negative controls refuted); (2)~a pure seeded \texttt{OM-2} standalone verifier (\texttt{src/ver\_2001\_labs.om}, zero C, zero Python) returning \texttt{SCORE\_Q32=77256}; (3)~\texttt{omega-inspector scan --strict CLEAN}; and (4)~a deterministic $672$-byte \texttt{OMSC01} proof-carrying capsule (\texttt{paper/labs\_n324\_world\_record.omp}) passing $6/6$ tamper and gate negative controls.
+\end{abstract}
+
+\section{Problem Definition and Record Witness}
+
+For a binary sequence $s = (s_0, \dots, s_{N-1}) \in \{-1, +1\}^N$, the $k$-th aperiodic autocorrelation is $C_k(s) = \sum_{i=0}^{N-1-k} s_i s_{i+k}$, the Bernasconi energy is $E(s) = \sum_{k=1}^{N-1} C_k(s)^2$, and the merit factor is $F(s) = N^2 / (2 E(s))$.
+
+\begin{table}[ht]
+\centering
+\caption{General LABS world record at $N = 324$ compared against Dimitrov~\cite{dimitrov2022}.}
+\label{tab:labs324}
+\small
+\begin{tabular}{@{}rlrrrrrr@{}}
+\toprule
+$N$ & Parity & $E_{\text{new}}$ & $E_{\text{live}}$ & $\Delta E$ & $F_{\text{new}}$ & $F_{\text{live}}$ & $\Delta F$ \\
+\midrule
+324 & even & \textbf{6794} & 6830 & $-36$ & \textbf{7.725640} & 7.684919 & $+0.040721$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[Constructive $N = 324$ Record]
+There exists $s^* \in \{-1, +1\}^{324}$ (stored in \texttt{experiments/labs\_n324/wr\_N324\_E6794.wit}) with exact integer autocorrelation energy $E(s^*) = 6794 < 6830$, hence $F(s^*) = 324^2 / (2 \cdot 6794) = 52488 / 6794 > 7.725640 > 7.684919$.
+\end{theorem}
+
+The full $324$-bit witness in $\{+,-\}$ notation is:
+\begin{quote}
+\ttfamily\footnotesize\noindent
+++++++++++++++++++++++++------------+++++++--++--------++++++---\\
+++--++----+++----+++--+++-+--+++---++---++++-+----+++--++----++++\\
+-----++--++-++-----++++--+--++---+--++---++-+--+-+--+++--++--+-+\\
+--+-++-+--++--+--+-++++-+--+--++-++-++----+--++-++-+--+--+-++--+\\
++--+--+-+-++-+-+-+--++--+-+-+--+-+-+-+-+-++-+-+-+-+-+-+-+-+-+-+-\\
++--
+\end{quote}
+
+\section{Independent Verification and Reproducibility}
+
+Any reader can reproduce my proof in under one second on Linux or macOS without C, Python, or GPU hardware by running \texttt{sh scripts/verify\_labs\_n324.sh} from the public repository \url{https://interplane.io/drakestapleton/omega-combinatorics} (mirrored at \url{https://github.com/drakestapleton/omega-combinatorics}):
+\begin{enumerate}
+\item \textbf{Axiom-Free Lean~4.36.0 (\texttt{proofs/LabsRecordN324.lean}):} Executed with \texttt{lean -DwarningAsError=true}. All six theorems (\texttt{wr\_N324\_exact}, \texttt{wr\_N324\_merit\_gt\_dimitrov}, and four negative controls: all-ones, alternating, wrong-energy refusal, and bit-0 flip sensitivity) pass with $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, and empty \texttt{\#print axioms []}.
+\item \textbf{Pure Seeded \texttt{OM-2} Verifier (\texttt{src/ver\_2001\_labs.om}):} Compiled by \texttt{omc} with zero C or libc, scanned \texttt{CLEAN} by \texttt{omega-inspector scan --strict}, and run against \texttt{shard\_324.txt} and \texttt{wr\_N324\_E6794.wit}, outputting \texttt{SCORE\_Q32=77256} ($> 76849$ baseline).
+\item \textbf{\texttt{OMSC01} $672$-Byte Capsule (\texttt{paper/labs\_n324\_world\_record.omp}):} Emitted deterministically by \texttt{src/omsci\_labs\_n324\_world\_record.om} and verified by \texttt{omega-inspector verify-capsule}, catching all six injected tamper and stage-order attacks (\texttt{rc=61..66}).
+\end{enumerate}
+
+\section*{Authorship and AI Tooling Disclosure}
+M.\ Drake Stapleton is the sole human author and takes full responsibility for all claims, proofs, and released witnesses. Autonomous engineering agents assisted with search orchestration, proof formatting, and verification scripting; all machine outputs were mechanically checked by Lean~4.36.0 and independent pure-Omega verifiers.
+
+\begin{thebibliography}{9}
+\bibitem{dimitrov2022}
+M.\ Dimitrov, ``On the aperiodic autocorrelation of binary sequences,'' \texttt{arXiv:2206.12070}, 2022.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "A New General LABS World Record at N = 324 (E = 6794 < 6830, F = 7.7256) Certified with an Axiom-Free Lean 4 Proof and Pure-Omega Verifier",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-11",
+    "creators": [
+      {
+        "name": "Stapleton, M. Drake",
+        "orcid": "0009-0002-6890-7111"
+      }
+    ],
+    "description": "Self-contained OMSC01 proof-carrying preprint establishing a new general Low-Autocorrelation Binary Sequence (LABS) world record at even length N = 324 with exact integer autocorrelation energy E = 6794 and merit factor F = 7.725640, strictly beating Dimitrov (2022, arXiv:2206.12070, E = 6830, F = 7.684919) by 36 integer energy units. Certified across independent zero-Wolfram oracles: standalone axiom-free zero-Mathlib Lean 4.36.0 proof on DGX Spark (LabsRecordN324.lean, 6/6 theorems with 0 sorry, 0 native_decide, strictly empty #print axioms [], and 4/4 broken-model negative controls refuted), pure seeded OM-2 exact verifier (ver_2001_labs.om returning SCORE_Q32=77256), omega-inspector --strict CLEAN, and a deterministic 672-byte OMSC01 capsule (labs_n324_world_record.omp) passing 6/6 tamper and stage-order negative controls.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "LABS",
+      "Bernasconi model",
+      "low autocorrelation binary sequences",
+      "merit factor",
+      "Lean 4",
+      "formal verification",
+      "Omega language",
+      "OMSC01"
+    ],
+    "notes": "Self-contained OMSC01 proof-carrying preprint deposit. Witness wr_N324_E6794.wit SHA-256: 6112311ec3bf0ad53f90541a7793b21cf7adabef268b5a2895218f3c29c5bace. Capsule SHA-256: 0cde15eb8bf839b90bc3d91cf43e612db2b41ae51366b0d81d00fa1880356053 (x0=13c2c8fb974a43fc, root=bc9409be58e3a419). Zero Wolfram; verified via axiom-free Lean 4.36.0 (6 theorems, 4 neg_ctrl), omega-inspector, and standalone pure-OM-2 verifier."
+  }
+}

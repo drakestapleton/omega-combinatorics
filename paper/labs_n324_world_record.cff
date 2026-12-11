@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "A New General LABS World Record at N = 324 (E = 6794 < 6830) Certified with an Axiom-Free Lean 4 Proof and Pure-Omega Verifier"
+message: "If you use this witness or proof artifact, please cite it using these metadata."
+type: dataset
+authors:
+  - family-names: "Stapleton"
+    given-names: "M. Drake"
+    orcid: "https://orcid.org/0009-0002-6890-7111"
+date-released: "2026-12-11"
+license: "Apache-2.0 WITH LLVM-exception"
+repository-code: "https://interplane.io/drakestapleton/omega-combinatorics"
