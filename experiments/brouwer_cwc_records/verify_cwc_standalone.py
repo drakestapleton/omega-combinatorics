@@ -3,7 +3,7 @@
 Standalone zero-dependency brute-force verifier for Brouwer A(n, d, w) constant-weight
 world-record codes discovered by Pure Seeded OM-2 + Blackwell GB10 SM121.
 
-SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+SPDX-License-Identifier: MIT
 """
 
 import argparse

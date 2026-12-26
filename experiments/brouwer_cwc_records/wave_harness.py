@@ -4,7 +4,7 @@ Automated Wave Verification, Brouwer $BASE=16 Exporter, BCH Coset Analyzer,
 Zero-Mathlib Lean 4.36.0 Codegen, and Pure-OM-2 OMSC01 Witness Generator
 for the Brouwer d=12 Constant-Weight Code World-Record Campaign.
 
-SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+SPDX-License-Identifier: MIT
 """
 
 import argparse
@@ -270,7 +270,7 @@ def format_nat_list(vals: list[int], per_line: int = 16) -> str:
 
 
 LEAN_PREAMBLE = r"""/-
-SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+SPDX-License-Identifier: MIT
 {lean_rel_path}
 
 Zero-Mathlib, purely kernel-reduced Lean 4.36.0 semantic proof certifying

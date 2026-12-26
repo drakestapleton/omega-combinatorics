@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # 1-command zero-C, zero-Python verification suite for omega-combinatorics
 set -eu
 

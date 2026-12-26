@@ -9,7 +9,7 @@ Enforces:
   - Zero Wolfram (Lean 4.36.0 + omega-inspector + standalone Python 3 + live 48-SM GB10)
   - 2026-11-28 audit standards (FULL_WORKLOAD_GPU_PASS, XID_DELTA=0, broken_model_controls)
 
-SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+SPDX-License-Identifier: MIT
 """
 
 import argparse
@@ -184,7 +184,7 @@ def generate_witness_om(
     assert gb10_xid == 0, "Refusing to seal capsule with non-zero XID_DELTA"
 
     src = f"""om2
-note SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+note SPDX-License-Identifier: MIT
 note {out_path} -- Pure Seeded OM-2 Witness Engine
 note Exhaustive pairwise Hamming-distance verifier for {nr} Brouwer d=12 world-record code(s).
 note Total: {total_words} codewords, {total_pairs} exhaustive Hamming-distance pairs, 0 Wolfram/C/Python/floats.
@@ -891,7 +891,7 @@ def generate_publisher_om(
     emit_cf = "\n".join(f"  ostr cf_{i}" for i in range(len(cf_chunks)))
 
     src = f"""om2
-note SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+note SPDX-License-Identifier: MIT
 note {out_path} -- Pure-OM-2 Fail-Closed S9 PUBLISH Translator
 note Strictly sole-author first-person singular (I/my/me) for M. Drake Stapleton.
 

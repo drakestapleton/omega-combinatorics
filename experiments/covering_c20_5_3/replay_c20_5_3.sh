@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Single-command end-to-end pure-OM-2 verifier for C(20,5,3) covering design schedules.
 set -euo pipefail
 

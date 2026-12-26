@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # 1-command pure-OM-2 verifier for Wave-12 LABS world records (N=368, 381, 382)
 set -eu
 

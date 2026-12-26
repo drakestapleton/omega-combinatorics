@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # 1-command portable verifier for the LABS N=324 world record (E=6794 < 6830 Dimitrov 2022).
 # Runs native pure-OM-2 verifier + OMSC01 capsule when omc is present, and always verifies
 # exact autocorrelation energy + 1-bit flip sensitivity + SHA-256 on any POSIX laptop.

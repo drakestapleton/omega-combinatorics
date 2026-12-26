@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+SPDX-License-Identifier: MIT
 Reproducible exporter for the Holographic Entropy Cone (HEC) upstream submission kit.
 
 Exports all published brand-new HEC facet orbits into:

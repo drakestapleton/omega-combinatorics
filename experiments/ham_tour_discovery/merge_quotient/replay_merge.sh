@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # experiments/ham_tour_discovery/merge_quotient/replay_merge.sh
 # Single-command end-to-end reproducible replay for:
 #   "What can a partial tour safely forget?"

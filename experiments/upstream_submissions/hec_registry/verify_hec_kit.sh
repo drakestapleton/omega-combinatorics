@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # 1-command zero-dependency verifier for the Holographic Entropy Cone (HEC)
 # upstream registry submission kit.
 #

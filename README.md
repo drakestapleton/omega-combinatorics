@@ -153,4 +153,4 @@ lean proofs/ButsonBH130BH182Law.lean
 
 ## License & Author
 - **Author:** M. Drake Stapleton (ORCID [0009-0002-6890-7111](https://orcid.org/0009-0002-6890-7111))
-- **License:** `Apache-2.0 WITH LLVM-exception` (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+- **License:** [MIT License](LICENSE) for first-party software and bundled docs (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). Other items retain their original terms.

@@ -1,5 +1,5 @@
 #!/bin/bash
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # experiments/covering_ljcr_collider/replay_collider.sh
 # Deterministic dual-platform pure-OM-2 verifier for all 7 verified schedules + 1 negative control.
 set -euo pipefail
