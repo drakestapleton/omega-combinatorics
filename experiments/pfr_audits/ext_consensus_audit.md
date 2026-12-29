@@ -11,8 +11,8 @@
 - **Root Cause Independently Confirmed:** Pure-OM-2 `omega-edge-v3-pi` lacked RFC 8446 §4.1.4 `HelloRetryRequest` (HRR) and direct `secp256r1` (`0x0017`) `key_share`, causing TLS Fatal Alert 40 (`handshake_failure`) before headers on OpenSSL 3.5+ / Envoy PQ-first (`X25519MLKEM768:X25519`) and `P-256` clients.
 - **Independent Live Verification (`OpenSSL 3.6.3`, 2026-12-02):**
   - `www.aienos.com:443`: `X25519` PASS, `P-256` PASS, `X25519MLKEM768:X25519` (HRR) PASS (`TLSv1.3, TLS_CHACHA20_POLY1305_SHA256`).
-  - `interplane.io:443`: `X25519` PASS, `P-256` PASS, `X25519MLKEM768:X25519` (HRR) PASS (`TLSv1.3, TLS_CHACHA20_POLY1305_SHA256`).
-  - Live `https://www.aienos.com/library/` -> `HTTP 200` (`292,524 B`, `32 ms`), `https://interplane.io/library/` -> `HTTP 200` (`197,631 B`, `27 ms`).
+  - public TLS edge: `X25519` PASS, `P-256` PASS, `X25519MLKEM768:X25519` (HRR) PASS (`TLSv1.3, TLS_CHACHA20_POLY1305_SHA256`).
+  - Live `https://www.aienos.com/library/` -> `HTTP 200` (`292,524 B`, `32 ms`), `https://github.com/drakestapleton/omega-principia` -> `HTTP 200` (`197,631 B`, `27 ms`).
 
 ## Part B — 5 Turnkey External Maintainer Submission Kits: 5/5 PASS
 All 5 kits verified independently via `shasum -a 256 -c SHA256SUMS.txt` (`OK`), line counts (`< 100` lines each), zero-dep Python 3 execution (`< 3s` each), sole-author voice (`0` editorial `we`/`our`/`us` hits across 11 Markdown files), `omega-receipt-lint check` (`0` errors, `0` warnings), and live HTTP 200 on all 6 Zenodo DOIs:

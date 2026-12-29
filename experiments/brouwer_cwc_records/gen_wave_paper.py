@@ -1393,7 +1393,7 @@ and is not claimed in this release.
 \\title{{\\textbf{{{title_tex}}}}}
 \\author{{M.\\ Drake Stapleton\\\\
 \\small Independent Researcher (\\href{{https://orcid.org/0009-0002-6890-7111}}{{ORCID 0009-0002-6890-7111}})\\\\
-\\small \\texttt{{drake@aienos.com}} \\quad $\\cdot$ \\quad \\href{{https://interplane.io}}{{interplane.io}}}}
+\\small \\texttt{{drake@aienos.com}} \\quad $\\cdot$ \\quad \\href{{https://github.com/drakestapleton}}{{github.com/drakestapleton}}}}
 \\date{{{date_str} (Version {version})}}
 
 \\begin{{document}}
@@ -1652,7 +1652,7 @@ A.\\ E.\\ Brouwer, ``Bounds for constant weight binary codes ($A(n,d,w)$),'' liv
         f'date-released: "{iso_date}"\n'
         f'license: Apache-2.0\n'
         f'repository-code: "https://github.com/drakestapleton/omega-principia"\n'
-        f'url: "https://interplane.io"\n'
+        f'url: "https://github.com/drakestapleton"\n'
     )
 
     gpu_yaml = ""

@@ -2,7 +2,7 @@
 
 **Title:** Nine Brand-New Genuine 8-Party (`N = 7`) Holographic Entropy Cone Facet Orbits (`292,320` New Facet Inequalities): Pure-Omega Discovery and Zero-Gap Standalone Lean 4.36.0 Formalization  
 **Author:** M. Drake Stapleton (ORCID: `0009-0002-6890-7111`)  
-**Source Repository:** https://github.com/drakestapleton/omega-principia (canonical mirror: https://interplane.io/drakestapleton/omega-principia, branch `main`)  
+**Source Repository:** https://github.com/drakestapleton/omega-principia (branch `main`)  
 **Self-Contained Archive:** Every file required to verify all 9 facet orbits, all `87,744` contraction hypercube edges, all `11` standalone Lean 4.36.0 proofs (`2,978,660 B`), all `9` binary contraction maps, all `5` pure-`OM-2` sources, and the 672-byte `OMSC01` capsule is attached directly in this Zenodo deposit; all commands below execute locally in the unpacked Zenodo download directory with zero external fetches.  
 **Dual License:** Manuscript text and figures are licensed under `CC-BY-4.0` (Zenodo metadata); attached `.om` and `.lean` source code files carry `SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception`.
 
@@ -51,7 +51,7 @@ python3 -c 'import glob,re; bad=[f for f in sorted(glob.glob("*.lean")) if re.se
 
 ## 4. Verify All 5 Pure Seeded `OM-2` Units & 672-Byte `OMSC01` Capsule (`.omp`)
 
-Using pinned seeded `omc` (`https://interplane.io/omega/downloads/`):
+Using pinned seeded `omc` (`https://omegese.com/`):
 
 On **macOS Apple Silicon (`Darwin/arm64`)**:
 ```sh

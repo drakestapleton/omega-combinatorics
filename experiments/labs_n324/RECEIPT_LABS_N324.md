@@ -1,6 +1,6 @@
 # LABS N=324 World Record Receipt (`E=6794 < 6830`)
 
-- **Repository:** `omega-combinatorics` (Interplane-first -> GitHub mirror)
+- **Repository:** `omega-combinatorics` (GitHub)
 - **Zenodo DOI:** `10.5281/zenodo.25075113` (`https://zenodo.org/record/25075113`, Concept DOI `10.5281/zenodo.25075112`)
 - **Hardware Scope:** `CPU_ONLY` (DGX Spark AArch64 Grace CPU exact deterministic verification; zero GPU required for verification)
 - **Witness:** `experiments/labs_n324/wr_N324_E6794.wit` (`325 B`, SHA-256 `6112311ec3bf0ad53f90541a7793b21cf7adabef268b5a2895218f3c29c5bace`)

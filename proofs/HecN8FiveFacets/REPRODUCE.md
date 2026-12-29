@@ -2,7 +2,7 @@
 
 **Title:** Five Brand-New Genuine 9-Party (`N = 8`) Holographic Entropy Cone Facet Orbits (`1,814,400` New Facet Inequalities): Pure-Omega Discovery and Zero-Gap Standalone Lean 4.36.0 Formalization  
 **Author:** M. Drake Stapleton (ORCID: `0009-0002-6890-7111`)  
-**Source Repository:** https://github.com/drakestapleton/omega-principia (canonical mirror: https://interplane.io/drakestapleton/omega-principia, branch `main`)  
+**Source Repository:** https://github.com/drakestapleton/omega-principia (branch `main`)  
 **Self-Contained Archive:** Every file required to verify all 5 facet orbits, all `132,096` contraction hypercube edges, all `7` standalone Lean 4.36.0 proofs (`5,213,796 B`), all `5` binary contraction maps, all `5` pure-`OM-2` sources, and the 672-byte `OMSC01` capsule is attached directly in this deposit; all commands below execute locally in the unpacked directory with zero external fetches.  
 **Dual License:** Manuscript text and figures are licensed under `CC-BY-4.0` (Zenodo metadata); attached `.om` and `.lean` source code files carry `SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception`.
 

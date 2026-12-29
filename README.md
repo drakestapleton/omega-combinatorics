@@ -40,7 +40,7 @@ Think of an open design problem like trying to tile a vast stadium with interloc
 
 ## Verify It Yourself Today (1-Command Quickstart)
 
-Prerequisites: Pure-Omega compiler [`omc`](https://interplane.io/drakestapleton/omega-mv) and [`omega-inspector`](https://github.com/drakestapleton/omega-inspector) (Apple Silicon macOS via Homebrew: `brew tap drakestapleton/omega https://interplane.io/drakestapleton/homebrew-omega.git && brew install omc omega-inspector`).
+Prerequisites: Pure-Omega compiler [`omc`](https://github.com/drakestapleton/omega-mv) and [`omega-inspector`](https://github.com/drakestapleton/omega-inspector) (Apple Silicon macOS via Homebrew: `brew tap drakestapleton/omega https://github.com/drakestapleton/omega-compiler.git && brew install omc omega-inspector`).
 
 ```sh
 sh verify.sh

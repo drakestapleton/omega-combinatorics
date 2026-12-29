@@ -9,7 +9,7 @@
 \title{\textbf{A New General LABS World Record at $N = 324$ ($E = 6794 < 6830$, $F = 7.7256$) Certified with an Axiom-Free Lean~4 Proof and Pure-Omega Verifier}}
 \author{M.\ Drake Stapleton\\
 \small Independent Researcher (\href{https://orcid.org/0009-0002-6890-7111}{ORCID 0009-0002-6890-7111})\\
-\small \texttt{drake@aienos.com} \quad $\cdot$ \quad \href{https://interplane.io}{interplane.io}}
+\small \texttt{drake@aienos.com} \quad $\cdot$ \quad \href{https://github.com/drakestapleton}{github.com/drakestapleton}}
 \date{December 11, 2026}
 
 \begin{document}
@@ -55,7 +55,7 @@ The full $324$-bit witness in $\{+,-\}$ notation is:
 
 \section{Independent Verification and Reproducibility}
 
-Any reader can reproduce my proof in under one second on Linux or macOS without C, Python, or GPU hardware by running \texttt{sh scripts/verify\_labs\_n324.sh} from the public repository \url{https://interplane.io/drakestapleton/omega-combinatorics} (mirrored at \url{https://github.com/drakestapleton/omega-combinatorics}):
+Any reader can reproduce my proof in under one second on Linux or macOS without C, Python, or GPU hardware by running \texttt{sh scripts/verify\_labs\_n324.sh} from the public repository \url{https://github.com/drakestapleton/omega-combinatorics}:
 \begin{enumerate}
 \item \textbf{Axiom-Free Lean~4.36.0 (\texttt{proofs/LabsRecordN324.lean}):} Executed with \texttt{lean -DwarningAsError=true}. All six theorems (\texttt{wr\_N324\_exact}, \texttt{wr\_N324\_merit\_gt\_dimitrov}, and four negative controls: all-ones, alternating, wrong-energy refusal, and bit-0 flip sensitivity) pass with $0$ \texttt{sorry}, $0$ \texttt{native\_decide}, and empty \texttt{\#print axioms []}.
 \item \textbf{Pure Seeded \texttt{OM-2} Verifier (\texttt{src/ver\_2001\_labs.om}):} Compiled by \texttt{omc} with zero C or libc, scanned \texttt{CLEAN} by \texttt{omega-inspector scan --strict}, and run against \texttt{shard\_324.txt} and \texttt{wr\_N324\_E6794.wit}, outputting \texttt{SCORE\_Q32=77256} ($> 76849$ baseline).
